@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serramenti Sicuri — Prototipo dimostrativo</title>
+<style>
+:root{--accent:#d35400;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{text-decoration:none}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
+.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
+header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.logo{font-size:26px;font-weight:bold;color:var(--navy)}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--navy);font-size:16px}
+nav a:hover{color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
+.hero h1{font-size:38px;margin-bottom:12px}
+.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
+.btn.light{background:#fff;color:var(--navy)}
+section{max-width:1000px;margin:0 auto;padding:44px 20px}
+h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
+.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
+.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
+.shape.sq{border-radius:8px}
+.shape.dm{transform:rotate(45deg);border-radius:8px}
+.tile p{font-size:15px}
+.contact{text-align:center}
+footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
+footer a{color:#ffd873}
+@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
+<header>
+  <div class="logo">Serramenti Sicuri</div>
+  <nav>
+    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
+  </nav>
+</header>
+<div class="hero" id="home">
+  <h1>Finestre che isolano, casa che respira</h1>
+  <p>Infissi in PVC, alluminio e legno su misura, con posa certificata e detrazioni fiscali.</p>
+  <a class="btn" href="#contatti">Prenota / Contattaci</a>
+  <a class="btn light" href="#servizi">Scopri i servizi</a>
+</div>
+<section id="chi-siamo">
+  <h2>Chi siamo</h2>
+  <p style="text-align:center;max-width:720px;margin:0 auto">Serramenti Sicuri è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
+</section>
+<section id="servizi">
+  <h2>I nostri servizi</h2>
+  <div class="grid">
+      <div class="card"><h3>Finestre PVC e alluminio</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+      <div class="card"><h3>Porte blindate</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+      <div class="card"><h3>Tapparelle e zanzariere</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+      <div class="card"><h3>Sostituzione vetri</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+      <div class="card"><h3>Pratiche detrazioni fiscali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+  </div>
+</section>
+<section id="galleria">
+  <h2>Galleria</h2>
+  <div class="gal">
+      <div class="tile"><div class="shape"></div><p>Finestre PVC e alluminio</p></div>
+      <div class="tile"><div class="shape sq"></div><p>Porte blindate</p></div>
+      <div class="tile"><div class="shape dm"></div><p>Tapparelle e zanzariere</p></div>
+      <div class="tile"><div class="shape"></div><p>Sostituzione vetri</p></div>
+  </div>
+</section>
+<section>
+  <h2>Perché sceglierci</h2>
+  <div class="grid">
+      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
+      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
+      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
+      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+  </div>
+</section>
+<section id="contatti" class="contact">
+  <h2>Contatti</h2>
+  <p>Serramenti Sicuri<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
+  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
+  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
+  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+</section>
+<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+</body>
+</html>
