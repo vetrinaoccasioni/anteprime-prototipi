@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — RiparaTech Point | Termini Imerese, Via Imera 19</title>
+<meta name="description" content="Contatti di RiparaTech Point: Via Imera 19, Termini Imerese (PA). Orari Lun–Ven 9:00–19:00, Sab 9:00–13:00. Diagnosi e preventivo gratuiti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Titillium+Web:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+      </span>
+      <span class="logo-testo">RiparaTech Point<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Preventivo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e preventivi</h1>
+    <p>Portaci il dispositivo in negozio oppure scrivici descrivendo il guasto: ti rispondiamo con tempi e costi indicativi, senza impegno.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>RiparaTech Point</strong><br>Via Imera 19<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@riparatech-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Il laboratorio è al piano terra, con il banco di accettazione subito all'ingresso: la prima diagnosi la facciamo davanti a te.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 13:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Per il ritiro e la riconsegna a domicilio in zona, scrivici o passa in negozio: fissiamo insieme giorno e fascia oraria.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione del negozio">
+        <span class="pin">📍</span>
+        <strong>Via Imera 19 — Termini Imerese</strong>
+        <p>In centro, con parcheggio libero nelle vie vicine e fermata dell'autobus a pochi minuti a piedi.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Raccontaci il guasto</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo con tempi e costi indicativi della riparazione.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Cosa dobbiamo riparare?</label>
+        <select id="servizio" name="servizio">
+          <option>Schermo rotto smartphone</option>
+          <option>Batteria o problemi di ricarica</option>
+          <option>Tablet o iPad</option>
+          <option>PC o notebook che non funziona</option>
+          <option>Recupero dati</option>
+          <option>Upgrade SSD e velocità del PC</option>
+          <option>Ritiro e riconsegna a domicilio</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Marca e modello del dispositivo e cosa è successo: es. caduto ieri, schermo nero ma squilla ancora..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto con il preventivo indicativo.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email del negozio e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">RiparaTech Point<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Centro di riparazione smartphone, tablet e PC a Termini Imerese: schermi e batterie sostituiti in giornata, recupero dati e prezzi scritti prima di iniziare, dal 2013.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Imera 19<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@riparatech-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 19:00</li>
+          <li>Sabato: 9:00 – 13:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Ritiro e riconsegna: in zona, su prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#schermi">Sostituzione schermi</a></li>
+          <li><a href="servizi.html#batterie">Batterie e ricarica</a></li>
+          <li><a href="servizi.html#pc">Riparazione PC e notebook</a></li>
+          <li><a href="servizi.html#dati">Recupero dati</a></li>
+          <li><a href="prezzi.html">Listino riparazioni</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> RiparaTech Point — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
