@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Libreria Pagina Viva | Termini Imerese, Via Bagni 4</title>
+<meta name="description" content="Contatti della Libreria Pagina Viva: Via Bagni 4, Termini Imerese (PA). Orari Lun–Sab 9:00–13:00 e 16:00–19:30. Prenota testi scolastici e ordina i tuoi libri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 6c-1.5-1.6-3.4-2-6-2H2v16h4c2.6 0 4.5.4 6 2 1.5-1.6 3.4-2 6-2h4V4h-4c-2.6 0-4.5.4-6 2zm0 13.7C10.7 18.5 8.9 18 6.5 18H4V6h2.5c2.4 0 4.2.5 5.5 1.7v12zm2-12C15.3 6.5 17.1 6 19.5 6H20v12h-1.5c-2.4 0-4.2.5-5.5 1.7V7.7z" transform="scale(0.92) translate(1,0)"/></svg>
+      </span>
+      <span class="logo-testo">Libreria Pagina Viva<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Chiedi un titolo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e ordini</h1>
+    <p>Scrivici per un titolo, per la lista dei testi scolastici o per un consiglio di lettura: ti rispondiamo entro un giorno lavorativo.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Libreria Pagina Viva</strong><br>Via Bagni 4<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@libreriapaginaviva-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Siamo in centro, a pochi passi dalla piazza principale: la vetrina con le novità della settimana è il nostro segno di riconoscimento.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 13:00 · 16:00 – 19:30</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">A settembre, per i testi scolastici, facciamo orario continuato 9:00 – 19:30 dal lunedì al sabato.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione della libreria">
+        <span class="pin">📍</span>
+        <strong>Via Bagni 4 — Termini Imerese</strong>
+        <p>In pieno centro storico, raggiungibile a piedi da tutto il paese e con parcheggio nelle vie vicine.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Scrivici la tua richiesta</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: per gli ordini ti avvisiamo noi quando il libro è pronto da ritirare al banco.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo avvisarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Ordine di un libro</option>
+          <option>Prenotazione testi scolastici</option>
+          <option>Consiglio di lettura o regalo</option>
+          <option>Eventi e presentazioni</option>
+          <option>Reparto bambini e ragazzi</option>
+          <option>Cartoleria, stampe e rilegature</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Titolo e autore del libro che cerchi, oppure la scuola e la classe per i testi scolastici..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per confermarti disponibilità e tempi.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email della libreria e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Libreria Pagina Viva<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Libreria e cartoleria indipendente a Termini Imerese dal 1998: novità e catalogo, testi scolastici su prenotazione, eventi con gli autori e tutto per la scuola e l'ufficio.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Bagni 4<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@libreriapaginaviva-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00 · 16:00 – 19:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Settembre: orario continuato per i testi scolastici</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#novita">Novità e catalogo</a></li>
+          <li><a href="servizi.html#scolastici">Testi scolastici</a></li>
+          <li><a href="servizi.html#ordini">Ordini e ritiro in negozio</a></li>
+          <li><a href="servizi.html#cartoleria">Cartoleria</a></li>
+          <li><a href="prezzi.html">Servizi e tariffe</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Libreria Pagina Viva — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
