@@ -1,97 +1,277 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gioielleria Preziosa — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#b7791f;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gioielleria Preziosa — Gioielleria a Termini Imerese | Oro, fedi, orologi e laboratorio orafo</title>
+<meta name="description" content="Gioielleria Preziosa a Termini Imerese dal 1978: gioielli in oro e pietre preziose, fedi nuziali, orologi delle migliori marche, creazioni su misura, riparazioni e valutazione gratuita dell'oro usato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Gioielleria Preziosa</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
+<div class="barra-demo"><strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così? <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18"/><path d="M9.5 3L8 9l4 12"/><path d="M14.5 3L16 9l-4 12"/></svg></span>
+      <span class="logo-testo">Gioielleria Preziosa<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una consulenza</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<div class="hero" id="home">
-  <h1>Brilla in ogni occasione</h1>
-  <p>Gioielli, orologi e idee regalo per i momenti che contano, con assistenza e garanzia.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno elegante della Gioielleria Preziosa con vetrine illuminate">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ Dal 1978 — tre generazioni di arte orafa a Termini Imerese</span>
+      <h1>L'oro che racconta <em>la vostra storia</em></h1>
+      <p>Gioielli in oro e pietre preziose, fedi nuziali, orologi delle migliori marche e un laboratorio orafo interno: ogni pezzo è garantito, certificato e scelto con voi, senza fretta.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una consulenza</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></span>
+      <div><h3>Garanzia e certificati</h3><p>Ogni gioiello con pietre è accompagnato da certificato di garanzia e scheda con caratura, peso e caratteristiche.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18"/></svg></span>
+      <div><h3>Laboratorio interno</h3><p>Creazioni su misura, riparazioni e incisioni fatte nel nostro laboratorio: il vostro gioiello non lascia mai la bottega.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div><h3>Valutazione oro gratuita</h3><p>Pesiamo e valutiamo il vostro oro usato davanti a voi, con la quotazione ufficiale del giorno. Senza impegno.</p></div>
+    </div>
+  </div>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Gioielleria Preziosa è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Gioielli oro e argento</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Orologi delle migliori marche</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Incisioni personalizzate</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Riparazioni e restauri</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Valutazione usato</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dalla fede nuziale al gioiello su misura</h2>
+      <p>Sei reparti, un'unica cura: quella di una bottega orafa di famiglia che dal 1978 accompagna i momenti importanti della vita dei suoi clienti.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/anelli.jpg" alt="Anelli in oro con pietre preziose in vetrina">
+        <div class="scheda-corpo">
+          <h3>Gioielli in oro e pietre preziose</h3>
+          <p>Anelli, collane, orecchini e bracciali in oro 18 carati con diamanti, zaffiri, smeraldi e rubini certificati: pezzi pronti da indossare o da regalare.</p>
+          <p class="prezzo-da">Anello in oro 18 kt <span>da 149€</span></p>
+          <a href="servizi.html#gioielli">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/fedi.jpg" alt="Coppia di fedi nuziali in oro giallo">
+        <div class="scheda-corpo">
+          <h3>Fedi nuziali e cerimonia</h3>
+          <p>La coppia di fedi è il simbolo che resta per sempre: classiche, francesine, con diamanti o incise a mano, le scegliete insieme provandole in negozio.</p>
+          <p class="prezzo-da">Fede in oro giallo <span>da 190€</span></p>
+          <a href="servizi.html#fedi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/orologi.jpg" alt="Orologio di lusso al polso">
+        <div class="scheda-corpo">
+          <h3>Orologi delle migliori marche</h3>
+          <p>Segnatempo delle migliori marche per uomo e donna, dal classico elegante allo sportivo: assistenza e garanzia ufficiale incluse.</p>
+          <p class="prezzo-da">Orologio da donna <span>da 129€</span></p>
+          <a href="servizi.html#orologi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/misura.jpg" alt="Mani dell'orafo che lavorano un anello in oro">
+        <div class="scheda-corpo">
+          <h3>Creazioni su misura in laboratorio</h3>
+          <p>Un disegno, una pietra di famiglia, un'idea: nel nostro laboratorio interno nasce il gioiello unico che esiste solo per voi, dal bozzetto alla consegna.</p>
+          <p class="prezzo-da">Creazione su misura <span>da 250€</span></p>
+          <a href="servizi.html#su-misura">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/laboratorio.jpg" alt="Orefice al banco di lavoro nel laboratorio orafo">
+        <div class="scheda-corpo">
+          <h3>Riparazioni, incisioni e rhodiatura</h3>
+          <p>Catene rotte, chiusure da rifare, anelli da allargare, incisioni con nomi e date, rhodiatura per ridare luce all'oro bianco: quasi tutto in sede.</p>
+          <p class="prezzo-da">Incisione su gioiello <span>da 15€</span></p>
+          <a href="servizi.html#riparazioni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/vetrina.jpg" alt="Vetrina elegante della gioielleria con espositori">
+        <div class="scheda-corpo">
+          <h3>Valutazione e ritiro oro usato</h3>
+          <p>Valutiamo gratuitamente il vostro oro usato con quotazione del giorno, bilancia a vista e pagamento immediato: trasparenza totale, davanti a voi.</p>
+          <p class="prezzo-da">Valutazione oro usato <span>gratuita</span></p>
+          <a href="servizi.html#valutazione-oro">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Gioielli oro e argento</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Orologi delle migliori marche</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Incisioni personalizzate</p></div>
-      <div class="tile"><div class="shape"></div><p>Riparazioni e restauri</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Una bottega di famiglia, la garanzia di sempre</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Da noi non trovate commessi a rotazione, ma le stesse persone da decenni: chi vi vende una fede oggi è chi ve la inciderà, la luciderà tra vent'anni e accoglierà i vostri figli per le loro. È questo il valore di una gioielleria di famiglia.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Certificato su ogni pietra</strong> — diamanti e pietre preziose sempre accompagnati da garanzia scritta e scheda gemmologica.</span></li>
+        <li><span><strong>Laboratorio in sede</strong> — riparazioni, incisioni e creazioni eseguite dai nostri orafi, senza spedizioni a terzi.</span></li>
+        <li><span><strong>Prezzi chiari «da»</strong> — listino esposto e preventivo scritto prima di ogni lavorazione su misura.</span></li>
+        <li><span><strong>Assistenza nel tempo</strong> — lucidatura, controllo delle griffe e verifica delle chiusure per i gioielli acquistati da noi.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>1978</strong><span>anno di fondazione</span></div>
+        <div class="numero"><strong>3</strong><span>generazioni di orafi</span></div>
+        <div class="numero"><strong>4.800+</strong><span>coppie di fedi consegnate</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/laboratorio.jpg" alt="L'orafo della Gioielleria Preziosa al banco di lavoro">
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La bottega</span>
+      <h2>Vetrine da guardare, gioielli da provare</h2>
+      <p>Entrate anche solo per un consiglio: le vetrine si guardano con gli occhi, ma un gioiello si sceglie tenendolo tra le mani.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/vetrina.jpg" alt="Vetrina della gioielleria con gioielli esposti">
+      <img src="img/anelli.jpg" alt="Anelli in oro in macrofotografia">
+      <img src="img/fedi.jpg" alt="Fedi nuziali in oro giallo">
+      <img src="img/orologi.jpg" alt="Orologio di lusso al polso">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Gioielleria Preziosa<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>I clienti che ci affidano i loro momenti più belli</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Le fedi le abbiamo scelte qui come i miei genitori quarant'anni fa. Ce le hanno incise a mano con la data e sono semplicemente perfette.»</p>
+        <footer>Valentina R.<small>Termini Imerese — Fedi nuziali</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Con la pietra della nonna mi hanno creato un anello su misura seguendo il mio disegno. Quando l'ho visto finito mi sono commossa.»</p>
+        <footer>Graziella M.<small>Cefalù — Creazione su misura</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ho portato l'oro vecchio di famiglia: pesato e valutato davanti a me, con la quotazione del giorno spiegata voce per voce. Massima correttezza.»</p>
+        <footer>Salvatore D.<small>Caccamo — Valutazione oro usato</small></footer>
+      </blockquote>
+    </div>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo serve per le fedi su misura?</button>
+        <div class="faq-risposta"><p>Per una coppia di fedi su misura servono in genere da 2 a 4 settimane dalla conferma del modello: il tempo dipende da incisioni, pietre e finiture scelte. Per le cerimonie consigliamo di venire almeno un mese prima; in negozio trovate comunque un'ampia scelta di fedi pronte, da incidere in pochi giorni.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto durano le riparazioni più comuni?</button>
+        <div class="faq-risposta"><p>Le lavorazioni semplici — saldatura di una catena, sostituzione di una chiusura, lucidatura — richiedono da 2 a 5 giorni lavorativi. Interventi più delicati, come il rifacimento di una griffe o la rimessa a misura con pietre, possono richiedere 7–10 giorni: alla consegna del gioiello vi diciamo subito il tempo esatto, scritto sulla ricevuta.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona il ritiro dell'oro usato?</button>
+        <div class="faq-risposta"><p>Portate i vostri oggetti in oro con un documento d'identità: li pesiamo davanti a voi su bilancia verificata, verifichiamo il titolo (375, 585 o 750) e applichiamo la quotazione ufficiale del giorno. La valutazione è gratuita e senza impegno; se accettate, il pagamento è immediato secondo le modalità previste dalla legge.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">I gioielli con pietre hanno il certificato?</button>
+        <div class="faq-risposta"><p>Sì: ogni gioiello con diamanti o pietre preziose è accompagnato dal certificato di garanzia della gioielleria con caratura, peso, colore e purezza della pietra, oltre alla garanzia sul titolo dell'oro 750 (18 carati). Per i diamanti sopra una certa caratura forniamo anche certificato gemmologico di istituto riconosciuto.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Un gioiello si sceglie dal vivo, con calma</h2>
+      <p>Passate in negozio per provare fedi, anelli e orologi, o per una valutazione gratuita del vostro oro usato: vi accogliamo noi, come in famiglia.</p>
+      <a class="pulsante" href="contatti.html">Prenota una consulenza gratuita</a>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Gioielleria Preziosa<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Gioielleria di famiglia a Termini Imerese dal 1978: gioielli in oro e pietre preziose, fedi nuziali, orologi delle migliori marche e un laboratorio orafo interno per creazioni su misura e riparazioni.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Corso Umberto I 8<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@gioielleriapreziosa-esempio.it">info@gioielleriapreziosa-esempio.it</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Lunedì – Sabato: 16:00 – 20:00</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#gioielli">Gioielli in oro e pietre</a></li>
+          <li><a href="servizi.html#fedi">Fedi nuziali e cerimonia</a></li>
+          <li><a href="servizi.html#orologi">Orologi delle migliori marche</a></li>
+          <li><a href="servizi.html#su-misura">Creazioni su misura</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Gioielleria Preziosa — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
