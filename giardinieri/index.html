@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giardini Verdi — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#d35400;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giardini Verdi — Giardinaggio e manutenzione del verde a Termini Imerese</title>
+<meta name="description" content="Giardini Verdi a Termini Imerese: progettazione giardini, manutenzione programmata per ville e condomini, potature, impianti di irrigazione, prato pronto e cura delle piante. Sopralluogo gratuito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Giardini Verdi</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Il tuo giardino, curato tutto l&#x27;anno</h1>
-  <p>Progettazione, realizzazione e manutenzione di giardini e aree verdi.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Giardini Verdi è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Progettazione aree verdi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Manutenzione programmata</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Potature e abbattimenti</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Impianti di irrigazione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Prati e siepi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path fill="#ffffff" d="M20.5 3.5C12 3.8 5.6 6.9 4.2 13.2c-.7 3.2.3 6.3.3 6.3s3.1 1 6.3.3C17.1 18.4 20.2 12 20.5 3.5z"/><path d="M5 19C7.5 12.5 12.5 7.5 19 5" fill="none" stroke="#2e6b34" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo-testo">Giardini Verdi<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Sopralluogo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Giardino mediterraneo curato con prato verde, ulivi e aiuole fiorite">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 210 recensioni dei nostri clienti</span>
+      <h1>Un giardino curato, <em>tutto l'anno</em></h1>
+      <p>Progettiamo e manteniamo giardini, ville e spazi verdi condominiali a Termini Imerese e dintorni: tu goditi il verde, alle potature, al prato e all'irrigazione pensiamo noi.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Richiedi il sopralluogo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Progettazione aree verdi</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Manutenzione programmata</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Potature e abbattimenti</p></div>
-      <div class="tile"><div class="shape"></div><p>Impianti di irrigazione</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div>
+        <h3>Sopralluogo gratuito</h3>
+        <p>Veniamo a vedere il tuo giardino, ascoltiamo cosa desideri e ti consegniamo un preventivo scritto, senza impegno.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 8-10 5 2 8 6 8 10a7 7 0 0 1-7 7z"/><path d="M12 22v-8"/></svg></span>
+      <div>
+        <h3>Smaltimento verde incluso</h3>
+        <p>Erba, ramaglie e sfalci non restano da te: li carichiamo e li smaltiamo noi, lasciando tutto pulito e in ordine.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Interventi puntuali</h3>
+        <p>Calendario di manutenzione programmato e condiviso: sai sempre quando passiamo e cosa faremo in quella visita.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dal progetto alla manutenzione, un solo referente per il tuo verde</h2>
+      <p>Giardini privati, ville, condomini e strutture ricettive: squadre proprie, attrezzatura professionale e la garanzia di un lavoro fatto a regola d'arte.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/progettazione.jpg" alt="Giardino progettato con vialetto in pietra, aiuole e piante ornamentali">
+        <div class="scheda-corpo">
+          <h3>Progettazione giardini</h3>
+          <p>Disegniamo giardini mediterranei belli e facili da mantenere: planimetria, scelta delle piante adatte al nostro clima e preventivo voce per voce.</p>
+          <p class="prezzo-da">Progetto completo <span>da 250€</span></p>
+          <a href="servizi.html#progettazione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/manutenzione.jpg" alt="Giardiniere che rifila una siepe verde con il tagliasiepi">
+        <div class="scheda-corpo">
+          <h3>Manutenzione programmata</h3>
+          <p>Contratti mensili per ville e condomini: taglio prato, siepi, pulizia aiuole e controllo irrigazione con passaggi fissi tutto l'anno.</p>
+          <p class="prezzo-da">Contratto mensile <span>da 90€/mese</span></p>
+          <a href="servizi.html#manutenzione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/potature.jpg" alt="Operatore che pota i rami di un albero con la motosega">
+        <div class="scheda-corpo">
+          <h3>Potature e abbattimenti</h3>
+          <p>Potature di alberi ad alto fusto, palme e ulivi, anche in tree climbing o con piattaforma aerea, e abbattimenti controllati in sicurezza.</p>
+          <p class="prezzo-da">Potatura <span>da 60€</span></p>
+          <a href="servizi.html#potature">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/irrigazione.jpg" alt="Impianto di irrigazione a pioggia che bagna un prato verde">
+        <div class="scheda-corpo">
+          <h3>Impianti di irrigazione</h3>
+          <p>Impianti automatici a scomparsa e a goccia con centralina programmabile: acqua solo dove e quando serve, senza sprechi.</p>
+          <p class="prezzo-da">Impianto completo <span>da 390€</span></p>
+          <a href="servizi.html#irrigazione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/prato.jpg" alt="Prato verde uniforme appena curato in un giardino residenziale">
+        <div class="scheda-corpo">
+          <h3>Prato pronto e semina</h3>
+          <p>Prato in zolle pronto in un giorno oppure semina tradizionale con preparazione del terreno, concimazione e prime cure incluse.</p>
+          <p class="prezzo-da">Prato pronto posato <span>da 14€/m²</span></p>
+          <a href="servizi.html#prato">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cura.jpg" alt="Giardiniere che nebulizza un trattamento sulle foglie di una pianta">
+        <div class="scheda-corpo">
+          <h3>Disinfestazione e cura piante</h3>
+          <p>Trattamenti contro afidi, cocciniglia, processionaria e punteruolo rosso, concimazioni e cure mirate per piante in sofferenza.</p>
+          <p class="prezzo-da">Trattamento <span>da 45€</span></p>
+          <a href="servizi.html#cura-piante">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Il verde è un mestiere: noi lo facciamo da sempre</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un giardino non si cura con una passata ogni tanto: serve metodo, stagionalità e occhio esperto. Per questo ogni cliente ha un piano di interventi scritto, una squadra di riferimento e foto di fine lavoro a ogni passaggio.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Squadre proprie e assicurate</strong> — personale nostro, formato e coperto da assicurazione per ogni intervento, anche in quota.</span></li>
+        <li><span><strong>Preventivo scritto e dettagliato</strong> — sai prima cosa faremo, quanto costa e cosa è incluso: smaltimento sempre compreso.</span></li>
+        <li><span><strong>Piante adatte al nostro clima</strong> — essenze mediterranee che resistono a caldo e siccità, per giardini belli con meno acqua.</span></li>
+        <li><span><strong>Un solo referente</strong> — dalla progettazione alla manutenzione parli sempre con la stessa persona, che conosce il tuo giardino.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>16+</strong><span>anni di esperienza</span></div>
+        <div class="numero"><strong>340</strong><span>giardini seguiti</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti che rinnovano</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/squadra.jpg" alt="Due giardinieri di Giardini Verdi al lavoro tra le aiuole di un parco">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Giardini Verdi<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri lavori</span>
+      <h2>Giardini che curiamo, stagione dopo stagione</h2>
+      <p>Prati, siepi, ulivi e aiuole fiorite: qualche scatto dai giardini che seguiamo tra Termini Imerese e la costa.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Giardino mediterraneo con prato e ulivi">
+      <img src="img/manutenzione.jpg" alt="Rifinitura di una siepe">
+      <img src="img/prato.jpg" alt="Prato verde appena curato">
+      <img src="img/terrazza.jpg" alt="Ulivo in vaso di terracotta su una terrazza mediterranea">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che non devono più pensare al giardino</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Da quando ho il contratto mensile il giardino è sempre in ordine senza che debba chiamare nessuno. Passano, fanno tutto e mi mandano le foto: impeccabili.»</p>
+        <footer>Rosa G.<small>Termini Imerese — Manutenzione programmata</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ci hanno rifatto il giardino da zero: progetto chiaro, prato pronto in una settimana e impianto di irrigazione che ha dimezzato i consumi d'acqua.»</p>
+        <footer>Marco T.<small>Trabia — Progettazione e prato pronto</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Amministro tre condomini e li ho scelti per le aree verdi comuni: puntuali, preventivi rispettati e smaltimento sempre incluso. Mai una lamentela dai condòmini.»</p>
+        <footer>Avv. Laura S.<small>Cefalù — Manutenzione condomini</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ogni quanto va fatta la manutenzione del giardino?</button>
+        <div class="faq-risposta"><p>Dipende da stagione e tipo di verde: in primavera ed estate consigliamo un passaggio ogni 10–15 giorni (il prato cresce in fretta), in autunno e inverno basta un passaggio al mese dedicato a siepi, pulizia e potature. Nel contratto costruiamo insieme un calendario su misura per il tuo giardino, così non paghi passaggi che non servono.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Lo smaltimento del verde è incluso nel prezzo?</button>
+        <div class="faq-risposta"><p>Sì, sempre. Erba tagliata, ramaglie, foglie e residui di potatura li carichiamo noi e li conferiamo nelle piattaforme autorizzate: il costo è già compreso nel preventivo, senza sorprese e senza sacchi dimenticati in giardino.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il sopralluogo è davvero gratuito?</button>
+        <div class="faq-risposta"><p>Sì. Veniamo a vedere il giardino, misuriamo gli spazi, verifichiamo lo stato di piante, prato e irrigazione e ti consegniamo un preventivo scritto e dettagliato. Potrai valutarlo con calma: nessun obbligo di affidarci i lavori.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Potete salvare una pianta che sta morendo?</button>
+        <div class="faq-risposta"><p>Spesso sì, se si interviene in tempo. Nella maggior parte dei casi il problema è un parassita, un fungo o un errore di irrigazione: con la diagnosi durante il sopralluogo stabiliamo la cura — trattamento, potatura di risanamento o correzione dell'acqua — e ti diciamo con onestà se la pianta è recuperabile.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronto a vedere il tuo giardino come lo hai sempre immaginato?</h2>
+      <p>Richiedi il sopralluogo gratuito: misuriamo, ascoltiamo le tue idee e ti consegniamo un preventivo chiaro, con smaltimento verde sempre incluso.</p>
+      <a class="pulsante" href="contatti.html">Richiedi il sopralluogo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Giardini Verdi<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Giardinaggio e manutenzione del verde a Termini Imerese: progettazione giardini, manutenzione programmata di ville e condomini, potature, irrigazione e prato pronto.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via delle Rose 15<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@giardiniverdi-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 7:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Sopralluoghi: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#progettazione">Progettazione giardini</a></li>
+          <li><a href="servizi.html#manutenzione">Manutenzione programmata</a></li>
+          <li><a href="servizi.html#potature">Potature e abbattimenti</a></li>
+          <li><a href="servizi.html#irrigazione">Impianti di irrigazione</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Giardini Verdi — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
