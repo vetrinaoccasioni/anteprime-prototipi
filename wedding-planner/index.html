@@ -1,97 +1,128 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sogno di Nozze — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6a1b9a;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sogno di Nozze — Wedding Planner a Termini Imerese | Il vostro matrimonio, senza pensieri</title>
+<meta name="description" content="Sogno di Nozze, wedding planner a Termini Imerese: organizzazione completa, coordinamento del giorno, allestimenti e destination wedding in Sicilia. Un solo matrimonio per data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Sogno di Nozze</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Voi sognate, noi organizziamo</h1>
-  <p>Organizzazione completa del matrimonio: dal primo incontro al grande giorno.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Sogno di Nozze è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Organizzazione completa</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Coordinamento del giorno</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Scelta fornitori</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Allestimenti e fiori</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Budget sotto controllo</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8"><circle cx="9" cy="14" r="5.2"/><circle cx="15" cy="14" r="5.2"/><path d="M9 8.8L12 5l3 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="logo-testo">Sogno di Nozze<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav><ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Primo incontro gratuito</a></li>
+    </ul></nav>
   </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Cerimonia di matrimonio all'aperto in Sicilia al tramonto">
+  <div class="contenitore"><div class="hero-contenuto">
+    <span class="hero-badge">♥ Un solo matrimonio per data — mai due eventi lo stesso giorno</span>
+    <h1><span class="accento-script">Sogno di Nozze</span>Il vostro matrimonio, <em>senza pensieri</em></h1>
+    <p>Organizziamo matrimoni a Termini Imerese e in tutta la Sicilia: curiamo ogni dettaglio con una rete di fornitori locali selezionati, così voi arrivate al grande giorno sereni e presenti.</p>
+    <div class="hero-azioni"><a class="pulsante" href="contatti.html">Primo incontro gratuito</a><a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a></div>
+  </div></div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Organizzazione completa</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Coordinamento del giorno</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Scelta fornitori</p></div>
-      <div class="tile"><div class="shape"></div><p>Allestimenti e fiori</p></div>
+<div class="contenitore"><div class="striscia rivela">
+  <div class="striscia-item"><span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><h3>Un solo matrimonio per data</h3><p>Quando la data è vostra, è solo vostra: tutta la squadra lavora per un unico evento, senza corse tra una festa e l'altra.</p></div></div>
+  <div class="striscia-item"><span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></span><div><h3>Fornitori locali selezionati</h3><p>Fioristi, fotografi, musicisti e pasticceri del territorio che conosciamo di persona e abbiamo visto all'opera, matrimonio dopo matrimonio.</p></div></div>
+  <div class="striscia-item"><span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 1.6 2.6 5 3.2 5 1.4 5 3.3-2.2 3-5 3-5-1.1-5-3"/></svg></span><div><h3>Budget sempre sotto controllo</h3><p>Un foglio budget condiviso e aggiornato a ogni scelta: sapete sempre quanto avete speso, quanto resta e dove conviene investire.</p></div></div>
+</div></div>
+<section class="sezione"><div class="contenitore">
+  <div class="intestazione-sezione rivela"><span class="occhiello">I nostri servizi</span><h2>Dal primo «sì» alla confettata finale</h2><p>Potete affidarci tutto, solo il giorno del matrimonio o solo la partenza: ogni percorso è costruito intorno a voi, al vostro stile e al vostro budget.</p></div>
+  <div class="griglia-servizi"><article class="scheda rivela"><img src="img/completa.jpg" alt="Wedding planner che sistema con cura un tavolo del ricevimento"><div class="scheda-corpo"><h3>Organizzazione completa</h3><p>Dal primo incontro al taglio della torta: idea, budget, fornitori, allestimenti e regia del giorno. Voi pensate solo a emozionarvi.</p><p class="prezzo-da">Organizzazione completa <span>da 1.500€</span></p><a href="servizi.html#completa">Scopri di più →</a></div></article>
+<article class="scheda rivela"><img src="img/cerimonia.jpg" alt="Cerimonia all'aperto in Sicilia con gli sposi durante le promesse"><div class="scheda-corpo"><h3>Coordinamento del giorno</h3><p>Avete organizzato tutto voi? Noi coordiniamo fornitori, tempi e imprevisti il giorno del matrimonio, perché scorra liscio dall'inizio alla fine.</p><p class="prezzo-da">Coordinamento <span>da 590€</span></p><a href="servizi.html#coordinamento">Scopri di più →</a></div></article>
+<article class="scheda rivela"><img src="img/moodboard.jpg" alt="Moodboard del matrimonio con palette colori cipria e salvia, tessuti e partecipazioni"><div class="scheda-corpo"><h3>Consulenza e avvio fai-da-te guidato</h3><p>Per chi vuole organizzare da sé ma con una rotta chiara: palette, stile, scaletta dei mesi e lista fornitori, poi camminate con le vostre gambe.</p><p class="prezzo-da">Consulenza di avvio <span>da 150€</span></p><a href="servizi.html#consulenza">Scopri di più →</a></div></article>
+<article class="scheda rivela"><img src="img/centrotavola.jpg" alt="Centrotavola con rose cipria, ranuncoli e candele su tavolo apparecchiato"><div class="scheda-corpo"><h3>Allestimenti e scenografie</h3><p>Archi di cerimonia, centrotavola, tableau, angolo confettata e luci: scenografie coerenti con la palette scelta, curate nel dettaglio.</p><p class="prezzo-da">Allestimento completo <span>da 690€</span></p><a href="servizi.html#allestimenti">Scopri di più →</a></div></article>
+<article class="scheda rivela"><img src="img/inviti.jpg" alt="Partecipazioni di matrimonio eleganti con nastri e fiori"><div class="scheda-corpo"><h3>Scelta fornitori e budget</h3><p>Location, catering, foto, musica, fiori e torta: vi presentiamo solo fornitori locali selezionati e teniamo il budget sotto controllo, voce per voce.</p><p class="prezzo-da">Gestione fornitori e budget <span>da 390€</span></p><a href="servizi.html#fornitori">Scopri di più →</a></div></article>
+<article class="scheda rivela"><img src="img/sposi.jpg" alt="Sposi in una location siciliana con vista sulle colline"><div class="scheda-corpo"><h3>Matrimoni intimi e destination in Sicilia</h3><p>Pochi invitati o ospiti da lontano: matrimoni intimi e destination wedding tra Cefalù, le Madonie e la costa, con accoglienza curata per tutti.</p><p class="prezzo-da">Matrimonio intimo <span>da 990€</span></p><a href="servizi.html#destination">Scopri di più →</a></div></article>
+</div>
+</div></section>
+<section class="sezione sezione-alt"><div class="contenitore due-colonne">
+  <div class="rivela"><span class="occhiello">Perché sceglierci</span><h2>La calma di chi fa solo questo, e lo fa per voi</h2>
+  <p style="color:var(--testo-soft);margin-top:12px">Un matrimonio dura un giorno, ma si prepara in mesi. Il nostro lavoro è trasformare quei mesi in un percorso piacevole: decisioni una alla volta, scadenze chiare e qualcuno che risponde al telefono quando arriva il panico delle piccole cose.</p>
+  <ul class="elenco-spunta">
+    <li><span><strong>Un solo matrimonio per data</strong> — niente doppioni: la vostra giornata ha tutta la nostra attenzione.</span></li>
+    <li><span><strong>Rete locale vera</strong> — fornitori di Termini Imerese, Cefalù e Palermo provati sul campo, niente nomi presi da internet.</span></li>
+    <li><span><strong>Budget trasparente</strong> — preventivo per voci e foglio spese condiviso, aggiornato dopo ogni conferma.</span></li>
+    <li><span><strong>Regia discreta il giorno stesso</strong> — coordiniamo tutto da dietro le quinte: voi non dovete chiedere nulla a nessuno.</span></li>
+  </ul>
+  <div class="numeri"><div class="numero"><strong>120+</strong><span>matrimoni seguiti</span></div><div class="numero"><strong>40+</strong><span>fornitori locali selezionati</span></div><div class="numero"><strong>12</strong><span>mesi di percorso medio insieme</span></div></div></div>
+  <div class="rivela"><img class="foto-arrotondata" src="img/completa.jpg" alt="La wedding planner sistema i calici e le posate su un tavolo del ricevimento"></div>
+</div></section>
+<section class="sezione"><div class="contenitore">
+  <div class="intestazione-sezione rivela"><span class="occhiello">Galleria</span><h2>Colori cipria e salvia, luce siciliana</h2><p>Qualche immagine dai matrimoni e dagli allestimenti che ci rappresentano di più.</p></div>
+  <div class="anteprima-galleria rivela"><img src="img/centrotavola.jpg" alt="Centrotavola cipria e salvia"><img src="img/bouquet.jpg" alt="Sposa con bouquet di rose cipria"><img src="img/cerimonia.jpg" alt="Cerimonia all'aperto tra le rocce siciliane"><img src="img/torta.jpg" alt="Torta nuziale decorata con fiori"></div>
+  <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+</div></section>
+<section class="sezione sezione-alt"><div class="contenitore">
+  <div class="intestazione-sezione rivela"><span class="occhiello">Dicono di noi</span><h2>Coppie che hanno detto «sì» senza stress</h2></div>
+  <div class="griglia-testimonianze">
+    <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Il giorno del matrimonio non ho guardato l'orologio nemmeno una volta. Quando il fotografo è arrivato in ritardo, loro lo sapevano già e avevano spostato tutto: io l'ho scoperto a festa finita.»</p><footer>Martina e Davide<small>Termini Imerese — Organizzazione completa</small></footer></blockquote>
+    <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Avevamo organizzato quasi tutto da soli, ma il coordinamento del giorno ha cambiato tutto: fornitori guidati, tempi perfetti e noi liberi di goderci amici e famiglia.»</p><footer>Giulia e Marco<small>Cefalù — Coordinamento del giorno</small></footer></blockquote>
+    <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Ci siamo sposati in Sicilia con ospiti arrivati da tre paesi diversi. Transfer, hotel, cena di benvenuto e cerimonia in giardino: tutto fila liscio e i nostri invitati ne parlano ancora.»</p><footer>Sara e Thomas<small>Palermo — Destination wedding</small></footer></blockquote>
   </div>
-</section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+</div></section>
+<section class="sezione"><div class="contenitore">
+  <div class="intestazione-sezione rivela"><span class="occhiello">Domande frequenti</span><h2>Le domande che ogni coppia ci fa</h2></div>
+  <div class="faq rivela">
+    <div class="faq-item"><button class="faq-domanda" type="button">Quanto tempo prima bisogna iniziare a organizzare?</button><div class="faq-risposta"><p>L'ideale è partire 12–18 mesi prima, soprattutto se volete un sabato tra maggio e settembre: location e fornitori migliori si prenotano con largo anticipo. Detto questo, abbiamo organizzato matrimoni completi anche in 5–6 mesi: in quel caso si lavora con decisioni più rapide e una lista di priorità molto chiara.</p></div></div>
+    <div class="faq-item"><button class="faq-domanda" type="button">Quanto costa in media un matrimonio in Sicilia?</button><div class="faq-risposta"><p>Per 80–100 invitati, le coppie che seguiamo spendono in media tra 18.000€ e 30.000€ tutto compreso, ma la forbice è ampia: un matrimonio intimo può stare sotto i 10.000€, mentre le grandi feste in ville storiche li superano. Al primo incontro costruiamo insieme un budget realistico e lo rispettiamo voce per voce.</p></div></div>
+    <div class="faq-item"><button class="faq-domanda" type="button">Possiamo scegliere noi alcuni fornitori?</button><div class="faq-risposta"><p>Certo: se avete già il fotografo del cuore o la pasticceria di famiglia, li integriamo nel piano e li coordiniamo come gli altri. La nostra rete serve a coprire ciò che vi manca con professionisti affidabili, non a sostituire le vostre scelte.</p></div></div>
+    <div class="faq-item"><button class="faq-domanda" type="button">Il primo incontro è davvero gratuito?</button><div class="faq-risposta"><p>Sì, e senza impegno. Dura circa un'ora, in studio a Termini Imerese o in videochiamata: ascoltiamo la vostra storia e le vostre idee, vi spieghiamo i percorsi possibili e vi lasciamo una prima stima di budget. Deciderete poi con calma, senza pressioni.</p></div></div>
   </div>
-</section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Sogno di Nozze<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
-</section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+</div></section>
+<section class="sezione" style="padding-top:0"><div class="contenitore"><div class="invito rivela">
+<span class="accento-script">il vostro giorno</span>
+<h2>Raccontateci il matrimonio che sognate</h2>
+<p>Il primo incontro conoscitivo è gratuito e senza impegno: ci conosciamo, ascoltiamo le vostre idee e vi diciamo con onestà come possiamo aiutarvi — e con quale budget.</p>
+<a class="pulsante" href="contatti.html">Prenota il primo incontro gratuito</a></div></div></section>
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Sogno di Nozze<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Wedding planner a Termini Imerese: un solo matrimonio per data, fornitori locali selezionati e un percorso sereno dalla prima idea al giorno del sì, in Sicilia.</p>
+      </div>
+      <div><h4>Contatti</h4><ul>
+          <li>Via Vittorio Emanuele 88<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@sognodinozze-esempio.it">Scrivici</a></li>
+          <li>Studio su appuntamento</li></ul></div>
+      <div><h4>Orari</h4><ul>
+          <li>Lunedì – Sabato: su appuntamento 10:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Primo incontro conoscitivo gratuito</li></ul></div>
+      <div><h4>Servizi</h4><ul>
+          <li><a href="servizi.html#completa">Organizzazione completa</a></li>
+          <li><a href="servizi.html#coordinamento">Coordinamento del giorno</a></li>
+          <li><a href="servizi.html#consulenza">Consulenza fai-da-te guidato</a></li>
+          <li><a href="servizi.html#allestimenti">Allestimenti e scenografie</a></li>
+          <li><a href="prezzi.html">Pacchetti e prezzi</a></li></ul></div>
+    </div>
+    <div class="piede-base">© <span id="anno"></span> Sogno di Nozze — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
