@@ -1,97 +1,285 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carrozzeria Nuova Linea — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#1565c0;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrozzeria Nuova Linea — Carrozziere a Termini Imerese | Grandine, verniciatura, sinistri</title>
+<meta name="description" content="Carrozzeria Nuova Linea a Termini Imerese: riparazione danni da grandine, verniciatura a forno, cristalli, lucidatura e detailing, gestione sinistri e auto sostitutiva. Perizia e preventivo gratuiti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Titillium+Web:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Carrozzeria Nuova Linea</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Come nuova, in tempi rapidi</h1>
-  <p>Riparazioni di carrozzeria, verniciatura e gestione pratiche assicurative.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Carrozzeria Nuova Linea è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Verniciatura completa</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Riparazione ammaccature</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Lucidatura e detailing</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Gestione sinistri</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Auto sostitutiva</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M3 13.5l1.7-4.6C5.2 7.5 6.3 6.6 7.7 6.6h8.6c1.4 0 2.5.9 3 2.3L21 13.5c.1.2.1.3.1.5v3.1c0 .6-.4 1-1 1h-1c-.6 0-1-.4-1-1v-.6H6v.6c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V14c0-.2 0-.3 0-.5zm4.9-5.4c-.5 0-1 .3-1.2.8L5.5 12h13l-1.2-3.1c-.2-.5-.7-.8-1.2-.8H7.9zM6.7 15.2a1.35 1.35 0 1 0 0-2.7 1.35 1.35 0 0 0 0 2.7zm10.6 0a1.35 1.35 0 1 0 0-2.7 1.35 1.35 0 0 0 0 2.7z"/></svg></span>
+      <span class="logo-testo">Carrozzeria Nuova Linea<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Preventivo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Auto sportiva lucida appena riconsegnata dalla carrozzeria">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 400 recensioni dei nostri clienti</span>
+      <h1>La tua auto torna <em>come nuova</em>, senza pensieri</h1>
+      <p>Grandine, ammaccature, graffi o un sinistro con l'assicurazione da gestire? Da oltre venticinque anni riportiamo le auto di Termini Imerese e dintorni alla loro linea originale: perizia e preventivo sempre gratuiti.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Preventivo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Verniciatura completa</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Riparazione ammaccature</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Lucidatura e detailing</p></div>
-      <div class="tile"><div class="shape"></div><p>Gestione sinistri</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div><h3>Perizia gratuita</h3><p>Valutiamo il danno in officina o dalle tue foto e ti consegniamo un preventivo scritto, voce per voce, senza impegno.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8-7 10-4-2-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div><h3>Garanzia sulla verniciatura</h3><p>Le nostre verniciature sono garantite contro difetti e distacchi: se il colore non tiene, rifacciamo il lavoro a nostre spese.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div><h3>Tempi dichiarati prima</h3><p>Ti diciamo subito quanti giorni serve e ti aggiorniamo durante la lavorazione: niente auto ferme a sorpresa.</p></div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dalla grandine al detailing, un unico referente</h2>
+      <p>Riparazione, verniciatura, cristalli e pratiche assicurative sotto lo stesso tetto: lasci l'auto danneggiata e la riprendi come nuova.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/grandine.jpg" alt="Auto con carrozzeria segnata da numerosi bolli da grandine">
+        <div class="scheda-corpo">
+          <h3>Riparazione danni da grandine e bolli</h3>
+          <p>Tirabolli a freddo senza riverniciare, quando la vernice è integra: la lamiera torna come prima, con i ricambi e i colori originali dell'auto.</p>
+          <p class="prezzo-da">Bolli grandine <span>da 50€ a pannello</span></p>
+          <a href="servizi.html#grandine">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/verniciatura.jpg" alt="Carrozziere che vernicia un'auto dentro la cabina di verniciatura">
+        <div class="scheda-corpo">
+          <h3>Verniciatura forno e ritocchi</h3>
+          <p>Cabina-forno pressurizzata, tinta preparata al campione con spettrofotometro e vernici all'acqua: ritocchi invisibili e riverniciature complete a regola d'arte.</p>
+          <p class="prezzo-da">Ritocco localizzato <span>da 80€</span></p>
+          <a href="servizi.html#verniciatura">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cristalli.jpg" alt="Tecnico al lavoro sulla sostituzione di un parabrezza">
+        <div class="scheda-corpo">
+          <h3>Sostituzione e riparazione cristalli</h3>
+          <p>Parabrezza scheggiato o incrinato? Ripariamo le scheggiature quando possibile e sostituiamo i cristalli con ricambi originali o equivalenti certificati, con calibrazione degli aiuti alla guida.</p>
+          <p class="prezzo-da">Riparazione scheggiatura <span>da 60€</span></p>
+          <a href="servizi.html#cristalli">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/officina.jpg" alt="Interno dell'officina con auto in riparazione sul ponte">
+        <div class="scheda-corpo">
+          <h3>Gestione pratiche assicurative e sinistri</h3>
+          <p>Denuncia, perizia, foto e trattativa con la compagnia: seguiamo noi tutta la burocrazia del sinistro e, dove previsto, applichiamo la cessione del credito, così non anticipi nulla.</p>
+          <p class="prezzo-da">Perizia e pratica <span>gratuite</span></p>
+          <a href="servizi.html#sinistri">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/lucidatura.jpg" alt="Lucidatura professionale della carrozzeria con rotorbitale">
+        <div class="scheda-corpo">
+          <h3>Lucidatura e detailing</h3>
+          <p>Correzione dei difetti della vernice, rimozione di graffi leggeri e ologrammi, protezione ceramica e sanificazione degli interni: l'auto torna a brillare come in concessionaria.</p>
+          <p class="prezzo-da">Lucidatura completa <span>da 150€</span></p>
+          <a href="servizi.html#detailing">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/soccorso.jpg" alt="Carro attrezzi che carica un'auto da soccorrere">
+        <div class="scheda-corpo">
+          <h3>Auto sostitutiva e soccorso</h3>
+          <p>Non resti mai a piedi: auto sostitutiva per tutta la durata della riparazione e soccorso con carro attrezzi nella zona di Termini Imerese e dintorni.</p>
+          <p class="prezzo-da">Auto sostitutiva <span>da 25€ al giorno</span></p>
+          <a href="servizi.html#sostitutiva">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Precisione da artigiani, attrezzature da grande officina</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un bollo si può tirare in due modi: in fretta, o bene. Noi lavoriamo con banco di riscontro, cabina-forno pressurizzata e tinta preparata al campione, ma soprattutto con una regola semplice: l'auto esce solo quando non si vede più dove era il danno.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Sinistro gestito per intero</strong> — denuncia, perizia e rapporti con la compagnia li curiamo noi, anche con cessione del credito.</span></li>
+        <li><span><strong>Colore perfetto</strong> — spettrofotometro e provini di tinta prima della verniciatura, per ritocchi davvero invisibili.</span></li>
+        <li><span><strong>Preventivo scritto e rispettato</strong> — se in corso d'opera emerge un danno nascosto, ti avvisiamo prima di toccarlo.</span></li>
+        <li><span><strong>Auto sostitutiva</strong> — resti in movimento per tutta la durata della riparazione.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>25+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>4.800</strong><span>auto riconsegnate</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti che ci consigliano</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/consegna.jpg" alt="Consegna al cliente di un'auto riparata e lucidata">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Carrozzeria Nuova Linea<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">L'officina</span>
+      <h2>Dentro la Nuova Linea: cabina-forno, banco e zona consegne</h2>
+      <p>Attrezzature professionali e ambienti puliti, perché una verniciatura perfetta nasce anche dall'ordine.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/verniciatura.jpg" alt="Verniciatura in cabina-forno">
+      <img src="img/lucidatura.jpg" alt="Lucidatura di finitura sulla carrozzeria">
+      <img src="img/grandine.jpg" alt="Carrozzeria danneggiata dalla grandine in attesa di riparazione">
+      <img src="img/consegna.jpg" alt="Auto lucida pronta per la consegna">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ci ha affidato l'auto, torna e ci manda gli amici</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Dopo la grandinata la mia auto sembrava una pallina da golf. Bolli tirati senza riverniciare e in quattro giorni era perfetta: non si vede un segno.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Danni da grandine</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Incidente con torto dell'altro: hanno fatto tutto loro con l'assicurazione, io non ho anticipato un euro. Paraurti e fiancata come nuovi, colore identico.»</p>
+        <footer>Marianna C.<small>Cefalù — Sinistro assicurativo</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Lucidatura completa su un'auto di dieci anni: sembra uscita ieri dalla concessionaria. Mi hanno anche dato l'auto sostitutiva per i due giorni di lavoro.»</p>
+        <footer>Giovanni P.<small>Trabia — Lucidatura e detailing</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Tempi, garanzie e assicurazioni: le risposte chiare</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo serve per riparare la mia auto?</button>
+        <div class="faq-risposta"><p>Dipende dal danno: un ritocco o pochi bolli richiedono in genere uno o due giorni, una riparazione da sinistro con sostituzione di pezzi da tre a sette giorni lavorativi, una riverniciatura completa circa una settimana. Prima di iniziare ti diamo una data di consegna scritta sul preventivo e ti aggiorniamo se i ricambi tardano ad arrivare.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La verniciatura è garantita?</button>
+        <div class="faq-risposta"><p>Sì: garantiamo le nostre verniciature contro difetti di adesione, distacchi e viraggi di colore anomali. Usiamo vernici all'acqua di marche professionali e cicli completi di fondo, base e trasparente in cabina-forno: se nei primi anni compare un difetto imputabile alla lavorazione, interveniamo a nostre spese.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ho avuto un incidente: devo occuparmi io dell'assicurazione?</button>
+        <div class="faq-risposta"><p>No, pensiamo a tutto noi: ti aiutiamo a compilare la constatazione amichevole, inviamo la denuncia, fissiamo la perizia in officina e seguiamo la trattativa con la compagnia. Quando ne hai diritto, con la cessione del credito non anticipi nulla: paga direttamente l'assicurazione a lavoro finito.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">I bolli della grandine si possono togliere senza riverniciare?</button>
+        <div class="faq-risposta"><p>Nella maggior parte dei casi sì, con la tecnica del tirabolli a freddo: lavoriamo la lamiera dall'interno con leve speciali e lampada di controllo, senza stuccare né verniciare. La carrozzeria resta quella originale di fabbrica. Se invece la vernice è crepata o il bollo è su uno spigolo, valutiamo insieme la riparazione tradizionale.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Auto danneggiata? Pensiamo a tutto noi</h2>
+      <p>Portaci l'auto o mandaci le foto del danno: perizia e preventivo sono gratuiti e senza impegno, e se c'è un'assicurazione di mezzo gestiamo noi la pratica dall'inizio alla fine.</p>
+      <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Carrozzeria Nuova Linea<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Carrozzeria a Termini Imerese: riparazioni di carrozzeria, verniciatura a forno, cristalli e detailing. Gestione completa dei sinistri e auto sostitutiva, dal 1998.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Zona Artigianale, Via delle Industrie 21<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@carrozzerianuovalinea-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 13:00 / 14:30 – 18:30</li>
+          <li>Sabato: 8:00 – 12:30</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#grandine">Danni da grandine e bolli</a></li>
+          <li><a href="servizi.html#verniciatura">Verniciatura forno</a></li>
+          <li><a href="servizi.html#cristalli">Cristalli</a></li>
+          <li><a href="servizi.html#detailing">Lucidatura e detailing</a></li>
+          <li><a href="prezzi.html">Listino lavorazioni</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Carrozzeria Nuova Linea — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
