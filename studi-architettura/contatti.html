@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Studio Architettura Materia | Via Libertà 21, Termini Imerese</title>
+<meta name="description" content="Contatti dello Studio Architettura Materia: Via Libertà 21, Termini Imerese (PA). Orari Lun–Ven 9:00–13:00 e 15:00–18:30. Primo colloquio e sopralluogo gratuiti: richiedili dal modulo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.6" r="1.8"/><path d="M11 6.2 5.5 20"/><path d="M13 6.2 18.5 20"/><path d="M8.2 14.5h7.6"/></svg></span>
+      <span class="logo-testo">Studio Architettura Materia<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un primo colloquio</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e appuntamenti</h1>
+    <p>Passa in studio o scrivici dal modulo: il primo colloquio e il sopralluogo sono gratuiti e senza impegno.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Studio Architettura Materia</strong><br>Via Libertà 21<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@studioarchitetturamateria-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Lo studio riceve su appuntamento, per dedicare a ogni progetto il tempo che merita: i sopralluoghi su lotti e immobili dei clienti si fissano in tutta la provincia di Palermo e, per le nuove costruzioni, in tutta la Sicilia.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 15:00 – 18:30</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 15:00 – 18:30</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 15:00 – 18:30</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 15:00 – 18:30</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 15:00 – 18:30</strong></li>
+          <li><span>Sabato</span><strong>Su appuntamento</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Per il primo colloquio puoi portare piante, foto o misure dell'immobile: se non hai nulla, partiamo noi dal rilievo.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione dello studio">
+        <span class="pin">📍</span>
+        <strong>Via Libertà 21 — Termini Imerese</strong>
+        <p>In centro, a pochi minuti a piedi dal Comune e dall'ufficio tecnico.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Prenota un primo colloquio</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per fissare il colloquio gratuito, in studio o presso il tuo immobile o lotto.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Progettazione di una nuova abitazione</option>
+          <option>Ristrutturazione completa</option>
+          <option>Interior design</option>
+          <option>Pratiche edilizie CILA/SCIA e permessi</option>
+          <option>Direzione lavori e sicurezza</option>
+          <option>Efficientamento energetico</option>
+          <option>Rendering 3D</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe la tua idea: costruire, ristrutturare, arredare, efficientare..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per fissare il primo colloquio.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dello studio e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- VUOI CHE LO FACCIAMO NOI? -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="facciamo-noi rivela">
+      <h2>Vuoi che lo facciamo noi?</h2>
+      <p>Questo sito è un prototipo dimostrativo: il tuo potrebbe essere già online, con le tue foto, i tuoi lavori e i tuoi contatti. <strong>Sito vetrina a soli 99€ per sempre</strong>, realizzato da Siti Web &amp; Social Media Manager di Bisesi Gianluca.</p>
+      <div class="azioni">
+        <a class="pulsante pulsante-giallo" href="https://gianlucabisesisocialmediamanager.space/#contatti">Chiedi un preventivo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Vedi altri prototipi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <img class="firma-gb" src="firma-gb-medaglione.png" alt="Medaglione firma GB di Siti Web e Social Media Manager di Bisesi Gianluca">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Architettura Materia<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio di architettura a Termini Imerese: progettazione di abitazioni, ristrutturazioni, interior design, pratiche edilizie, direzione lavori ed efficientamento energetico. Dallo schizzo alle chiavi in mano.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Libertà 21<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@studioarchitetturamateria-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 13:00 / 15:00 – 18:30</li>
+          <li>Sabato: su appuntamento</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#progettazione">Progettazione di abitazioni</a></li>
+          <li><a href="servizi.html#ristrutturazioni">Ristrutturazioni complete</a></li>
+          <li><a href="servizi.html#interior">Interior design</a></li>
+          <li><a href="servizi.html#pratiche">Pratiche edilizie CILA/SCIA</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Architettura Materia — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
