@@ -1,97 +1,293 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinica Veterinaria Amici Fedele — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#0e7c7b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinica Veterinaria Amici Fedele — Veterinario a Termini Imerese | Cure dolci per cani e gatti</title>
+<meta name="description" content="Clinica Veterinaria Amici Fedele a Termini Imerese: visite, vaccinazioni, chirurgia, diagnostica, dentistica e piani di prevenzione per cani e gatti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Franklin:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Clinica Veterinaria Amici Fedele</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>La salute dei tuoi amici animali</h1>
-  <p>Visite, vaccini, chirurgia e pronto soccorso veterinario con amore e professionalità.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Clinica Veterinaria Amici Fedele è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Visite e vaccini</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Chirurgia e sterilizzazioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Esami e diagnostica</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pronto soccorso</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Alimentazione e prevenzione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 13.2c2.9 0 5.6 2.3 5.6 4.7 0 1.6-1.2 2.7-2.9 2.7-1 0-1.7-.4-2.7-.4s-1.7.4-2.7.4c-1.7 0-2.9-1.1-2.9-2.7 0-2.4 2.7-4.7 5.6-4.7zM6.2 8.6c1 .3 1.6 1.6 1.3 2.9-.3 1.3-1.3 2.1-2.3 1.9-1-.3-1.6-1.6-1.3-2.9.3-1.3 1.3-2.1 2.3-1.9zm11.6 0c1-.3 2 .6 2.3 1.9.3 1.3-.3 2.6-1.3 2.9-1 .3-2-.6-2.3-1.9-.3-1.3.3-2.6 1.3-2.9zM9.4 3.6c1.1-.2 2.2.9 2.4 2.3.2 1.4-.5 2.7-1.6 2.9-1.1.2-2.2-.9-2.4-2.3-.2-1.4.5-2.7 1.6-2.9zm5.2 0c1.1.2 1.8 1.5 1.6 2.9-.2 1.4-1.3 2.5-2.4 2.3-1.1-.2-1.8-1.5-1.6-2.9.2-1.4 1.3-2.5 2.4-2.3z"/></svg></span>
+      <span class="logo-testo">Clinica Veterinaria Amici Fedele<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una visita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Veterinaria che visita un cane in una clinica luminosa">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 390 recensioni dei proprietari</span>
+      <h1>Cure dolci per amici <em>fedeli</em></h1>
+      <p>A Termini Imerese ci prendiamo cura di cani, gatti e piccoli animali come fossero i nostri: visite senza fretta, diagnosi rapide in sede e piani di prevenzione chiari, spiegati con parole semplici.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una visita</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Visite e vaccini</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Chirurgia e sterilizzazioni</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Esami e diagnostica</p></div>
-      <div class="tile"><div class="shape"></div><p>Pronto soccorso</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.9 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4c.9-1.3 2.3-2.4 4.3-2.4 3.4 0 5 3.9 3.4 7-2.2 4.4-9.7 9-9.7 9z" transform="scale(0.92) translate(1,0)"/></svg></span>
+      <div>
+        <h3>Approccio senza paura</h3>
+        <p>Visite a misura di animale: tempi dolci, premi e niente contenimenti bruschi, soprattutto per i pazienti più timorosi.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div>
+        <h3>Diagnosi in sede</h3>
+        <p>Analisi, ecografie e radiografie fatte qui in clinica: nella maggior parte dei casi la risposta arriva in giornata.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Reperibilità domenicale</h3>
+        <p>Le urgenze non guardano il calendario: la domenica siamo reperibili per i casi davvero urgenti dei nostri pazienti.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutta la salute del tuo animale, sotto un unico tetto</h2>
+      <p>Dalla prima vaccinazione del cucciolo alla chirurgia, dalla dentistica alla prevenzione dell'animale anziano: un unico referente che conosce la sua storia.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/hero.jpg" alt="Veterinaria che visita con dolcezza un cane sul lettino">
+        <div class="scheda-corpo">
+          <h3>Visite, vaccinazioni e microchip</h3>
+          <p>Visite complete per cani e gatti, calendario vaccinale su misura e microchip con registrazione all'anagrafe: la base di una vita lunga e sana.</p>
+          <p class="prezzo-da">Visita completa <span>da 30€</span></p>
+          <a href="servizi.html#visite">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/chirurgia.jpg" alt="Sala operatoria moderna della clinica veterinaria">
+        <div class="scheda-corpo">
+          <h3>Chirurgia e sterilizzazioni</h3>
+          <p>Interventi in anestesia monitorata e sterilizzazioni sicure, con terapia del dolore e assistenza post-operatoria passo dopo passo.</p>
+          <p class="prezzo-da">Sterilizzazione gatta <span>da 120€</span></p>
+          <a href="servizi.html#chirurgia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/diagnostica.jpg" alt="Ecografia addominale eseguita su un cane">
+        <div class="scheda-corpo">
+          <h3>Diagnostica completa</h3>
+          <p>Analisi del sangue in sede, ecografie e radiografie digitali: risposte rapide e precise, senza attese e senza spostamenti.</p>
+          <p class="prezzo-da">Ecografia <span>da 45€</span></p>
+          <a href="servizi.html#diagnostica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/dentistica.jpg" alt="Controllo dentale veterinario su un cane">
+        <div class="scheda-corpo">
+          <h3>Dentistica veterinaria</h3>
+          <p>Detartrasi a ultrasuoni, estrazioni e cura delle gengive: perché una bocca sana fa vivere meglio e più a lungo il tuo animale.</p>
+          <p class="prezzo-da">Detartrasi <span>da 90€</span></p>
+          <a href="servizi.html#dentistica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/interno.jpg" alt="Interno luminoso e attrezzato della clinica veterinaria">
+        <div class="scheda-corpo">
+          <h3>Pronto soccorso e reperibilità</h3>
+          <p>Per traumi, ingestioni e malori improvvisi: posti riservati ogni giorno e reperibilità la domenica per le vere urgenze.</p>
+          <p class="prezzo-da">Visita urgente <span>da 50€</span></p>
+          <a href="servizi.html#pronto-soccorso">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cucciolo.jpg" alt="Cucciolo durante la prima vaccinazione dal veterinario">
+        <div class="scheda-corpo">
+          <h3>Piani di prevenzione annuali</h3>
+          <p>Vaccini, antiparassitari, controlli e analisi programmati in un unico piano annuale, con promemoria puntuali e costi chiari.</p>
+          <p class="prezzo-da">Piano annuale adulto <span>da 119€</span></p>
+          <a href="servizi.html#prevenzione">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Li curiamo come se fossero i nostri</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Dietro ogni paziente c'è una famiglia che lo ama: per questo spieghiamo ogni diagnosi con calma, mostriamo referti e immagini e decidiamo insieme il percorso, con preventivi scritti prima di qualsiasi intervento.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Cartella clinica sempre aggiornata</strong> — vaccini, analisi e terapie registrati e condivisi con te a ogni visita.</span></li>
+        <li><span><strong>Anestesia monitorata</strong> — parametri controllati in continuo e terapia del dolore in ogni intervento.</span></li>
+        <li><span><strong>Promemoria puntuali</strong> — ti avvisiamo noi quando scadono vaccini e antiparassitari: non devi ricordarti nulla.</span></li>
+        <li><span><strong>Prezzi chiari «da»</strong> — preventivo scritto e approvato da te prima di iniziare, senza costi a sorpresa.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>12+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>4.800</strong><span>animali seguiti</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti che ci raccomandano</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/felice.jpg" alt="Cane sereno durante una visita di controllo in clinica">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Clinica Veterinaria Amici Fedele<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La clinica</span>
+      <h2>Ambienti pensati per farli sentire al sicuro</h2>
+      <p>Sale visita separate per cani e gatti, sala operatoria dedicata e degenza tranquilla: vieni a vedere con i tuoi occhi.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/interno.jpg" alt="Sala visite attrezzata della clinica">
+      <img src="img/gatto.jpg" alt="Gatto durante un controllo veterinario">
+      <img src="img/chirurgia.jpg" alt="Sala operatoria veterinaria">
+      <img src="img/cucciolo.jpg" alt="Cucciolo alla prima vaccinazione">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Le famiglie che ci affidano i loro amici</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«La mia Luna è stata sterilizzata qui: operazione impeccabile, la sera stessa mangiava e il giorno dopo giocava. Mi hanno chiamata due volte per aggiornarmi: una premura rara.»</p>
+        <footer>Maria G.<small>Termini Imerese — Sterilizzazione</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Il mio gatto Nerone odiava i trasportini e i veterinari. Qui lo visitano nella sala gatti, con calma e senza stress: per la prima volta è uscito rilassato.»</p>
+        <footer>Salvatore R.<small>Cefalù — Visite gatti</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Abbiamo seguito il piano cucciolo per Birba: vaccini, microchip e consigli su cibo e educazione, tutto programmato. Non abbiamo dovuto pensare a niente noi.»</p>
+        <footer>Elena T.<small>Trabia — Piano prevenzione cucciolo</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Perché sterilizzare la mia gatta o la mia cagnolina?</button>
+        <div class="faq-risposta"><p>La sterilizzazione previene gravidanze indesiderate, riduce il rischio di tumori mammari e previene infezioni uterine anche gravi, come la piometra. Nella gatta elimina i miagolii insistenti del calore; l'intervento si esegue in giornata, in anestesia monitorata, e in genere l'animale torna alla sua routine in 24–48 ore. L'età ideale si valuta insieme, caso per caso, alla visita pre-operatoria.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come si svolge la prima visita del cucciolo?</button>
+        <div class="faq-risposta"><p>È una visita dolce e senza manovre fastidiose: controllo completo di peso, cuore, polmoni, occhi, orecchie e dentini, verifica del libretto e impostazione del calendario vaccinale e antiparassitario. Parliamo anche di alimentazione, educazione e abitudini in casa, e applichiamo il microchip se non è già presente. Portate libretto sanitario e, se possibile, un campione di feci per l'esame parassitologico.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il microchip è obbligatorio?</button>
+        <div class="faq-risposta"><p>Per i cani sì: il microchip va applicato e registrato all'anagrafe canina entro i termini previsti dalla legge, ed è indispensabile per ritrovarlo in caso di smarrimento. Per i gatti non è obbligatorio ma è fortemente consigliato, soprattutto se escono di casa. L'applicazione dura pochi secondi, è simile a una normale iniezione e non richiede anestesia.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ogni quanto vanno ripetuti i vaccini?</button>
+        <div class="faq-risposta"><p>Dopo il ciclo iniziale del cucciolo e del gattino, i richiami sono in genere annuali o triennali a seconda del vaccino e dello stile di vita dell'animale: chi vive in casa e chi viaggia o frequenta pensioni e aree cani hanno esigenze diverse. Per questo costruiamo un calendario su misura e ti avvisiamo noi in anticipo a ogni scadenza.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Il tuo amico a quattro zampe merita il meglio</h2>
+      <p>Prenota una visita o il primo controllo del tuo cucciolo: lo accogliamo con dolcezza e ti consegniamo un piano di salute chiaro, senza sorprese.</p>
+      <a class="pulsante" href="contatti.html">Prenota una visita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Clinica Veterinaria Amici Fedele<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Clinica veterinaria a Termini Imerese per cani, gatti e piccoli animali: visite, chirurgia, diagnostica e prevenzione, con la dolcezza che i vostri amici meritano.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Falcone 90<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@clinicaamicifedele-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 19:30</li>
+          <li>Orario continuato</li>
+          <li>Domenica: reperibilità urgenze</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#visite">Visite e vaccinazioni</a></li>
+          <li><a href="servizi.html#chirurgia">Chirurgia e sterilizzazioni</a></li>
+          <li><a href="servizi.html#diagnostica">Diagnostica</a></li>
+          <li><a href="servizi.html#pronto-soccorso">Pronto soccorso</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Clinica Veterinaria Amici Fedele — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
