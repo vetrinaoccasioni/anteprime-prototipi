@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gomme &amp; Ruote — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#1565c0;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gomme &amp; Ruote — Gommista a Termini Imerese | Cambio gomme, convergenza e deposito</title>
+<meta name="description" content="Gommista a Termini Imerese: cambio gomme stagionale, equilibratura e convergenza, riparazione forature, gomme nuove delle migliori marche e deposito custodito. Anche senza prenotazione.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Gomme &amp; Ruote</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Sicurezza su ogni strada</h1>
-  <p>Vendita e montaggio pneumatici, convergenza ed equilibratura con deposito gomme.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Gomme &amp; Ruote è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Pneumatici nuovi e usati</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Montaggio ed equilibratura</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Convergenza</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Deposito gomme stagionale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Riparazione forature</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2"><circle cx="12" cy="12" r="8.6" stroke-width="3.2"/><circle cx="12" cy="12" r="2.2" fill="#ffffff" stroke="none"/><path d="M12 3.4v4M12 16.6v4M3.4 12h4M16.6 12h4M5.9 5.9l2.8 2.8M15.3 15.3l2.8 2.8M18.1 5.9l-2.8 2.8M8.7 15.3l-2.8 2.8" stroke-width="1.6"/></svg>
+      </span>
+      <span class="logo-testo">Gomme &amp; Ruote<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Fissa un appuntamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Gommista che smonta una ruota da un SUV sollevato sul ponte">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 390 recensioni dei nostri clienti</span>
+      <h1>Gomme a posto, <em>strada sicura</em></h1>
+      <p>Cambio gomme, equilibratura e convergenza con attrezzature di ultima generazione e tempi rapidi: da noi entri anche senza prenotazione e riparti in giornata, con la pressione controllata e il sorriso.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Fissa un appuntamento</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Pneumatici nuovi e usati</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Montaggio ed equilibratura</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Convergenza</p></div>
-      <div class="tile"><div class="shape"></div><p>Deposito gomme stagionale</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Anche senza prenotazione</h3>
+        <p>Passa quando puoi: per cambio gomme e forature riserviamo sempre spazio a chi arriva senza appuntamento.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="2.2"/><path d="M12 3.4v4M12 16.6v4M3.4 12h4M16.6 12h4"/></svg></span>
+      <div>
+        <h3>Precisione al decimo</h3>
+        <p>Equilibratura elettronica e convergenza computerizzata: niente vibrazioni, niente usura irregolare.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Deposito custodito</h3>
+        <p>Le tue gomme fuori stagione dormono da noi, al coperto e assicurate: al cambio successivo sono già qui.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto per le tue ruote, in un'unica officina</h2>
+      <p>Dal cambio stagionale alla convergenza, dal treno nuovo alla foratura riparata a regola d'arte: prezzi chiari «da» e preventivo prima di iniziare.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/cambio.jpg" alt="Tecnico che cambia una ruota a un'auto in officina">
+        <div class="scheda-corpo">
+          <h3>Cambio gomme stagionale</h3>
+          <p>Smontaggio, montaggio e controllo completo per passare da estive a invernali e viceversa, con valvole nuove e serraggio alla coppia corretta.</p>
+          <p class="prezzo-da">Cambio treno <span>da 30€</span></p>
+          <a href="servizi.html#cambio-gomme">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/equilibratrice.jpg" alt="Ruota montata su una macchina equilibratrice in officina">
+        <div class="scheda-corpo">
+          <h3>Equilibratura e convergenza</h3>
+          <p>Equilibratura elettronica e assetto ruote computerizzato: eliminiamo vibrazioni al volante e consumi anomali del battistrada.</p>
+          <p class="prezzo-da">Equilibratura <span>da 20€</span> · Convergenza <span>da 30€</span></p>
+          <a href="servizi.html#convergenza">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/foratura.jpg" alt="Riparazione professionale di una foratura su pneumatico">
+        <div class="scheda-corpo">
+          <h3>Riparazione forature</h3>
+          <p>Chiodo o vite nel battistrada? Ripariamo a fungo dall'interno, in sicurezza e secondo norma: riparti in mezz'ora, quando la gomma è recuperabile.</p>
+          <p class="prezzo-da">Riparazione <span>da 15€</span></p>
+          <a href="servizi.html#forature">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/scaffale.jpg" alt="Scaffale con pneumatici nuovi in vendita nel negozio">
+        <div class="scheda-corpo">
+          <h3>Gomme nuove delle migliori marche</h3>
+          <p>Premium, fascia media e convenienti: ti consigliamo il treno giusto per la tua auto e il tuo stile di guida, montaggio incluso nel preventivo.</p>
+          <p class="prezzo-da">Treno completo <span>da 220€</span></p>
+          <a href="servizi.html#gomme-nuove">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/magazzino.jpg" alt="Magazzino ordinato con pneumatici stoccati sugli scaffali gialli">
+        <div class="scheda-corpo">
+          <h3>Deposito gomme custodito</h3>
+          <p>Stocchiamo le tue gomme fuori stagione in magazzino coperto, etichettate e assicurate. Niente più treni in garage o in balcone.</p>
+          <p class="prezzo-da">Deposito stagionale <span>da 25€</span></p>
+          <a href="servizi.html#deposito">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/lavoro.jpg" alt="Tecnico al lavoro su una ruota durante un intervento">
+        <div class="scheda-corpo">
+          <h3>Soccorso e intervento mobile</h3>
+          <p>Gomma a terra nel circondario? Interveniamo con l'officina mobile per montare la ruota di scorta o il ruotino e farti ripartire.</p>
+          <p class="prezzo-da">Intervento in zona <span>da 35€</span></p>
+          <a href="servizi.html#soccorso">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Il gommista di fiducia, dal primo cambio</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Le gomme sono l'unico contatto tra la tua auto e la strada: pochi centimetri di gomma decidono frenata, tenuta e sicurezza. Per questo lavoriamo con calma dove serve precisione e con rapidità dove conta il tuo tempo, spiegandoti sempre cosa facciamo e perché.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Appuntamento rapido, anche senza</strong> — posti riservati ogni giorno a chi passa senza prenotare.</span></li>
+        <li><span><strong>Controllo gratuito a ogni visita</strong> — pressione, battistrada e stato delle valvole verificati sempre.</span></li>
+        <li><span><strong>Prezzi chiari «da», senza sorprese</strong> — il costo finale lo approvi tu prima che iniziamo.</span></li>
+        <li><span><strong>Marche per tutte le tasche</strong> — premium e convenienti, con consiglio onesto in base ai chilometri che fai.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>18+</strong><span>anni di officina</span></div>
+        <div class="numero"><strong>9.000+</strong><span>treni cambiati</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti che tornano</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/ponte.jpg" alt="Auto sollevata sul ponte mentre il tecnico controlla una ruota">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Gomme &amp; Ruote<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">L'officina</span>
+      <h2>Ponti, equilibratrici e un magazzino pieno di gomme</h2>
+      <p>Attrezzature moderne e un ambiente ordinato: guarda dove lavoriamo ogni giorno.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Gommista al lavoro su una ruota">
+      <img src="img/equilibratrice.jpg" alt="Macchina equilibratrice con ruota montata">
+      <img src="img/scaffale.jpg" alt="Pneumatici nuovi sugli scaffali">
+      <img src="img/battistrada.jpg" alt="Dettaglio del battistrada di un pneumatico">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ci prova, ci torna a ogni cambio stagione</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Cambio gomme fatto in quaranta minuti senza appuntamento, con equilibratura e controllo pressioni. Prezzo detto al telefono e rispettato al centesimo.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Cambio stagionale</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«L'auto tirava a destra e consumava le gomme davanti. Convergenza fatta a regola d'arte: ora va dritta come un filo. Mi hanno anche mostrato la stampa dell'assetto.»</p>
+        <footer>Giulia T.<small>Cefalù — Convergenza</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Foratura il sabato mattina prima di partire: riparata in mezz'ora e vacanza salvata. Da allora le gomme le lascio in deposito da loro, comodissimo.»</p>
+        <footer>Marco D.<small>Caccamo — Riparazione e deposito</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quando devo cambiare le gomme?</button>
+        <div class="faq-risposta"><p>Per legge il battistrada non può scendere sotto 1,6 mm, ma la tenuta sul bagnato cala già intorno ai 3 mm: il nostro consiglio è sostituirle tra i 3 e i 4 mm, oppure dopo circa cinque anni anche se poco usate, perché la mescola indurisce e perde aderenza. Al controllo gratuito misuriamo profondità e data di produzione (il codice DOT sul fianco) e ti diciamo con onestà quanto possono ancora durare.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">C'è l'obbligo di gomme invernali o catene a bordo?</button>
+        <div class="faq-risposta"><p>Sì: dal 15 novembre al 15 aprile, sulle strade dove è in vigore l'ordinanza (in Sicilia riguarda soprattutto strade statali e tratti montani segnalati dall'apposito cartello), è obbligatorio viaggiare con pneumatici invernali montati oppure con catene a bordo pronte all'uso. Chi viene fermato senza può essere multato. Le gomme quattro stagioni con marcatura M+S e simbolo del fiocco di neve sono in regola tutto l'anno.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Serve prenotare per il cambio gomme?</button>
+        <div class="faq-risposta"><p>No: l'appuntamento è consigliato nei periodi di punta (metà ottobre-novembre e marzo-aprile), ma ogni giorno teniamo posti liberi per chi arriva senza prenotazione. Un cambio treno completo richiede in genere dai trenta ai quarantacinque minuti, equilibratura compresa.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Una foratura si può sempre riparare?</button>
+        <div class="faq-risposta"><p>Non sempre, e la sicurezza viene prima: si ripara quando il foro è sul battistrada, è piccolo e la gomma non ha viaggiato a lungo sgonfia. Se il danno è sul fianco o sulla spalla, o la carcassa è rovinata, la sostituzione è l'unica scelta sicura. La valutazione è gratuita: smontiamo, controlliamo dentro e fuori e ti mostriamo il danno prima di decidere insieme.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Devi cambiare le gomme? Passa quando vuoi</h2>
+      <p>Non serve prenotare: vieni in officina e in giornata torni in strada con gomme a posto, equilibrate e alla giusta pressione. Se preferisci, fissiamo insieme l'appuntamento.</p>
+      <a class="pulsante" href="contatti.html">Fissa un appuntamento</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Gomme &amp; Ruote<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Gommista a Termini Imerese: cambio gomme stagionale, equilibratura, convergenza, riparazione forature e deposito custodito. Veloci, precisi e senza prenotazione obbligatoria.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>SS113 Km 214, Via Nazionale 310<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@gommeeruote-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:00 – 13:00</li>
+          <li>e 14:30 – 19:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Accesso anche senza prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#cambio-gomme">Cambio gomme stagionale</a></li>
+          <li><a href="servizi.html#convergenza">Equilibratura e convergenza</a></li>
+          <li><a href="servizi.html#forature">Riparazione forature</a></li>
+          <li><a href="servizi.html#deposito">Deposito gomme custodito</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Gomme &amp; Ruote — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
