@@ -1,97 +1,294 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Fisioterapia Movimento — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#0e7c7b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Fisioterapia Movimento — Fisioterapista a Termini Imerese | Torna a muoverti bene</title>
+<meta name="description" content="Studio Fisioterapia Movimento a Termini Imerese: riabilitazione post-operatoria, terapia manuale, tecarterapia, riabilitazione sportiva e posturale. Prima valutazione con piano personalizzato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Studio Fisioterapia Movimento</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Torna a muoverti senza dolore</h1>
-  <p>Riabilitazione, terapia manuale e rieducazione posturale con piani personalizzati.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Studio Fisioterapia Movimento è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Riabilitazione post-infortunio</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Terapia manuale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Rieducazione posturale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Tecarterapia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Massoterapia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></span>
+      <span class="logo-testo">Studio Fisioterapia Movimento<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una valutazione</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Fisioterapista che mobilita la spalla di una paziente nello Studio Fisioterapia Movimento">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 260 recensioni dei nostri pazienti</span>
+      <h1>Torna a muoverti, <em>senza dolore</em></h1>
+      <p>Dopo un intervento, un infortunio o con un dolore che non passa: partiamo da una valutazione completa e costruiamo un piano personalizzato, seduta dopo seduta, fino al recupero completo.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota la prima valutazione</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Riabilitazione post-infortunio</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Terapia manuale</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Rieducazione posturale</p></div>
-      <div class="tile"><div class="shape"></div><p>Tecarterapia</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div>
+        <h3>Prima valutazione completa</h3>
+        <p>Anamnesi, test di mobilità e forza e obiettivi condivisi: esci con un piano personalizzato chiaro, senza impegno.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></span>
+      <div>
+        <h3>Un solo referente</h3>
+        <p>Ti segue sempre lo stesso fisioterapista, che conosce la tua storia e misura i progressi a ogni seduta.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Orari lunghi, anche il sabato</h3>
+        <p>Dalle 8:00 alle 20:00 dal lunedì al venerdì e il sabato mattina: trovi sempre un orario compatibile con il lavoro.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Un percorso su misura per ogni tipo di recupero</h2>
+      <p>Dalla riabilitazione dopo un intervento alla prevenzione degli infortuni sportivi: tecniche manuali, terapie strumentali ed esercizio terapeutico combinati nel tuo piano.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/riabilitazione.jpg" alt="Paziente che esegue esercizi riabilitativi guidati dopo un intervento">
+        <div class="scheda-corpo">
+          <h3>Riabilitazione post-operatoria</h3>
+          <p>Recupero dopo protesi, artroscopie, ricostruzioni legamentose e fratture: protocolli graduali in accordo con il chirurgo che ti ha operato.</p>
+          <p class="prezzo-da">Seduta <span>da 35€</span></p>
+          <a href="servizi.html#riabilitazione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/manuale.jpg" alt="Fisioterapista che mobilita manualmente la spalla di una paziente">
+        <div class="scheda-corpo">
+          <h3>Terapia manuale</h3>
+          <p>Mobilizzazioni articolari e tecniche sui tessuti molli per ridurre il dolore e recuperare mobilità di schiena, collo, spalla e articolazioni.</p>
+          <p class="prezzo-da">Seduta <span>da 35€</span></p>
+          <a href="servizi.html#terapia-manuale">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/tecar.jpg" alt="Trattamento di tecarterapia su un paziente">
+        <div class="scheda-corpo">
+          <h3>Tecarterapia e strumentali</h3>
+          <p>Tecar, laser e ultrasuoni per accelerare la guarigione dei tessuti, ridurre infiammazione ed edema in tendiniti, distorsioni e contratture.</p>
+          <p class="prezzo-da">Seduta <span>da 40€</span></p>
+          <a href="servizi.html#tecarterapia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/sportiva.jpg" alt="Atleta che svolge esercizi di riabilitazione sportiva con il fisioterapista">
+        <div class="scheda-corpo">
+          <h3>Riabilitazione sportiva</h3>
+          <p>Dal campo alla palestra: recupero dopo distorsioni, lesioni muscolari e interventi al ginocchio, con test di ritorno allo sport prima del rientro.</p>
+          <p class="prezzo-da">Seduta <span>da 35€</span></p>
+          <a href="servizi.html#sportiva">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/posturale.jpg" alt="Seduta di stretching assistito per la rieducazione posturale">
+        <div class="scheda-corpo">
+          <h3>Rieducazione posturale</h3>
+          <p>Mal di schiena, cervicale e dolori da scrivania: allungamento delle catene muscolari ed esercizi di controllo per correggere le posture scorrette.</p>
+          <p class="prezzo-da">Seduta <span>da 35€</span></p>
+          <a href="servizi.html#posturale">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/domicilio.jpg" alt="Fisioterapista che assiste un paziente anziano in esercizi a domicilio">
+        <div class="scheda-corpo">
+          <h3>Fisioterapia a domicilio</h3>
+          <p>Per chi non può raggiungere lo studio — anziani, post-operatori, pazienti neurologici — portiamo la riabilitazione a casa tua, a Termini e dintorni.</p>
+          <p class="prezzo-da">Seduta <span>da 45€</span></p>
+          <a href="servizi.html#domicilio">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Non trattiamo un sintomo: recuperiamo una persona</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un ginocchio operato non è uguale a un altro ginocchio operato. Per questo ogni percorso inizia dall'ascolto e da misurazioni precise, e viene aggiornato in base a come rispondi: niente protocolli fotocopia, niente sedute «a tempo» uguali per tutti.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Prima valutazione approfondita</strong> — storia clinica, test articolari e muscolari, obiettivi realistici condivisi con te.</span></li>
+        <li><span><strong>Piano personalizzato scritto</strong> — fasi, tempi stimati e esercizi da fare a casa, spiegati uno a uno.</span></li>
+        <li><span><strong>Dialogo con il tuo medico</strong> — relazioni di progresso per ortopedico, fisiatra o medico di base quando serve.</span></li>
+        <li><span><strong>Progressi misurati</strong> — a ogni ciclo riverifichiamo mobilità, forza e dolore con gli stessi test iniziali.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>12+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>3.800</strong><span>pazienti seguiti</span></div>
+        <div class="numero"><strong>94%</strong><span>obiettivi raggiunti</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/studio.jpg" alt="Valutazione fisioterapica nello studio luminoso di Termini Imerese">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Studio Fisioterapia Movimento<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Lo studio</span>
+      <h2>Uno spazio luminoso pensato per il movimento</h2>
+      <p>Sale trattamento individuali e un'area esercizi attrezzata: guarda dove lavoreremo insieme al tuo recupero.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Mobilizzazione della spalla in studio">
+      <img src="img/esercizi.jpg" alt="Esercizi riabilitativi guidati">
+      <img src="img/tecar.jpg" alt="Tecarterapia in studio">
+      <img src="img/team3.jpg" alt="Fisioterapista che segue una paziente negli esercizi">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Storie di recupero, raccontate da chi le ha vissute</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Dopo la ricostruzione del crociato pensavo di non tornare più a giocare. Test seri prima del rientro e a nove mesi ero di nuovo in campo, più forte di prima.»</p>
+        <footer>Salvatore R.<small>Cefalù — Riabilitazione sportiva</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Operata di protesi d'anca a 68 anni: dopo tre mesi di percorso ho lasciato le stampelle e sono tornata a fare le scale di casa senza paura. Professionalità e umanità rare.»</p>
+        <footer>Rosa G.<small>Termini Imerese — Post-operatoria</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Anni di mal di schiena da lavoro al computer. Con la rieducazione posturale e gli esercizi a casa il dolore è quasi sparito: finalmente so anche come gestirlo da solo.»</p>
+        <footer>Davide M.<small>Trabia — Rieducazione posturale</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Serve la prescrizione del medico per iniziare?</button>
+        <div class="faq-risposta"><p>Per una valutazione e per i trattamenti di fisioterapia in regime privato non è obbligatoria: puoi prenotare direttamente. La prescrizione (o la documentazione di visite, radiografie e interventi) è però molto utile e, dopo interventi chirurgici o traumi importanti, lavoriamo volentieri in contatto con l'ortopedico o il fisiatra che ti segue. Se durante la valutazione emergono segnali che richiedono un approfondimento medico, te lo diciamo subito.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quante sedute serviranno per il mio problema?</button>
+        <div class="faq-risposta"><p>Dipende da diagnosi, da quanto tempo è presente il disturbo e dai tuoi obiettivi: una contrattura può risolversi in 3–5 sedute, una riabilitazione post-operatoria richiede in genere cicli da 10 sedute rinnovabili. Alla prima valutazione ti diamo una stima onesta di tempi e costi, e a ogni ciclo riverifichiamo i progressi con test oggettivi: se il recupero è completo, il percorso finisce — senza sedute inutili.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come si svolge la prima valutazione?</button>
+        <div class="faq-risposta"><p>Dura circa 45 minuti: raccogliamo la tua storia clinica ed eventuali referti, misuriamo mobilità, forza e dolore con test specifici e definiamo insieme gli obiettivi. Al termine ricevi il piano personalizzato scritto, con fasi del percorso, frequenza consigliata delle sedute ed eventuali esercizi da iniziare a casa. La valutazione non ti obbliga a proseguire con noi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La tecarterapia è dolorosa o ha controindicazioni?</button>
+        <div class="faq-risposta"><p>No: la tecarterapia è indolore e produce solo una piacevole sensazione di calore profondo. Ha però alcune controindicazioni — pacemaker, gravidanza, neoplasie in atto e alcune patologie specifiche — che verifichiamo sempre durante la valutazione prima di inserirla nel piano. In molti casi la combiniamo con terapia manuale ed esercizio per risultati più rapidi e duraturi.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Il primo passo è capire da dove partire</h2>
+      <p>Prenota la prima valutazione: ascoltiamo la tua storia, misuriamo movimento e forza e costruiamo insieme il piano personalizzato per tornare a muoverti bene.</p>
+      <a class="pulsante" href="contatti.html">Prenota la prima valutazione</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Fisioterapia Movimento<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio di fisioterapia a Termini Imerese: riabilitazione post-operatoria e sportiva, terapia manuale, tecarterapia e rieducazione posturale. Si parte sempre da una prima valutazione con piano personalizzato.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Borsellino 14<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@fisioterapiamovimento-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 20:00</li>
+          <li>Sabato: 8:00 – 13:00</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#riabilitazione">Riabilitazione post-operatoria</a></li>
+          <li><a href="servizi.html#terapia-manuale">Terapia manuale</a></li>
+          <li><a href="servizi.html#tecarterapia">Tecarterapia</a></li>
+          <li><a href="servizi.html#sportiva">Riabilitazione sportiva</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Fisioterapia Movimento — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
