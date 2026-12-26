@@ -1,97 +1,302 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scuola Ritmo — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#c2185b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scuola Ritmo — Scuola di danza e musica a Termini Imerese | Prova gratuita</title>
+<meta name="description" content="Scuola Ritmo a Termini Imerese: danza classica, danza moderna e hip hop, pianoforte, chitarra e canto per bambini, ragazzi e adulti. Propedeutica dai 3 anni e lezione di prova gratuita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Scuola Ritmo</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Danza e musica per tutte le età</h1>
-  <p>Corsi di danza e lezioni di strumento per bambini, ragazzi e adulti, dai 4 anni in su.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Scuola Ritmo è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Danza classica e moderna</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Hip hop e balli di gruppo</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pianoforte e chitarra</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Canto e teoria musicale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Saggi e spettacoli di fine anno</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M10 3.2v10.3a4 4 0 1 0 2 3.46V7h6V3.2h-8z"/></svg>
+      </span>
+      <span class="logo-testo">Scuola Ritmo<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prova gratuita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Lezione di danza classica nella sala grande della Scuola Ritmo, con l'insegnante che mostra una posizione alle allieve">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ Lezione di prova gratuita — per bambini, ragazzi e adulti</span>
+      <h1>Danza e musica, <em>un'unica passione</em></h1>
+      <p>Nel cuore di Termini Imerese, una scuola dove si cresce a tempo di musica: danza classica e moderna, pianoforte, chitarra e canto, dai primi passi dei 3 anni fino al palco del saggio di fine anno.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota la prova gratuita</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i corsi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Danza classica e moderna</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Hip hop e balli di gruppo</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Pianoforte e chitarra</p></div>
-      <div class="tile"><div class="shape"></div><p>Canto e teoria musicale</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg></span>
+      <div>
+        <h3>Prova gratuita</h3>
+        <p>La prima lezione è sempre gratuita e senza impegno: vieni, provi il corso e poi decidi con calma.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+      <div>
+        <h3>Insegnanti qualificati</h3>
+        <p>Maestri diplomati e musicisti con esperienza di palco e di insegnamento, che seguono ogni allievo da vicino.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"/></svg></span>
+      <div>
+        <h3>Dal corso al palco</h3>
+        <p>Saggi, esami e spettacoli durante tutto l'anno: perché imparare è bello, ma emozionarsi sul palco è indimenticabile.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri corsi</span>
+      <h2>Sei modi per vivere la danza e la musica</h2>
+      <p>Classi divise per età e livello, dal primo approccio al percorso avanzato: c'è un posto in sala o al pianoforte per ognuno.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/classica.jpg" alt="Giovane allieva in tutù bianco con le scarpette da punta, con le compagne alla sbarra sullo sfondo">
+        <div class="scheda-corpo">
+          <h3>Danza classica</h3>
+          <p>La base di ogni danzatore: sbarra, centro e punte con il metodo graduale per età, per crescere con postura, eleganza e forza.</p>
+          <p class="prezzo-da">Quota mensile <span>da 50€</span></p>
+          <a href="servizi.html#classica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/moderna.jpg" alt="Gruppo di ragazzi durante una coreografia hip hop in sala con specchi">
+        <div class="scheda-corpo">
+          <h3>Danza moderna e hip hop</h3>
+          <p>Energia, ritmo e coreografie sui brani del momento: modern, contemporary e hip hop per ragazzi e adulti che vogliono scatenarsi.</p>
+          <p class="prezzo-da">Quota mensile <span>da 50€</span></p>
+          <a href="servizi.html#moderna">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/pianoforte.jpg" alt="Lezione individuale di pianoforte con l'insegnante accanto all'allievo">
+        <div class="scheda-corpo">
+          <h3>Pianoforte e chitarra</h3>
+          <p>Lezioni individuali di pianoforte e chitarra, classica e moderna: dal primo accordo alla preparazione degli esami in conservatorio.</p>
+          <p class="prezzo-da">Lezioni individuali <span>da 70€/mese</span></p>
+          <a href="servizi.html#musica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/propedeutica.jpg" alt="Insegnante che guida un gruppo di bambine piccole durante una lezione di propedeutica alla danza">
+        <div class="scheda-corpo">
+          <h3>Propedeutica dai 3 anni</h3>
+          <p>Il primo incontro con la danza attraverso il gioco: ritmo, coordinazione e fantasia per i più piccoli, in gruppi a misura di bambino.</p>
+          <p class="prezzo-da">Quota mensile <span>da 40€</span></p>
+          <a href="servizi.html#propedeutica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/canto.jpg" alt="Lezione di canto con un gruppo di giovani allieve che cantano seguendo l'insegnante">
+        <div class="scheda-corpo">
+          <h3>Canto moderno e coro</h3>
+          <p>Tecnica vocale, respirazione e repertorio pop per trovare la propria voce, più il coro della scuola per cantare insieme agli altri.</p>
+          <p class="prezzo-da">Quota mensile <span>da 55€</span></p>
+          <a href="servizi.html#canto">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/saggi.jpg" alt="Allieve della scuola in scena durante lo spettacolo di fine anno, sotto i riflettori del teatro">
+        <div class="scheda-corpo">
+          <h3>Saggi, esami e spettacoli</h3>
+          <p>Il saggio di Natale, gli esami di passaggio di livello e il grande spettacolo di fine anno in teatro: il traguardo che dà senso a ogni lezione.</p>
+          <p class="prezzo-da">Per gli allievi <span>incluso</span></p>
+          <a href="servizi.html#saggi">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Una scuola seria, con il cuore di una famiglia</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Da noi nessuno è un numero: conosciamo ogni allievo per nome, seguiamo i suoi progressi e parliamo spesso con le famiglie. La tecnica si impara con metodo e costanza, ma la passione nasce solo in un ambiente sereno, dove sbagliare fa parte del percorso.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Classi a numero chiuso</strong> — gruppi piccoli, divisi per età e livello, così l'insegnante può correggere e seguire davvero tutti.</span></li>
+        <li><span><strong>Lezione di prova gratuita</strong> — prima di iscriverti provi il corso, conosci l'insegnante e vedi le sale, senza alcun impegno.</span></li>
+        <li><span><strong>Due sale attrezzate</strong> — parquet elastico, sbarre e specchi per la danza, aule insonorizzate con pianoforti per la musica.</span></li>
+        <li><span><strong>Obiettivi veri durante l'anno</strong> — esami interni, saggio di Natale e spettacolo finale in teatro, con costumi e scenografie curate.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>14</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>320</strong><span>allievi ogni anno</span></div>
+        <div class="numero"><strong>98%</strong><span>famiglie che si reiscrivono</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/bambine.jpg" alt="Gruppo di piccole allieve in tutù rosa e bianco durante una lezione in sala">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Scuola Ritmo<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La scuola</span>
+      <h2>Sale, lezioni e palcoscenici: la nostra vita di ogni giorno</h2>
+      <p>Dalla sbarra del mattino alle luci del teatro, ecco qualche istante rubato alle nostre giornate.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Lezione di danza classica nella sala grande">
+      <img src="img/classica.jpg" alt="Allieva con le scarpette da punta in sala">
+      <img src="img/saggi.jpg" alt="Spettacolo di fine anno sul palco">
+      <img src="img/moderna.jpg" alt="Coreografia hip hop dei ragazzi">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Le parole delle famiglie e degli allievi</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Mia figlia ha iniziato a 4 anni con la propedeutica, quasi per gioco. Oggi ha 9 anni, fa classica e aspetta il saggio come fosse la notte di Natale. Maestre bravissime e sempre disponibili.»</p>
+        <footer>Rosaria G.<small>Termini Imerese — mamma di un'allieva di danza classica</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Pensavo che l'hip hop fosse solo "ballare in gruppo": invece c'è tecnica, fatica e una squadra vera. Le coreografie che portiamo ai contest sono una soddisfazione enorme.»</p>
+        <footer>Salvatore M.<small>Cefalù — allievo di danza moderna e hip hop, 16 anni</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Mio figlio studia pianoforte da tre anni: il maestro ha saputo tenerlo motivato anche nei momenti di calo, alternando classici e brani che gli piacciono. Esame superato a pieni voti.»</p>
+        <footer>Caterina P.<small>Caccamo — mamma di un allievo di pianoforte</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Prima di iniziare: le risposte che cercavi</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">A che età si può iniziare?</button>
+        <div class="faq-risposta"><p>La propedeutica accoglie i bambini dai 3 anni, con lezioni pensate come gioco motorio a tempo di musica. La danza classica vera e propria parte dai 6 anni, mentre per pianoforte e chitarra consigliamo di iniziare dai 6–7 anni, quando le mani e l'attenzione sono pronte. Per moderna, hip hop e canto non c'è un'età giusta: abbiamo gruppi per ragazzi e per adulti, anche principianti assoluti.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Cosa devo indossare per la lezione di prova?</button>
+        <div class="faq-risposta"><p>Per la prova basta un abbigliamento comodo: leggings o tuta, maglietta e calzini antiscivolo per la danza; per la musica, solo lo strumento lo mettiamo noi. Se poi ti iscrivi, per la danza classica serviranno body, calze e scarpette da mezza punta (le punte solo più avanti, su indicazione dell'insegnante): in segreteria trovi l'elenco esatto e i negozi convenzionati.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona la lezione di prova gratuita?</button>
+        <div class="faq-risposta"><p>Ci contatti dal modulo o passi in segreteria, scegliamo insieme il corso e l'orario più adatti all'età e al livello, e vieni a fare una lezione vera con il gruppo. Nessun costo e nessun obbligo: se ti piace, formalizziamo l'iscrizione; se non fa per te, avrai comunque passato un'ora a tempo di musica.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Se perdo una lezione, posso recuperarla?</button>
+        <div class="faq-risposta"><p>Sì: le lezioni di gruppo perse per malattia o impegni importanti si recuperano, quando possibile, in un altro gruppo dello stesso livello entro il mese successivo. Per le lezioni individuali di strumento basta avvisare la segreteria entro il giorno prima per riprogrammarle senza perderle.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>La prima lezione è gratuita: vieni a provare!</h2>
+      <p>Che tu abbia 3 anni o 60, c'è un corso che aspetta solo te. Prenota la lezione di prova gratuita: conosci gli insegnanti, vedi le sale e scopri quanto è bello far parte di Scuola Ritmo.</p>
+      <a class="pulsante" href="contatti.html">Prenota la prova gratuita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Scuola Ritmo<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Scuola di danza e musica a Termini Imerese: danza classica e moderna, pianoforte, chitarra e canto per bambini, ragazzi e adulti, dai 3 anni in su. La prima lezione di prova è gratuita.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Dante 5<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@scuolaritmo-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 15:00 – 21:00</li>
+          <li>Sabato: 9:00 – 13:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Segreteria: negli orari di apertura</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Corsi</h4>
+        <ul>
+          <li><a href="servizi.html#classica">Danza classica</a></li>
+          <li><a href="servizi.html#moderna">Danza moderna e hip hop</a></li>
+          <li><a href="servizi.html#musica">Pianoforte e chitarra</a></li>
+          <li><a href="servizi.html#propedeutica">Propedeutica dai 3 anni</a></li>
+          <li><a href="prezzi.html">Quote e iscrizione</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Scuola Ritmo — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
