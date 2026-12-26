@@ -1,97 +1,305 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Serramenti Sicuri — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#d35400;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serramenti Sicuri — Infissi e serramenti a Termini Imerese | Finestre, porte blindate, vetrate</title>
+<meta name="description" content="Serramenti Sicuri a Termini Imerese: finestre in PVC, alluminio e legno-alluminio, porte blindate, persiane, tapparelle, zanzariere e vetrate. Sopralluogo e misure gratuiti, garanzia 10 anni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Serramenti Sicuri</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Finestre che isolano, casa che respira</h1>
-  <p>Infissi in PVC, alluminio e legno su misura, con posa certificata e detrazioni fiscali.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Serramenti Sicuri è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Finestre PVC e alluminio</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Porte blindate</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Tapparelle e zanzariere</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Sostituzione vetri</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pratiche detrazioni fiscali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg>
+      </span>
+      <span class="logo-testo">Serramenti Sicuri<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Preventivo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Soggiorno luminoso con grandi finestre moderne e vista sul verde">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 260 recensioni dei nostri clienti</span>
+      <h1>Finestre nuove, <em>casa più calda e silenziosa</em></h1>
+      <p>Infissi in PVC, alluminio e legno-alluminio posati a regola d'arte a Termini Imerese e in tutta la provincia: meno dispersioni, meno rumori, più sicurezza. Sopralluogo e misure sempre gratuiti.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Finestre PVC e alluminio</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Porte blindate</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Tapparelle e zanzariere</p></div>
-      <div class="tile"><div class="shape"></div><p>Sostituzione vetri</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span>
+      <div>
+        <h3>Sopralluogo gratuito</h3>
+        <p>Veniamo a casa tua, prendiamo le misure al millimetro e ti consegniamo un preventivo scritto, senza impegno.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Garanzia 10 anni</h3>
+        <p>Infissi e posa garantiti 10 anni: se qualcosa non va, torniamo noi a sistemarlo, senza costi aggiuntivi.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div>
+        <h3>Detrazioni e rate</h3>
+        <p>Ti seguiamo nelle pratiche per le detrazioni fiscali sugli infissi e puoi pagare in comode rate mensili.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto per chiudere bene la tua casa, dal telaio alla maniglia</h2>
+      <p>Produzione su misura, posa certificata e assistenza nel tempo: un unico referente per finestre, porte e chiusure di casa tua.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/pvc.jpg" alt="Finestre in PVC esposte nello showroom Serramenti Sicuri">
+        <div class="scheda-corpo">
+          <h3>Finestre in PVC</h3>
+          <p>Il miglior rapporto qualità-prezzo: profili multicamera, vetrocamera basso-emissivo e isolamento che si sente subito in bolletta e nel silenzio di casa.</p>
+          <p class="prezzo-da">Finestra in PVC <span>da 290€</span></p>
+          <a href="servizi.html#pvc">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/alluminio.jpg" alt="Facciata moderna con finestre in alluminio color antracite">
+        <div class="scheda-corpo">
+          <h3>Finestre in alluminio e legno-alluminio</h3>
+          <p>Profili sottili e grandi luci per le case moderne, oppure il calore del legno dentro e la resistenza dell'alluminio fuori: bellezza che non chiede manutenzione.</p>
+          <p class="prezzo-da">Finestra in alluminio <span>da 420€</span></p>
+          <a href="servizi.html#alluminio">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/blindata.jpg" alt="Porta blindata moderna di un ingresso di casa">
+        <div class="scheda-corpo">
+          <h3>Porte blindate e portoncini</h3>
+          <p>Porte blindate in classe antieffrazione 3 e 4, serrature europee e pannelli coordinati con gli interni: la sicurezza che si vede — e che scoraggia.</p>
+          <p class="prezzo-da">Porta blindata <span>da 690€</span></p>
+          <a href="servizi.html#blindate">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/persiane.jpg" alt="Tapparelle avvolgibili su una facciata di casa">
+        <div class="scheda-corpo">
+          <h3>Persiane, tapparelle e zanzariere</h3>
+          <p>Persiane blindate, tapparelle coibentate anche motorizzate e zanzariere su misura: il contorno che rende la finestra davvero completa.</p>
+          <p class="prezzo-da">Zanzariera su misura <span>da 60€</span></p>
+          <a href="servizi.html#persiane">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/vetrate.jpg" alt="Veranda in vetro trasparente affacciata sul giardino">
+        <div class="scheda-corpo">
+          <h3>Vetrate e verande</h3>
+          <p>Vetrate scorrevoli e verande in alluminio per vivere terrazzi e giardini tutto l'anno, con vetri di sicurezza e strutture leggere e luminose.</p>
+          <p class="prezzo-da">Vetrata scorrevole <span>da 390€/mq</span></p>
+          <a href="servizi.html#vetrate">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/maniglia.jpg" alt="Dettaglio di una maniglia moderna su una finestra nuova">
+        <div class="scheda-corpo">
+          <h3>Assistenza, guarnizioni e regolazioni</h3>
+          <p>Finestre che non chiudono più bene, spifferi o maniglie dure? Sostituiamo guarnizioni e ferramenta e regoliamo gli infissi esistenti, anche non nostri.</p>
+          <p class="prezzo-da">Regolazione completa <span>da 35€</span></p>
+          <a href="servizi.html#assistenza">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>La differenza la fa la posa, non solo il profilo</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Una finestra eccellente montata male disperde calore e fa passare i rumori come una vecchia. Per questo curiamo ogni fase: rilievo preciso, controtelai a regola d'arte, sigillature termoacustiche e finiture pulite, come se la casa fosse la nostra.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Isolamento termico reale</strong> — vetrocamera basso-emissivo con gas argon e posa con nastri e schiume certificate: fino al 40% di dispersione in meno rispetto ai vecchi infissi.</span></li>
+        <li><span><strong>Silenzio in casa</strong> — vetri stratificati acustici e guarnizioni a doppia battuta per ridurre i rumori della strada fino a 42 dB.</span></li>
+        <li><span><strong>Squadra propria, niente subappalti</strong> — chi ti fa il preventivo è chi verrà a montare: misure, tempi e responsabilità sempre chiare.</span></li>
+        <li><span><strong>Pratiche detrazioni incluse</strong> — prepariamo noi la documentazione per le detrazioni fiscali previste per la sostituzione degli infissi.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>18+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>1.450</strong><span>infissi installati</span></div>
+        <div class="numero"><strong>10 anni</strong><span>di garanzia su posa e prodotti</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/montaggio.jpg" alt="Installatore Serramenti Sicuri mentre monta un infisso nuovo">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Serramenti Sicuri<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri lavori</span>
+      <h2>Case trasformate, una finestra alla volta</h2>
+      <p>Showroom, cantieri e interni finiti: guarda con i tuoi occhi materiali, finiture e risultati.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/showroom.jpg" alt="Lo showroom con finestre e porte esposte">
+      <img src="img/interno.jpg" alt="Interno luminoso con grandi finestre nuove">
+      <img src="img/alluminio.jpg" alt="Finestre in alluminio antracite su facciata moderna">
+      <img src="img/vetrate.jpg" alt="Veranda in vetro con vista sul giardino">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che hanno detto addio a spifferi e rumori</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Cambiato tutte le finestre di casa in PVC in due giorni, senza sporcare nulla. D'inverno il riscaldamento si accende la metà, e la strada non si sente più.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Finestre in PVC</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Porta blindata bellissima e montata in mezza giornata. Mi hanno seguito anche per la pratica della detrazione: non ho dovuto pensare a niente.»</p>
+        <footer>Maria G.<small>Cefalù — Porta blindata</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«La veranda sul terrazzo è diventata la stanza più usata di casa. Preventivo chiaro, tempi rispettati e finiture curate in ogni dettaglio.»</p>
+        <footer>Giuseppe e Anna T.<small>Trabia — Vetrate e verande</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo passa dall'ordine al montaggio?</button>
+        <div class="faq-risposta"><p>Per finestre e porte standard servono in media 4–6 settimane dalla conferma dell'ordine: è il tempo di produzione su misura dei tuoi infissi. La posa vera e propria richiede in genere una giornata per un appartamento medio, e ti comunichiamo la data con anticipo per organizzarti al meglio.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso detrarre la spesa per le finestre nuove?</button>
+        <div class="faq-risposta"><p>Sì: la sostituzione degli infissi rientra tra gli interventi che danno diritto alle detrazioni fiscali previste dalla normativa vigente per l'efficientamento energetico e le ristrutturazioni, con percentuali e requisiti che possono cambiare di anno in anno. Noi prepariamo tutta la documentazione tecnica necessaria e ti indichiamo i passaggi per la pratica, così non rischi di perdere il beneficio per un modulo sbagliato.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Meglio il PVC o l'alluminio?</button>
+        <div class="faq-risposta"><p>Dipende dalla casa e dal gusto. Il PVC offre il miglior isolamento al prezzo più contenuto ed è ideale per la maggior parte delle abitazioni. L'alluminio a taglio termico permette profili più sottili e grandi vetrate, con finiture moderne come l'antracite. Il legno-alluminio unisce il calore interno del legno alla resistenza esterna dell'alluminio. Nel sopralluogo gratuito valutiamo insieme la scelta giusta, senza spingerti verso il prodotto più caro.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La garanzia cosa copre esattamente?</button>
+        <div class="faq-risposta"><p>Garantiamo 10 anni profili, vetrocamera, ferramenta e posa in opera: difetti di tenuta, problemi di chiusura e infiltrazioni legati al montaggio vengono risolti senza costi. Sono esclusi solo i danni da urti o uso improprio. E dopo la garanzia restiamo il tuo riferimento per regolazioni e ricambi originali.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronto a dire addio a spifferi e bollette alte?</h2>
+      <p>Richiedi il sopralluogo gratuito: prendiamo le misure, ti consigliamo senza pressioni e ti consegniamo un preventivo chiaro, valido 30 giorni.</p>
+      <a class="pulsante" href="contatti.html">Richiedi il sopralluogo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Serramenti Sicuri<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Infissi e serramenti a Termini Imerese: finestre in PVC, alluminio e legno-alluminio, porte blindate, persiane, tapparelle, zanzariere e vetrate. Posa certificata e garanzia 10 anni.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Zona Artigianale, Via delle Industrie 3<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@serramentisicuri-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 13:00 / 15:00 – 18:30</li>
+          <li>Sabato: 8:00 – 12:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Sopralluoghi gratuiti su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pvc">Finestre in PVC</a></li>
+          <li><a href="servizi.html#alluminio">Alluminio e legno-alluminio</a></li>
+          <li><a href="servizi.html#blindate">Porte blindate</a></li>
+          <li><a href="servizi.html#persiane">Persiane, tapparelle e zanzariere</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Serramenti Sicuri — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
