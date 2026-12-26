@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poliambulatorio Salute — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#0e7c7b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poliambulatorio Salute — Centro medico specialistico a Termini Imerese | Visite, ecografie, analisi e check-up</title>
+<meta name="description" content="Poliambulatorio Salute a Termini Imerese: visite specialistiche, ecografie e diagnostica, analisi cliniche, check-up completi, fisioterapia e medicina del lavoro. Prenotazione rapida e referti online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Franklin:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Poliambulatorio Salute</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Specialisti vicini a te</h1>
-  <p>Visite specialistiche, esami diagnostici e check-up completi in un&#x27;unica struttura.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Poliambulatorio Salute è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Visite specialistiche</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ecografie ed esami diagnostici</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Check-up completi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Certificati medici</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Prenotazioni rapide</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M10.2 3.5h3.6v6.7H20.5v3.6h-6.7v6.7h-3.6v-6.7H3.5v-3.6h6.7z"/></svg>
+      </span>
+      <span class="logo-testo">Poliambulatorio Salute<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una visita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno moderno e luminoso del Poliambulatorio Salute">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,8 su 5 — oltre 620 recensioni dei nostri pazienti</span>
+      <h1>La tua salute, <em>seguita da vicino</em></h1>
+      <p>Visite specialistiche, esami diagnostici, analisi e fisioterapia in un unico centro a Termini Imerese: prenotazione rapida, tempi di attesa brevi e referti consultabili online.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una visita</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Visite specialistiche</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Ecografie ed esami diagnostici</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Check-up completi</p></div>
-      <div class="tile"><div class="shape"></div><p>Certificati medici</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+      <div>
+        <h3>Prenotazione rapida</h3>
+        <p>Richiedi l'appuntamento dal modulo o in reception: ti confermiamo il primo posto utile, spesso entro pochi giorni.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Referti online</h3>
+        <p>Esami di laboratorio ed ecografie disponibili nella tua area riservata appena pronti: niente file allo sportello.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Convenzioni attive</h3>
+        <p>Accordi con le principali assicurazioni e fondi sanitari integrativi: in molti casi paghi solo l'eventuale franchigia.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutta la prevenzione e la cura, in un unico centro</h2>
+      <p>Dalla visita specialistica al percorso di riabilitazione: un'équipe coordinata che condivide la tua cartella clinica e ti evita giri tra strutture diverse.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/visita.jpg" alt="Medico durante una visita specialistica con una paziente">
+        <div class="scheda-corpo">
+          <h3>Visite specialistiche</h3>
+          <p>Cardiologia, dermatologia, ortopedia, ginecologia, oculistica e molte altre branche: specialisti esperti e tempi di attesa di pochi giorni.</p>
+          <p class="prezzo-da">Visita specialistica <span>da 60€</span></p>
+          <a href="servizi.html#visite">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/ecografia.jpg" alt="Medico che esegue un'ecografia a una paziente">
+        <div class="scheda-corpo">
+          <h3>Ecografie e diagnostica</h3>
+          <p>Ecografie internistiche, muscolo-tendinee, tiroidee e ginecologiche con apparecchiature di ultima generazione e referto immediato.</p>
+          <p class="prezzo-da">Ecografia <span>da 50€</span></p>
+          <a href="servizi.html#ecografie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/analisi.jpg" alt="Provette per le analisi cliniche in laboratorio">
+        <div class="scheda-corpo">
+          <h3>Analisi cliniche e prelievi</h3>
+          <p>Punto prelievi aperto dalle prime ore del mattino, anche senza prenotazione per gli esami di routine, con referti online rapidi.</p>
+          <p class="prezzo-da">Esami di laboratorio <span>da 15€</span></p>
+          <a href="servizi.html#analisi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/checkup.jpg" alt="Misurazione della pressione durante un check-up completo">
+        <div class="scheda-corpo">
+          <h3>Check-up e prevenzione</h3>
+          <p>Pacchetti di prevenzione per uomo e donna con esami del sangue, visite ed ecografie concentrati, quando possibile, in un'unica mattinata.</p>
+          <p class="prezzo-da">Check-up completo <span>da 99€</span></p>
+          <a href="servizi.html#checkup">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/fisioterapia.jpg" alt="Fisioterapista al lavoro con un paziente durante la riabilitazione">
+        <div class="scheda-corpo">
+          <h3>Fisioterapia e riabilitazione</h3>
+          <p>Palestra riabilitativa interna e terapisti dedicati: recupero post-operatorio, dolori muscolo-scheletrici e rieducazione motoria.</p>
+          <p class="prezzo-da">Seduta di fisioterapia <span>da 35€</span></p>
+          <a href="servizi.html#fisioterapia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/certificati.jpg" alt="Colloquio con il medico per il rilascio di un certificato">
+        <div class="scheda-corpo">
+          <h3>Medicina del lavoro e certificati</h3>
+          <p>Sorveglianza sanitaria per le aziende del territorio e certificati per sport, patente e idoneità lavorative, con visita in sede.</p>
+          <p class="prezzo-da">Certificato medico <span>da 30€</span></p>
+          <a href="servizi.html#certificati">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Un centro solo, zero giri a vuoto</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Chi si rivolge a noi cerca due cose: essere visitato presto e capire bene cosa fare dopo. Per questo visita, esami e referti restano dentro la stessa struttura e gli specialisti si parlano tra loro: il percorso lo coordiniamo noi, non devi inseguirlo tu.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Prenotazione rapida</strong> — primo appuntamento utile in pochi giorni e promemoria automatico prima della visita.</span></li>
+        <li><span><strong>Referti online</strong> — analisi ed esami strumentali consultabili e scaricabili dalla tua area riservata.</span></li>
+        <li><span><strong>Convenzioni assicurative</strong> — gestione diretta delle pratiche con i principali fondi e assicurazioni sanitarie.</span></li>
+        <li><span><strong>Équipe coordinata</strong> — specialisti, diagnostica e fisioterapia condividono la stessa cartella clinica.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>20+</strong><span>medici specialisti</span></div>
+        <div class="numero"><strong>15.000</strong><span>prestazioni ogni anno</span></div>
+        <div class="numero"><strong>48 ore</strong><span>tempo medio dei referti</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/diagnostica.jpg" alt="Medico che ausculta una paziente durante una visita cardiologica">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Poliambulatorio Salute<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il centro</span>
+      <h2>Ambienti nuovi, pensati per accoglierti bene</h2>
+      <p>Reception luminosa, ambulatori moderni e una palestra riabilitativa interna: vieni a vedere com'è fatto il nostro poliambulatorio.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="La reception e la sala d'attesa del poliambulatorio">
+      <img src="img/visita.jpg" alt="Ambulatorio per le visite specialistiche">
+      <img src="img/ecografia.jpg" alt="Sala ecografie con apparecchiatura moderna">
+      <img src="img/accoglienza.jpg" alt="Area accoglienza del centro medico">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>La fiducia dei pazienti del territorio</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Visita cardiologica prenotata il lunedì e fatta il giovedì, con ECG nella stessa seduta. Referto chiaro e medico che spiega tutto con calma.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Cardiologia</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Faccio il check-up ogni anno: prelievo alle otto, ecografia e visita in mattinata, e la sera avevo già gli esiti online. Organizzazione impeccabile.»</p>
+        <footer>Maria Grazia T.<small>Cefalù — Check-up prevenzione</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Dopo l'intervento alla spalla ho fatto tutta la riabilitazione qui. A ogni seduta vedevo i progressi e il fisioterapista si confrontava con l'ortopedico.»</p>
+        <footer>Giovanni L.<small>Trabia — Fisioterapia</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">In quanto tempo ricevo i referti?</button>
+        <div class="faq-risposta"><p>Le analisi di routine sono pronte in genere entro 24–48 ore lavorative, mentre il referto dell'ecografia viene consegnato subito dopo l'esame. Appena il referto è disponibile ricevi un avviso e puoi consultarlo o scaricarlo dalla tua area riservata online; chi preferisce può comunque ritirarlo in reception.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Siete convenzionati con assicurazioni e fondi sanitari?</button>
+        <div class="faq-risposta"><p>Sì, il centro è convenzionato con le principali assicurazioni sanitarie e i fondi integrativi più diffusi. Al momento della prenotazione dicci quale copertura hai: verifichiamo noi la pratica e, quando la convenzione lo prevede, paghi solo l'eventuale franchigia o la quota scoperta.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Per prenotare serve l'impegnativa del medico di base?</button>
+        <div class="faq-risposta"><p>No: essendo un centro privato, puoi prenotare visite ed esami anche senza impegnativa. L'impegnativa o una richiesta dello specialista possono però essere utili per alcuni esami specifici e, in caso di convenzione assicurativa, a volte sono richieste dal fondo: in reception ti diciamo subito cosa serve nel tuo caso.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso spostare o annullare un appuntamento?</button>
+        <div class="faq-risposta"><p>Certo: basta avvisarci con almeno un giorno lavorativo di anticipo, dal modulo contatti o in reception, e fissiamo insieme una nuova data senza costi aggiuntivi. L'avviso tempestivo ci permette di offrire il posto liberato a un altro paziente in attesa.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Devi fare una visita o un esame? Non aspettare settimane.</h2>
+      <p>Prenota in pochi minuti: ti proponiamo il primo appuntamento utile e, a esame concluso, trovi il referto online nella tua area riservata.</p>
+      <a class="pulsante" href="contatti.html">Prenota la tua visita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Poliambulatorio Salute<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Centro medico specialistico privato a Termini Imerese: visite specialistiche, diagnostica per immagini, analisi cliniche, check-up e fisioterapia in un'unica sede, con prenotazione rapida e referti online.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Marconi 42<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@poliambulatoriosalute-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 20:00</li>
+          <li>Sabato: 8:00 – 13:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Referti online: consultabili in ogni momento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#visite">Visite specialistiche</a></li>
+          <li><a href="servizi.html#ecografie">Ecografie e diagnostica</a></li>
+          <li><a href="servizi.html#analisi">Analisi cliniche</a></li>
+          <li><a href="servizi.html#checkup">Check-up e prevenzione</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Poliambulatorio Salute — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
