@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Immobiliare Centro | Corso Umberto I 101, Termini Imerese</title>
+<meta name="description" content="Contatti di Immobiliare Centro: Corso Umberto I 101, Termini Imerese (PA). Orari Lun–Sab 9:00–13:00 e 15:30–19:30. Richiedi la valutazione gratuita del tuo immobile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 3.1 2.8 11h2.7v9h5v-5.6h3V20h5v-9h2.7L12 3.1z"/></svg></span>
+      <span class="logo-testo">Immobiliare Centro<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Immobili</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Valutazione gratuita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti</h1>
+    <p>Passa in agenzia su Corso Umberto I o scrivici: la valutazione del tuo immobile è gratuita e senza impegno.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Immobiliare Centro</strong><br>Corso Umberto I 101<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@immobiliarecentro-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Siamo sul corso principale, a pochi minuti a piedi dalla stazione: vetrina sempre aggiornata con gli immobili disponibili, anche quando l'agenzia è chiusa.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 13:00 · 15:30 – 19:30</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Le visite agli immobili si svolgono su appuntamento, anche nella pausa pranzo e il sabato pomeriggio per chi lavora fuori.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione dell'agenzia">
+        <span class="pin">📍</span>
+        <strong>Corso Umberto I 101 — Termini Imerese</strong>
+        <p>Sul corso principale del centro, raggiungibile a piedi dalla stazione e con parcheggi nelle vie adiacenti.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Scrivici o richiedi una valutazione</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per fissare il sopralluogo gratuito o la visita all'immobile che ti interessa.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Valutazione gratuita del mio immobile</option>
+          <option>Voglio vendere casa</option>
+          <option>Cerco casa da comprare</option>
+          <option>Cerco casa in affitto</option>
+          <option>Gestione affitti per proprietari</option>
+          <option>Case vacanza e investimenti</option>
+          <option>Assistenza mutui e notaio</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe cosa cerchi o che casa vorresti vendere..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per fissare l'appuntamento.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dell'agenzia e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Vuoi sapere quanto vale oggi la tua casa?</h2>
+      <p>Richiedi la valutazione gratuita: sopralluogo, analisi dei prezzi della zona e stima scritta, senza impegno e senza costi nascosti.</p>
+      <a class="pulsante" href="contatti.html">Richiedi la valutazione gratuita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Immobiliare Centro<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Agenzia immobiliare a Termini Imerese: compravendita, affitti, valutazioni gratuite e gestione degli immobili, con un unico referente dalla stima al rogito.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Corso Umberto I 101<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@immobiliarecentro-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>e 15:30 – 19:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Visite agli immobili: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#compravendita">Compravendita case</a></li>
+          <li><a href="servizi.html#valutazione">Valutazione gratuita</a></li>
+          <li><a href="servizi.html#affitti">Affitti</a></li>
+          <li><a href="servizi.html#gestione">Gestione affitti</a></li>
+          <li><a href="prezzi.html">Immobili in evidenza</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Immobiliare Centro — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
