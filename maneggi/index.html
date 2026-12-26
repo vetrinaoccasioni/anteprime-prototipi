@@ -1,97 +1,199 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maneggio Il Galoppo — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6d4c41;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maneggio Il Galoppo — Equitazione a Termini Imerese | Lezioni, passeggiate e pensione cavalli</title>
+<meta name="description" content="Maneggio Il Galoppo a Termini Imerese: lezioni di equitazione per adulti e bambini, passeggiate a cavallo, pensione cavalli con paddock, campi estivi e trekking sulle Madonie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Maneggio Il Galoppo</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
+<div class="barra-demo"><strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così? <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"><path d="M5.5 20.5v-8a6.5 6.5 0 0 1 13 0v8"/><circle cx="5.5" cy="17" r=".4" fill="#ffffff"/><circle cx="18.5" cy="17" r=".4" fill="#ffffff"/><circle cx="7" cy="9" r=".4" fill="#ffffff"/><circle cx="17" cy="9" r=".4" fill="#ffffff"/></svg></span>
+      <span class="logo-testo">Maneggio Il Galoppo<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una lezione</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<div class="hero" id="home">
-  <h1>La libertà ha quattro zampe</h1>
-  <p>Lezioni di equitazione, passeggiate a cavallo e pensione completa per cavalli.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Gruppo a cavallo lungo un sentiero nella campagna siciliana">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre trecento recensioni dei nostri allievi e ospiti</span>
+      <h1>Il cavallo, <em>il modo più bello di vivere la natura</em></h1>
+      <p>A pochi minuti da Termini Imerese, tra ulivi e colline vista mare: lezioni per ogni età, passeggiate guidate e la pensione che i tuoi cavalli meritano, seguiti da istruttori federali.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una lezione</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div><h3>Casco fornito da noi</h3><p>Cap omologato per adulti e bambini incluso in ogni lezione e passeggiata: tu porta pantaloni lunghi e scarpe chiuse.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+      <div><h3>Istruttori federali</h3><p>Tecnici qualificati e cavalli docili, selezionati per il carattere: ideali per chi sale in sella per la prima volta.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+      <div><h3>Tra mare e Madonie</h3><p>Campi, sentieri e trazzere a due passi dalla costa: il punto di partenza perfetto per passeggiate e trekking.</p></div>
+    </div>
+  </div>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Maneggio Il Galoppo è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Lezioni per principianti ed esperti</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Passeggiate guidate</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pensione cavalli</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Centri estivi per ragazzi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ippoterapia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dalla prima lezione al trekking di più giorni</h2>
+      <p>Un maneggio per tutta la famiglia: chi muove i primi passi in campo, chi cerca una passeggiata nella natura e chi vuole una casa sicura per il proprio cavallo.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela"><img src="img/lezioni.jpg" alt="Lezione di equitazione nel campo in sabbia del maneggio"><div class="scheda-corpo"><h3>Lezioni di equitazione</h3><p>Per adulti e bambini, dal primo approccio al perfezionamento in campo: assetto, andature e lavoro in piano con istruttori federali.</p><p class="prezzo-da">Lezione di gruppo <span>da 20€</span></p><a href="servizi.html#lezioni">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/passeggiate.jpg" alt="Passeggiata a cavallo guidata nella campagna siciliana"><div class="scheda-corpo"><h3>Passeggiate guidate</h3><p>Uscite di una o due ore tra uliveti, trazzere e colline vista mare, in piccoli gruppi e sempre accompagnati da una guida.</p><p class="prezzo-da">Passeggiata di un'ora <span>da 25€</span></p><a href="servizi.html#passeggiate">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/pensione.jpg" alt="Interno della scuderia con i box dei cavalli in pensione"><div class="scheda-corpo"><h3>Pensione cavalli</h3><p>Box ampi e luminosi, paddock quotidiano, alimentazione personalizzata e governo completo: il tuo cavallo seguito come fosse il nostro.</p><p class="prezzo-da">Pensione completa <span>da 280€/mese</span></p><a href="servizi.html#pensione">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/campi.jpg" alt="Bambini durante una lezione del campo estivo in maneggio"><div class="scheda-corpo"><h3>Campi estivi e compleanni</h3><p>Settimane estive tra cavalli, natura e giochi all'aperto, e feste di compleanno in maneggio con giro pony per tutti gli invitati.</p><p class="prezzo-da">Campo estivo, a settimana <span>da 120€</span></p><a href="servizi.html#campi">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/pony.jpg" alt="Bambina alla prima lezione su un pony guidata dall'istruttrice"><div class="scheda-corpo"><h3>Pony per i più piccoli</h3><p>Avvicinamento dolce e giocoso per bambini dai quattro anni: grooming, prime nozioni e giri alla corda su pony pazienti e abituati ai bambini.</p><p class="prezzo-da">Lezione pony <span>da 15€</span></p><a href="servizi.html#pony">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/trekking.jpg" alt="Gruppo in trekking a cavallo sulle colline verso le Madonie"><div class="scheda-corpo"><h3>Trekking sulle Madonie</h3><p>Viaggi a cavallo di due o più giorni tra borghi, boschi e rifugi del Parco delle Madonie, con cavalli da trekking affidabili e guide esperte.</p><p class="prezzo-da">Trekking di due giorni <span>da 180€</span></p><a href="servizi.html#trekking">Scopri di più →</a></div></article>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Lezioni per principianti ed esperti</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Passeggiate guidate</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Pensione cavalli</p></div>
-      <div class="tile"><div class="shape"></div><p>Centri estivi per ragazzi</p></div>
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Prima il cavallo, poi tutto il resto</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Per noi il benessere dei cavalli non è uno slogan: è l'orario dei pasti rispettato, il giorno di riposo del lunedì, il paddock ogni giorno e la scelta di gruppi piccoli, in campo e fuori. Solo cavalli sereni possono insegnare, accompagnare e far innamorare di questo mondo.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Cavalli docili e ben addestrati</strong> — ognuno assegnato in base a età, peso ed esperienza dell'allievo.</span></li>
+        <li><span><strong>Casco fornito dal maneggio</strong> — cap omologati e igienizzati, obbligatori per tutti i minori.</span></li>
+        <li><span><strong>Gruppi piccoli</strong> — massimo sei allievi per lezione, per seguire davvero ognuno.</span></li>
+        <li><span><strong>Trasparenza totale</strong> — prezzi chiari, nessun costo nascosto e prima lezione di prova senza impegno.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>18</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>16</strong><span>cavalli e pony di scuola</span></div>
+        <div class="numero"><strong>900+</strong><span>allievi e ospiti ogni anno</span></div>
+      </div>
+    </div>
+    <div class="rivela"><img class="foto-arrotondata" src="img/carezza.jpg" alt="Cavaliera che accarezza con dolcezza il muso del suo cavallo"></div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il maneggio</span>
+      <h2>Campi, scuderie e tanto verde</h2>
+      <p>Un campo in sabbia per le lezioni, paddock alberati e la campagna che comincia appena fuori dal cancello: vieni a vedere.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/lezioni.jpg" alt="Lezione nel campo in sabbia">
+      <img src="img/paddock.jpg" alt="Cavalli al pascolo nel paddock">
+      <img src="img/pensione.jpg" alt="La scuderia con i box">
+      <img src="img/pony.jpg" alt="Bambina alla lezione pony">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Maneggio Il Galoppo<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi è salito in sella con noi, torna</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Mia figlia ha iniziato con i pony a cinque anni e non ha più smesso. Istruttrici pazienti, cavalli buonissimi e un ambiente sano, lontano da telefoni e schermi.»</p><footer>Valentina R.<small>Termini Imerese — Lezioni pony e bambini</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Passeggiata di due ore al tramonto tra gli ulivi: organizzazione perfetta, cavallo tranquillo anche per me che ero alla prima esperienza. Da rifare con gli amici.»</p><footer>Marco D.<small>Cefalù — Passeggiata guidata</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Il mio cavallo è in pensione qui da tre anni: box puliti, paddock ogni giorno e foto e aggiornamenti quando sono fuori. Non potrei chiedere di meglio.»</p><footer>Alessandra G.<small>Caccamo — Pensione cavalli</small></footer></blockquote>
+    </div>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Prima di salire in sella</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item"><button class="faq-domanda" type="button">Da che età si può iniziare?</button><div class="faq-risposta"><p>L'avvicinamento con i pony parte dai quattro anni, con lezioni brevi e sempre alla corda. Le lezioni di equitazione vere e proprie iniziano dai sei anni, mentre per le passeggiate fuori dal maneggio chiediamo almeno quattordici anni e un minimo di esperienza in campo, per la sicurezza di tutti.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Cosa devo indossare? Il casco è obbligatorio?</button><div class="faq-risposta"><p>Bastano pantaloni lunghi comodi — meglio se elasticizzati — e scarpe chiuse con un piccolo tacco o stivaletti. Il casco (cap) lo forniamo noi, igienizzato e della misura giusta: è obbligatorio per i minori e fortemente consigliato per tutti, in campo e in passeggiata.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Non ho mai montato a cavallo: posso partecipare a una passeggiata?</button><div class="faq-risposta"><p>Sì, con una breve lezione introduttiva in campo prima di uscire: ti insegniamo posizione, redini e comandi di base e ti assegniamo uno dei nostri cavalli più docili. La guida resta sempre a portata di voce e l'andatura è al passo, adatta ai principianti.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Cosa succede se piove o c'è troppo vento?</button><div class="faq-risposta"><p>La sicurezza viene prima di tutto: con pioggia forte o vento intenso le passeggiate vengono riprogrammate senza costi, mentre le lezioni possono spostarsi nel campo coperto quando disponibile. Ti avvisiamo noi con anticipo e concordiamo insieme la nuova data.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronto a salire in sella?</h2>
+      <p>Prenota la tua prima lezione o una passeggiata in campagna: casco lo forniamo noi, al resto pensano i nostri cavalli e gli istruttori che ti seguono passo passo.</p>
+      <a class="pulsante" href="contatti.html">Prenota ora</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Maneggio Il Galoppo<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Centro ippico a Termini Imerese, tra il mare e le Madonie: lezioni per adulti e bambini, passeggiate guidate, pensione cavalli e trekking, con cavalli docili e istruttori federali.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Contrada San Leonardo, Strada Provinciale 7<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@maneggioilgaloppo-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Martedì – Domenica: 8:00 – 19:00</li>
+          <li>Lunedì: chiuso (riposo cavalli)</li>
+          <li>Lezioni e passeggiate su prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#lezioni">Lezioni di equitazione</a></li>
+          <li><a href="servizi.html#passeggiate">Passeggiate a cavallo</a></li>
+          <li><a href="servizi.html#pensione">Pensione cavalli</a></li>
+          <li><a href="servizi.html#pony">Avvicinamento pony</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Maneggio Il Galoppo — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>

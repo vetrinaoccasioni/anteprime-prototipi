@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Maneggio Il Galoppo | Contrada San Leonardo, Termini Imerese</title>
+<meta name="description" content="Contatti del Maneggio Il Galoppo: Contrada San Leonardo, Strada Provinciale 7, Termini Imerese (PA). Aperto da martedì a domenica, 8:00–19:00. Prenota lezioni e passeggiate online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="barra-demo"><strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così? <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"><path d="M5.5 20.5v-8a6.5 6.5 0 0 1 13 0v8"/><circle cx="5.5" cy="17" r=".4" fill="#ffffff"/><circle cx="18.5" cy="17" r=".4" fill="#ffffff"/><circle cx="7" cy="9" r=".4" fill="#ffffff"/><circle cx="17" cy="9" r=".4" fill="#ffffff"/></svg></span>
+      <span class="logo-testo">Maneggio Il Galoppo<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una lezione</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e prenotazioni</h1>
+    <p>Scrivici per prenotare una lezione, una passeggiata o per visitare la pensione: ti rispondiamo entro un giorno lavorativo.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Maneggio Il Galoppo</strong><br>Contrada San Leonardo, Strada Provinciale 7<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@maneggioilgaloppo-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Ci trovi a pochi minuti dal centro di Termini Imerese, seguendo le indicazioni per la contrada: ampio parcheggio all'ingresso e area picnic per chi accompagna gli allievi.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>Chiuso — riposo cavalli</strong></li>
+          <li><span>Martedì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Mercoledì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Giovedì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Venerdì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Sabato</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Domenica</span><strong>8:00 – 19:00</strong></li>
+        </ul>
+        <p style="margin-top:10px">Lezioni e passeggiate si svolgono su prenotazione: in estate le uscite del mattino presto e del tardo pomeriggio sono le più richieste.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione del maneggio">
+        <span class="pin">📍</span>
+        <strong>Contrada San Leonardo — Termini Imerese</strong>
+        <p>In campagna, a pochi minuti dal centro e dal mare, con parcheggio all'ingresso.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Prenota o chiedi informazioni</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per confermare data e orario.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Lezione di equitazione</option>
+          <option>Passeggiata a cavallo guidata</option>
+          <option>Pensione cavalli</option>
+          <option>Campo estivo</option>
+          <option>Compleanno in maneggio</option>
+          <option>Avvicinamento pony per bambini</option>
+          <option>Trekking sulle Madonie</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe cosa vorresti fare, per quante persone e in che periodo..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per confermare la prenotazione.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email del maneggio e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Maneggio Il Galoppo<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Centro ippico a Termini Imerese, tra il mare e le Madonie: lezioni per adulti e bambini, passeggiate guidate, pensione cavalli e trekking, con cavalli docili e istruttori federali.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Contrada San Leonardo, Strada Provinciale 7<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@maneggioilgaloppo-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Martedì – Domenica: 8:00 – 19:00</li>
+          <li>Lunedì: chiuso (riposo cavalli)</li>
+          <li>Lezioni e passeggiate su prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#lezioni">Lezioni di equitazione</a></li>
+          <li><a href="servizi.html#passeggiate">Passeggiate a cavallo</a></li>
+          <li><a href="servizi.html#pensione">Pensione cavalli</a></li>
+          <li><a href="servizi.html#pony">Avvicinamento pony</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Maneggio Il Galoppo — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
