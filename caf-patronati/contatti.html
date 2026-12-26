@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — CAF Patronato Punto Assistenza | Via Stesicoro 15, Termini Imerese</title>
+<meta name="description" content="Contatti e appuntamenti di CAF Patronato Punto Assistenza: Via Stesicoro 15, Termini Imerese (PA). Orari Lun–Ven 9:00–13:00 e 15:30–18:30, Sab 9:00–12:30.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M8.5 12h7M12 8.5v7"/></svg>
+      </span>
+      <span class="logo-testo">CAF Patronato Punto Assistenza<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Fissa un appuntamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e appuntamenti</h1>
+    <p>Fissa un appuntamento o chiedi l'elenco dei documenti per la tua pratica: ti rispondiamo entro un giorno lavorativo.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>CAF Patronato Punto Assistenza</strong><br>Via Stesicoro 15<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@cafpuntoassistenza-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">La sede è in centro, facilmente raggiungibile a piedi e con fermata dell'autobus a pochi metri; locali al piano terra, accessibili anche con carrozzina.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 12:30</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Nei periodi di scadenza — campagna 730 e rinnovi ISEE di inizio anno — consigliamo di prenotare l'appuntamento con qualche giorno di anticipo.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione">
+        <span class="pin">📍</span>
+        <strong>Via Stesicoro 15 — Termini Imerese</strong>
+        <p>In pieno centro, a pochi passi dai principali uffici pubblici della città.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Fissa un appuntamento</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo indicando la pratica che ti serve: ti ricontattiamo con giorno, ora e l'elenco esatto dei documenti da portare.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per quale pratica ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>ISEE e prestazioni agevolate</option>
+          <option>Modello 730 o Modello Redditi</option>
+          <option>Pensione o verifica contributi</option>
+          <option>Invalidità, accompagnamento o Legge 104</option>
+          <option>Bonus e agevolazioni</option>
+          <option>NASpI o dimissioni telematiche</option>
+          <option>Contratto di locazione o successione</option>
+          <option>Altro / non so cosa mi serve</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe la tua situazione o la pratica che devi sbrigare..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo per fissare l'appuntamento e indicarti i documenti da portare.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dell'attività e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">CAF Patronato Punto Assistenza<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">CAF e patronato a Termini Imerese: ISEE, modello 730, pensioni, invalidità, bonus e agevolazioni, con prima consulenza gratuita e pratiche seguite fino all'esito.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Stesicoro 15<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@cafpuntoassistenza-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 13:00 e 15:30 – 18:30</li>
+          <li>Sabato: 9:00 – 12:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Prima consulenza sempre gratuita</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#isee">ISEE e prestazioni agevolate</a></li>
+          <li><a href="servizi.html#modello-730">Modello 730 e dichiarazioni</a></li>
+          <li><a href="servizi.html#pensioni">Pensioni e previdenza</a></li>
+          <li><a href="servizi.html#invalidita">Invalidità, Legge 104 e accompagnamento</a></li>
+          <li><a href="prezzi.html">Prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> CAF Patronato Punto Assistenza — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
