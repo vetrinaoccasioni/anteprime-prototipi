@@ -1,97 +1,230 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ottica Vista Chiara — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#b7791f;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ottica Vista Chiara — Ottica a Termini Imerese | Controllo della vista gratuito</title>
+<meta name="description" content="Ottica Vista Chiara a Termini Imerese: controllo della vista gratuito, occhiali da vista su misura, occhiali da sole, lenti a contatto e riparazioni rapide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Franklin:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Ottica Vista Chiara</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Vedere bene, vivere meglio</h1>
-  <p>Occhiali da vista e da sole, lenti a contatto e controllo della vista in sede.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Ottica Vista Chiara è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Occhiali da vista</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Occhiali da sole</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Lenti a contatto</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Controllo vista gratuito</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Montature per bambini</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="14.5" r="3.6"/><circle cx="16.5" cy="14.5" r="3.6"/><path d="M11.1 14.5c.6-.7 1.2-.7 1.8 0M3.9 14.2L2.2 10M20.1 14.2l1.7-4.2"/></svg></span>
+      <span class="logo-testo">Ottica Vista Chiara<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Controllo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno dell'Ottica Vista Chiara con espositori pieni di montature">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 390 recensioni dei nostri clienti</span>
+      <h1>Vedere bene, <em>vivere meglio</em></h1>
+      <p>Controllo della vista gratuito, montature scelte con calma e lenti su misura per il tuo modo di vivere: a Termini Imerese, da un negozio di famiglia che ti chiama per nome.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Controllo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Occhiali da vista</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Occhiali da sole</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Lenti a contatto</p></div>
-      <div class="tile"><div class="shape"></div><p>Controllo vista gratuito</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      <div><h3>Controllo vista gratuito</h3><p>Esame completo con strumentazione moderna, senza impegno d'acquisto: se vedi bene, te lo diciamo noi per primi.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div><h3>Consegna rapida</h3><p>Occhiali monofocali pronti in pochi giorni lavorativi e regolazione finale sempre inclusa, anche a distanza di mesi.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div><h3>Pagamento a rate</h3><p>Per gli occhiali completi puoi pagare in comode rate mensili: la chiarezza parte dal prezzo, scritto e senza sorprese.</p></div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto per i tuoi occhi, sotto un unico tetto</h2>
+      <p>Dal controllo della vista alla riparazione in giornata: montature, lenti e consigli onesti per adulti, bambini e sportivi.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/controllo.jpg" alt="Optometrista durante un esame della vista con forottero">
+        <div class="scheda-corpo"><h3>Controllo della vista gratuito</h3><p>Refrazione completa, controllo della pressione oculare di base e valutazione della salute visiva: il punto di partenza per scegliere bene.</p><p class="prezzo-da">Controllo completo <span>gratuito</span></p><a href="servizi.html#controllo-vista">Scopri di più →</a></div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/vista.jpg" alt="Cliente che prova occhiali da vista allo specchio in negozio">
+        <div class="scheda-corpo"><h3>Occhiali da vista su misura</h3><p>Montature leggere e resistenti e lenti tagliate sulle tue misure e sulle tue giornate: lavoro, guida, schermo o lettura.</p><p class="prezzo-da">Montature <span>da 49€</span></p><a href="servizi.html#occhiali-vista">Scopri di più →</a></div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/sole.jpg" alt="Donna con occhiali da sole eleganti">
+        <div class="scheda-corpo"><h3>Occhiali da sole</h3><p>Modelli da sole con lenti certificate e protezione totale dai raggi UV, anche graduati con la tua correzione.</p><p class="prezzo-da">Occhiali da sole <span>da 39€</span></p><a href="servizi.html#occhiali-sole">Scopri di più →</a></div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/lenti.jpg" alt="Consulenza per lenti a contatto in negozio">
+        <div class="scheda-corpo"><h3>Lenti a contatto e liquidi</h3><p>Prova guidata, prima applicazione assistita e liquidi per ogni tipo di lente: giornaliere, mensili e per astigmatismo.</p><p class="prezzo-da">Lenti mensili <span>da 15€</span></p><a href="servizi.html#lenti-contatto">Scopri di più →</a></div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/bambini.jpg" alt="Bambino sorridente con i suoi occhiali nuovi">
+        <div class="scheda-corpo"><h3>Occhiali per bambini e per lo sport</h3><p>Montature flessibili e quasi indistruttibili per i più piccoli e occhiali tecnici avvolgenti per chi corre, pedala e si allena.</p><p class="prezzo-da">Montature bambini <span>da 39€</span></p><a href="servizi.html#bambini-sport">Scopri di più →</a></div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/riparazioni.jpg" alt="Ottico che ripara una montatura al banco di lavoro">
+        <div class="scheda-corpo"><h3>Riparazioni e regolazioni rapide</h3><p>Viti, naselli, aste storte e montature allentate: molte regolazioni le facciamo al momento e senza costo.</p><p class="prezzo-da">Regolazioni <span>da 5€</span></p><a href="servizi.html#riparazioni">Scopri di più →</a></div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Un ottico che prima ascolta, poi consiglia</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un occhiale non si sceglie in cinque minuti: dipende da come lavori, da quanto guidi, da quanto leggi. Per questo misuriamo, chiediamo e proviamo insieme, finché la montatura è comoda e la visione è davvero nitida.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Controllo sempre gratuito</strong> — anche se poi decidi di non comprare nulla.</span></li>
+        <li><span><strong>Garanzia di adattamento</strong> — per le progressive hai tempo per abituarti, con cambio lenti se non ti trovi.</span></li>
+        <li><span><strong>Assistenza che continua</strong> — regolazioni e pulizia professionale incluse per tutta la vita dell'occhiale.</span></li>
+        <li><span><strong>Prezzi scritti e chiari</strong> — montatura, lenti e trattamenti voce per voce, prima di decidere.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>28</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>9.500</strong><span>clienti serviti</span></div>
+        <div class="numero"><strong>600+</strong><span>montature in negozio</span></div>
+      </div>
+    </div>
+    <div class="rivela"><img class="foto-arrotondata" src="img/negozio.jpg" alt="Espositori con tante montature dentro l'Ottica Vista Chiara"></div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Ottica Vista Chiara<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il negozio</span>
+      <h2>Un ambiente accogliente, montature da toccare e provare</h2>
+      <p>Niente fretta e niente vendite forzate: specchi, luce giusta e tutto il tempo per trovare il modello che ti somiglia.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Interno del negozio con espositori di occhiali">
+      <img src="img/montature.jpg" alt="Primo piano di montature sugli scaffali">
+      <img src="img/vista.jpg" alt="Prova degli occhiali allo specchio">
+      <img src="img/sport.jpg" alt="Ciclista con occhiali sportivi">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che tornano, e che ci mandano i familiari</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Prime progressive della mia vita: avevo paura di non abituarmi. Mi hanno seguito passo passo e dopo una settimana vedevo bene a ogni distanza.»</p><footer>Rosalia G.<small>Termini Imerese — Lenti progressive</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Mia figlia rompeva un occhiale al mese. Con la montatura flessibile consigliata da loro è passato un anno intero senza danni. E il controllo è sempre gratuito.»</p><footer>Salvatore D.<small>Trabia — Occhiali per bambini</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Asta rotta il sabato mattina prima di partire: riparata in venti minuti. Da allora gli occhiali di tutta la famiglia li facciamo qui.»</p><footer>Marina T.<small>Cefalù — Riparazione rapida</small></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item"><button class="faq-domanda" type="button">Quanto tempo serve per abituarsi alle lenti progressive?</button><div class="faq-risposta"><p>Di solito da pochi giorni a due settimane: l'occhio deve imparare a cercare la zona giusta della lente per ogni distanza. Ti spieghiamo come muovere testa e sguardo nei primi giorni e ti ricontrolliamo dopo una settimana. Se entro il primo mese non ti trovi, rivalutiamo insieme correzione e centraggio: la garanzia di adattamento prevede il cambio delle lenti quando serve.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">In quanto tempo è pronto il mio occhiale nuovo?</button><div class="faq-risposta"><p>Per le lenti monofocali più comuni servono in genere pochi giorni lavorativi; per progressive, fotocromatiche e trattamenti speciali una settimana circa. Se hai un'urgenza — un occhiale rotto prima di un viaggio o di un esame — diccelo subito: quando le lenti sono disponibili in magazzino, accorciamo i tempi il più possibile.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Che garanzia hanno lenti e montature?</button><div class="faq-risposta"><p>Montature e lenti sono coperte dalla garanzia di legge contro i difetti di fabbricazione per due anni. In più offriamo la garanzia di adattamento per le progressive e regolazioni, pulizia a ultrasuoni e sostituzione dei naselli sempre incluse per i nostri clienti.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Il controllo della vista è davvero gratuito?</button><div class="faq-risposta"><p>Sì, sempre e senza impegno d'acquisto. Dura circa mezz'ora e comprende la misurazione della vista da lontano e da vicino e la valutazione generale della salute visiva. Se emerge qualcosa che richiede una visita medica, te lo diciamo con chiarezza e ti consigliamo di rivolgerti al tuo oculista: l'ottico e il medico fanno due lavori diversi e complementari.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>È ora di vederci chiaro?</h2>
+      <p>Passa in negozio per il controllo della vista gratuito: in mezz'ora sai come stanno i tuoi occhi e, se ti serve un occhiale nuovo, ti guidiamo senza fretta e senza impegno.</p>
+      <a class="pulsante" href="contatti.html">Prenota il controllo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Ottica Vista Chiara<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Ottica a Termini Imerese: controllo della vista gratuito, occhiali da vista su misura, occhiali da sole, lenti a contatto e riparazioni rapide, con la cura di un negozio di famiglia.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Garibaldi 23<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@otticavistachiara-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Pomeriggio: 16:00 – 20:00</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#controllo-vista">Controllo della vista gratuito</a></li>
+          <li><a href="servizi.html#occhiali-vista">Occhiali da vista su misura</a></li>
+          <li><a href="servizi.html#occhiali-sole">Occhiali da sole</a></li>
+          <li><a href="servizi.html#lenti-contatto">Lenti a contatto e liquidi</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Ottica Vista Chiara — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
