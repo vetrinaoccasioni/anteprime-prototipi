@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Idraulica Pronto Intervento — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#d35400;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Idraulica Pronto Intervento — Idraulico a Termini Imerese | Perdite, bagni e caldaie</title>
+<meta name="description" content="Idraulica Pronto Intervento a Termini Imerese: pronto intervento perdite e guasti, bagni completi, caldaie e climatizzatori, impianti nuovi, videoispezione e certificazioni. Sopralluogo e preventivo gratuiti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Idraulica Pronto Intervento</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Idraulico rapido e affidabile</h1>
-  <p>Installazioni, riparazioni e pronto intervento idraulico con preventivi gratuiti.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Idraulica Pronto Intervento è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Pronto intervento perdite</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Installazione caldaie</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ristrutturazione bagni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Scarichi e disotturazioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Certificazioni e pratiche</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 2.7s6.5 7.1 6.5 11.4a6.5 6.5 0 1 1-13 0C5.5 9.8 12 2.7 12 2.7zm0 15.9a3.4 3.4 0 0 0 3.4-3.4c0-.6-.2-1.2-.5-1.7L12 16.6l-2.9-3.1c-.3.5-.5 1.1-.5 1.7A3.4 3.4 0 0 0 12 18.6z"/></svg>
+      </span>
+      <span class="logo-testo">Idraulica Pronto Intervento<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Hai un'urgenza?</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Idraulico al lavoro sotto un lavello durante una riparazione">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">⚡ Urgenze 7 giorni su 7 — Termini Imerese e dintorni</span>
+      <h1>Una perdita non aspetta. <em>Noi nemmeno.</em></h1>
+      <p>Pronto intervento idraulico rapido in zona, bagni rifatti chiavi in mano, caldaie e impianti a regola d'arte. Sopralluogo e preventivo sempre gratuiti, garanzia scritta su ogni intervento.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Richiedi un intervento</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Pronto intervento perdite</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Installazione caldaie</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Ristrutturazione bagni</p></div>
-      <div class="tile"><div class="shape"></div><p>Scarichi e disotturazioni</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Intervento rapido in zona</h3>
+        <p>Perdita d'acqua o scarico bloccato? Usciamo da Termini Imerese e arriviamo in giornata, 7 giorni su 7.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Garanzia sugli interventi</h3>
+        <p>Ogni riparazione è coperta da garanzia scritta: se il problema si ripresenta sullo stesso punto, torniamo noi.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div>
+        <h3>Preventivo gratuito</h3>
+        <p>Sopralluogo e preventivo senza impegno, con prezzi «da» chiari già sul sito: niente sorprese a lavoro finito.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dall'urgenza del rubinetto al bagno nuovo, ci pensiamo noi</h2>
+      <p>Riparazioni, installazioni e impianti completi per case, condomini e attività commerciali: un solo referente, dal primo sopralluogo alla certificazione finale.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/pronto.jpg" alt="Idraulico che ripara le tubature sotto un lavello">
+        <div class="scheda-corpo">
+          <h3>Pronto intervento perdite e guasti</h3>
+          <p>Perdite d'acqua, scarichi intasati, rubinetti che non chiudono e tubi scoppiati: arriviamo in giornata e risolviamo sul posto, nella maggior parte dei casi.</p>
+          <p class="prezzo-da">Uscita pronto intervento <span>da 40€</span></p>
+          <a href="servizi.html#pronto-intervento">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/bagno.jpg" alt="Bagno in ristrutturazione con doccia walk-in e vasca freestanding">
+        <div class="scheda-corpo">
+          <h3>Bagni completi e ristrutturazioni</h3>
+          <p>Rifacimento completo del bagno chiavi in mano: demolizione, impianti, piastrelle, sanitari e doccia walk-in, con un unico coordinamento dei lavori.</p>
+          <p class="prezzo-da">Rifacimento bagno completo <span>da 3.900€</span></p>
+          <a href="servizi.html#bagni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/caldaia.jpg" alt="Tecnico durante l'installazione di una caldaia a condensazione">
+        <div class="scheda-corpo">
+          <h3>Caldaie e climatizzatori</h3>
+          <p>Installazione, sostituzione e assistenza di caldaie a condensazione e climatizzatori, con prima accensione, pratiche e bollino di controllo.</p>
+          <p class="prezzo-da">Installazione caldaia (manodopera) <span>da 290€</span></p>
+          <a href="servizi.html#caldaie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/impianti.jpg" alt="Posa di tubature nuove in un cantiere edile">
+        <div class="scheda-corpo">
+          <h3>Impianti idraulici nuovi edifici</h3>
+          <p>Impianti idrico-sanitari e di riscaldamento per nuove costruzioni e ristrutturazioni totali, in collaborazione con imprese e progettisti.</p>
+          <p class="prezzo-da">Impianto bagno completo <span>da 850€</span></p>
+          <a href="servizi.html#impianti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/videoispezione.jpg" alt="Videoispezione di una tubatura con telecamera endoscopica">
+        <div class="scheda-corpo">
+          <h3>Ricerca perdite e videoispezione</h3>
+          <p>Individuiamo perdite occulte e ostruzioni senza rompere a caso: telecamera endoscopica nelle tubature e strumenti di rilevazione mirati.</p>
+          <p class="prezzo-da">Videoispezione tubature <span>da 90€</span></p>
+          <a href="servizi.html#perdite">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/utensili.jpg" alt="Attrezzatura e utensili professionali da idraulico">
+        <div class="scheda-corpo">
+          <h3>Certificazioni e pratiche detrazioni</h3>
+          <p>Dichiarazione di conformità degli impianti, libretto caldaia e supporto completo per le pratiche di detrazione fiscale su bagni ed efficientamento.</p>
+          <p class="prezzo-da">Dichiarazione di conformità <span>da 80€</span></p>
+          <a href="servizi.html#certificazioni">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Il lavoro fatto bene, una volta sola</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un tubo riparato male si rompe due volte: la seconda a spese tue. Noi lavoriamo diversamente: troviamo la causa, ti spieghiamo cosa va fatto e quanto costa prima di iniziare, e lasciamo casa tua pulita come l'abbiamo trovata.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Rapidità vera</strong> — base a Termini Imerese: per le urgenze arriviamo in giornata a Termini, Cefalù, Trabia, Cerda e dintorni.</span></li>
+        <li><span><strong>Garanzia scritta</strong> — interventi coperti da garanzia e materiali di marche professionali, con fattura sempre regolare.</span></li>
+        <li><span><strong>Prezzi detti prima</strong> — preventivo gratuito e vincolante: il prezzo concordato non cambia a lavoro finito.</span></li>
+        <li><span><strong>Pratiche seguite</strong> — conformità, libretti e detrazioni: pensiamo noi alla burocrazia dell'impianto.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>20+</strong><span>anni di mestiere</span></div>
+        <div class="numero"><strong>1.400</strong><span>interventi completati</span></div>
+        <div class="numero"><strong>7/7</strong><span>giorni per le urgenze</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/urgenza.jpg" alt="Tecnico idraulico durante un intervento di pronto intervento">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Idraulica Pronto Intervento<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri lavori</span>
+      <h2>Bagni, impianti e riparazioni: il prima e il dopo</h2>
+      <p>Qualche esempio dei lavori che facciamo ogni settimana tra Termini Imerese e la costa tirrenica.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/bagno.jpg" alt="Bagno moderno ristrutturato">
+      <img src="img/bagno2.jpg" alt="Dettaglio di un bagno rinnovato">
+      <img src="img/caldaia.jpg" alt="Installazione di una caldaia nuova">
+      <img src="img/impianti.jpg" alt="Tubature nuove in cantiere">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che ci richiamano — e ci consigliano ai vicini</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Domenica mattina, tubo scoppiato e cucina allagata. Chiamato alle 9, alle 11 era tutto risolto e asciutto. Non speravo in tanta velocità.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Pronto intervento</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ci hanno rifatto il bagno in tre settimane, coordinando tutto loro: piastrellista, elettricista e sanitari. Preventivo rispettato al centesimo e detrazione seguita da loro.»</p>
+        <footer>Maria G.<small>Cefalù — Ristrutturazione bagno</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Caldaia sostituita in una giornata, con libretto e pratiche a posto. Mi hanno spiegato ogni voce del preventivo prima di iniziare: così dovrebbe essere sempre.»</p>
+        <footer>Vincenzo T.<small>Trabia — Installazione caldaia</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso detrarre la ristrutturazione del bagno?</button>
+        <div class="faq-risposta"><p>Sì: il rifacimento del bagno rientra in genere nella detrazione per ristrutturazione edilizia (bonus casa) quando comprende il rifacimento degli impianti, e la sostituzione della caldaia può accedere alle detrazioni per l'efficienza energetica. Noi prepariamo fatture parlanti e la documentazione tecnica necessaria; per la pratica completa ti affianchiamo passo passo, così non perdi il beneficio per un errore formale.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ogni quanto va fatta la manutenzione della caldaia?</button>
+        <div class="faq-risposta"><p>Il controllo di efficienza energetica (il cosiddetto «bollino») va fatto secondo le scadenze previste per il tuo impianto, in genere ogni 2 anni per le caldaie domestiche a gas, mentre la manutenzione ordinaria consigliata dal costruttore è annuale. Una caldaia controllata consuma meno, dura di più e resta in garanzia: nel nostro intervento sono compresi pulizia, verifica dei fumi e aggiornamento del libretto.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto costa l'uscita per un'urgenza?</button>
+        <div class="faq-risposta"><p>L'uscita di pronto intervento parte da 40€ e comprende arrivo sul posto e diagnosi del guasto. Prima di procedere con la riparazione ti diciamo il costo completo: se accetti, si procede subito; se non accetti, paghi solo l'uscita. Nessun costo nascosto, nemmeno la domenica.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Gli interventi sono garantiti?</button>
+        <div class="faq-risposta"><p>Sì: ogni riparazione e installazione è coperta da garanzia scritta, e per gli impianti nuovi rilasciamo la dichiarazione di conformità ai sensi del DM 37/08. Se lo stesso guasto si ripresenta nel periodo di garanzia, l'intervento di ripristino è a carico nostro.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Hai una perdita o un bagno da rifare?</h2>
+      <p>Scrivici o chiamaci: sopralluogo e preventivo sono gratuiti e senza impegno, e per le urgenze ci muoviamo in giornata, 7 giorni su 7.</p>
+      <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Idraulica Pronto Intervento<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Idraulico a Termini Imerese: pronto intervento perdite e guasti, bagni completi, caldaie e climatizzatori, impianti nuovi e certificazioni. Interventi rapidi in zona e garanzia scritta.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Stesicoro 19<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@idraulicapronto-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 7:30 – 19:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Urgenze: 7 giorni su 7, su chiamata</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pronto-intervento">Pronto intervento</a></li>
+          <li><a href="servizi.html#bagni">Bagni completi</a></li>
+          <li><a href="servizi.html#caldaie">Caldaie e climatizzatori</a></li>
+          <li><a href="servizi.html#impianti">Impianti nuovi edifici</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Idraulica Pronto Intervento — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
