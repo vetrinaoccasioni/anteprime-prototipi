@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Boutique Aurora | Via Vittorio Emanuele 45, Termini Imerese</title>
+<meta name="description" content="Contatti e appuntamenti di Boutique Aurora: Via Vittorio Emanuele 45, Termini Imerese (PA). Orari Lun–Sab 9:00–13:00 e 16:00–20:00, domenica chiuso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.2a2.1 2.1 0 1 1 2.1-2.1"/><path d="M12 7.2v1.6"/><path d="M12 8.8L3 17.2A1 1 0 0 0 3.7 18.9h16.6a1 1 0 0 0 .7-1.7L12 8.8z"/></svg>
+      </span>
+      <span class="logo-testo">Boutique Aurora<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una consulenza</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e appuntamenti</h1>
+    <p>Passa in boutique, scrivici o prenota un appuntamento con la consulente: ti dedichiamo il camerino e tutto il tempo che serve.</p>
+  </div>
+</section>
+
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Boutique Aurora</strong><br>Via Vittorio Emanuele 45<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br>Email: <a href="mailto:info@boutiqueaurora-esempio.it">info@boutiqueaurora-esempio.it</a></p>
+        <p style="margin-top:10px">Nel centro di Termini Imerese, a pochi passi dalle vie dello shopping: parcheggio disponibile nelle strade adiacenti e ingresso al piano terra, senza barriere.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 13:00 · 16:00 – 20:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Per le cerimonie imminenti e gli appuntamenti con la personal shopper consigliamo la prenotazione: ti riserviamo camerino e consulente.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione della boutique">
+        <span class="pin">📍</span>
+        <strong>Via Vittorio Emanuele 45 — Termini Imerese</strong>
+        <p>Nel cuore del centro, tra le vie dello shopping cittadino.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Prenota un appuntamento in boutique</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per fissare l'appuntamento all'orario più comodo per te.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Collezioni donna</option>
+          <option>Collezioni uomo</option>
+          <option>Cerimonia e occasioni speciali</option>
+          <option>Sartoria e modifiche su misura</option>
+          <option>Personal shopper e consulenza di stile</option>
+          <option>Accessori, borse e bijoux</option>
+          <option>Pacchetto guardaroba stagionale</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci cosa cerchi: un capo, una cerimonia in arrivo, una modifica da fare..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per fissare l'appuntamento in boutique.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email della boutique e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Passa a scoprire la nuova collezione</h2>
+      <p>Ti aspettiamo in boutique a Termini Imerese: prova i capi con calma, fatti consigliare dal nostro staff e approfitta della sartoria interna per un capo perfetto su di te.</p>
+      <a class="pulsante" href="contatti.html">Prenota una consulenza gratuita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Boutique Aurora<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Boutique di abbigliamento a Termini Imerese: collezioni donna e uomo, capi da cerimonia, sartoria interna e consulenza di stile. Eleganza per ogni giorno e per le occasioni che contano, dal 2007.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Vittorio Emanuele 45<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@boutiqueaurora-esempio.it">info@boutiqueaurora-esempio.it</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Lunedì – Sabato: 16:00 – 20:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Sartoria: consegne in 48 ore</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#donna">Collezioni donna</a></li>
+          <li><a href="servizi.html#uomo">Collezioni uomo</a></li>
+          <li><a href="servizi.html#cerimonia">Cerimonia e occasioni speciali</a></li>
+          <li><a href="servizi.html#sartoria">Sartoria e modifiche</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Boutique Aurora — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

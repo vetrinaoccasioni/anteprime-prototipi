@@ -1,97 +1,305 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boutique Aurora — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#b7791f;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique Aurora — Abbigliamento elegante a Termini Imerese | Donna, Uomo, Cerimonia e Sartoria</title>
+<meta name="description" content="Boutique Aurora a Termini Imerese: collezioni donna e uomo, abiti da cerimonia, sartoria interna con modifiche in 48 ore e personal shopper gratuito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Boutique Aurora</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Lo stile che ti rappresenta</h1>
-  <p>Abbigliamento donna e uomo, nuove collezioni ogni stagione e consigli personalizzati in negozio.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Boutique Aurora è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Nuove collezioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Outfit su misura</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Saldi e promozioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Carta fedeltà</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Cambio taglia gratuito</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.2a2.1 2.1 0 1 1 2.1-2.1"/><path d="M12 7.2v1.6"/><path d="M12 8.8L3 17.2A1 1 0 0 0 3.7 18.9h16.6a1 1 0 0 0 .7-1.7L12 8.8z"/></svg>
+      </span>
+      <span class="logo-testo">Boutique Aurora<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una consulenza</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno elegante della Boutique Aurora con abiti e accessori esposti">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 320 recensioni delle nostre clienti e dei nostri clienti</span>
+      <h1>Vestirsi bene è <em>un piacere quotidiano</em></h1>
+      <p>Nel cuore di Termini Imerese, Boutique Aurora seleziona collezioni donna e uomo, capi da cerimonia e accessori con la cura di una volta — e la sartoria interna che sistema ogni capo su misura per te.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una consulenza</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri le collezioni</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Nuove collezioni</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Outfit su misura</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Saldi e promozioni</p></div>
-      <div class="tile"><div class="shape"></div><p>Carta fedeltà</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 7.9L20 19M8.1 16.1L20 5"/></svg></span>
+      <div>
+        <h3>Sartoria interna</h3>
+        <p>Orli e modifiche su misura nel nostro laboratorio: la maggior parte dei lavori è pronta entro 48 ore.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.3"/><path d="M21 3v6h-6"/></svg></span>
+      <div>
+        <h3>Nuovi arrivi ogni settimana</h3>
+        <p>Collezioni rinnovate a ogni stagione e integrazioni continue: in boutique trovi sempre qualcosa di nuovo da provare.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></span>
+      <div>
+        <h3>Consulenza di stile gratuita</h3>
+        <p>La nostra personal shopper ti aiuta a scegliere colori, forme e abbinamenti giusti per te, senza obbligo di acquisto.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Le nostre collezioni</span>
+      <h2>Dal capo di tutti i giorni all'abito della grande occasione</h2>
+      <p>Donna, uomo, cerimonia e accessori: ogni reparto è seguito da personale che conosce tessuti, vestibilità e tendenze — e che ti dice con onestà cosa ti sta bene davvero.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/donna.jpg" alt="Stand di abiti da donna colorati su grucce in boutique">
+        <div class="scheda-corpo">
+          <h3>Collezioni donna</h3>
+          <p>Abiti, tailleur, cappotti e capi per tutti i giorni scelti tra marchi italiani e tessuti di qualità, con taglie dalla 40 alla 56 e nuovi arrivi a ogni cambio di stagione.</p>
+          <p class="prezzo-da">Abito donna <span>da 39€</span></p>
+          <a href="servizi.html#donna">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/uomo.jpg" alt="Sarto che sistema un completo elegante da uomo in negozio">
+        <div class="scheda-corpo">
+          <h3>Collezioni uomo</h3>
+          <p>Completi, giacche, camicie e casual curato per l'uomo che vuole vestire bene al lavoro e nel tempo libero, con la certezza della modifica sartoriale inclusa nella prova.</p>
+          <p class="prezzo-da">Completo uomo <span>da 149€</span></p>
+          <a href="servizi.html#uomo">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cerimonia.jpg" alt="Abito lungo elegante da cerimonia">
+        <div class="scheda-corpo">
+          <h3>Cerimonia e occasioni speciali</h3>
+          <p>Matrimoni, battesimi, lauree e serate di gala: abiti lunghi e corti, completi uomo e coordinati madre della sposa, con accessori abbinati e modifiche rapide per le cerimonie last minute.</p>
+          <p class="prezzo-da">Abito da cerimonia <span>da 89€</span></p>
+          <a href="servizi.html#cerimonia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/sartoria.jpg" alt="Sarta al lavoro con ago, filo e metro da sarta">
+        <div class="scheda-corpo">
+          <h3>Sartoria e modifiche su misura</h3>
+          <p>Orli, stringiture, cerniere e aggiustamenti su misura nel nostro laboratorio interno: il capo che ami torna a vestirti alla perfezione, di solito entro 48 ore.</p>
+          <p class="prezzo-da">Orlo pantaloni <span>da 8€</span></p>
+          <a href="servizi.html#sartoria">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/shopper.jpg" alt="Consulente di stile che aiuta una cliente a scegliere un outfit">
+        <div class="scheda-corpo">
+          <h3>Personal shopper e consulenza di stile</h3>
+          <p>Un'ora in boutique con la nostra consulente: analizziamo il tuo guardaroba, i tuoi colori e le tue forme e costruiamo outfit completi, senza obbligo di acquisto.</p>
+          <p class="prezzo-da">Primo appuntamento <span>gratuito</span></p>
+          <a href="servizi.html#personal-shopper">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/accessori.jpg" alt="Borse e accessori esposti sugli scaffali della boutique">
+        <div class="scheda-corpo">
+          <h3>Accessori, borse e bijoux</h3>
+          <p>Borse in pelle e tessuto, cinture, foulard, bijoux e dettagli che completano ogni look: il tocco finale per rinnovare anche il capo che hai già nell'armadio.</p>
+          <p class="prezzo-da">Borsa <span>da 29€</span></p>
+          <a href="servizi.html#accessori">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>La boutique di fiducia, da quasi vent'anni</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Non vendiamo solo vestiti: aiutiamo le persone a sentirsi bene in ciò che indossano. Per questo da noi trovi il tempo di provare con calma, consigli sinceri e la possibilità di sistemare ogni capo in sartoria prima di portarlo a casa.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Modifiche rapide in sartoria</strong> — orli e aggiustamenti pronti in 48 ore, anche per le cerimonie dell'ultimo momento.</span></li>
+        <li><span><strong>Taglie per tutte le fisicità</strong> — dalla 40 alla 56 per la donna e fino alla 60 per l'uomo, perché l'eleganza non ha una sola misura.</span></li>
+        <li><span><strong>Cambio taglia semplice</strong> — se a casa il capo non convince, entro 14 giorni lo cambi con la taglia o il colore giusto.</span></li>
+        <li><span><strong>Consigli onesti</strong> — se un modello non ti valorizza te lo diciamo: preferiamo una cliente contenta a una vendita in più.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>18+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>12.000</strong><span>clienti vestiti</span></div>
+        <div class="numero"><strong>48 ore</strong><span>per le modifiche rapide</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/interno.jpg" alt="Reparto abbigliamento della Boutique Aurora con capi appesi in ordine">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Boutique Aurora<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La boutique</span>
+      <h2>Un salotto dove provare con calma</h2>
+      <p>Vetrine curate, camerini ampi con specchi a figura intera e un angolo accessori tutto da scoprire: entra a dare un'occhiata.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Il salone principale della boutique">
+      <img src="img/vetrina.jpg" alt="La vetrina della boutique con manichini vestiti">
+      <img src="img/donna.jpg" alt="Abiti da donna appesi in boutique">
+      <img src="img/cerimonia.jpg" alt="Abito lungo da cerimonia in boutique">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che entrano per un capo ed escono con un sorriso</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Matrimonio di mia figlia tra dieci giorni e io senza nulla da mettere. In un pomeriggio abbiamo trovato abito, scarpe e borsa, e la sarta me lo ha sistemato in due giorni. Mi sono sentita bellissima.»</p>
+        <footer>Rosa C.<small>Cefalù — Cerimonia last minute</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per il completo da lavoro mi hanno seguito dalla scelta del tessuto alla lunghezza della manica. Prezzo chiaro fin dall'inizio e risultato da sartoria vera, non da grande magazzino.»</p>
+        <footer>Salvatore G.<small>Termini Imerese — Completo uomo</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Al cambio di stagione faccio sempre l'appuntamento con la consulente: in un'ora costruiamo i look per tutto l'inverno usando anche i capi che ho già. Non compro più nulla a caso.»</p>
+        <footer>Elena M.<small>Trabia — Personal shopper</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">In quanto tempo sono pronte le modifiche sartoriali?</button>
+        <div class="faq-risposta"><p>Orli, stringiture semplici e piccole riparazioni sono pronti di norma entro 48 ore. Per i lavori più complessi — come rifare la fodera di una giacca o adattare un abito da cerimonia — concordiamo insieme la data di consegna al momento della prova, e per le cerimonie imminenti attiviamo la corsia rapida.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ho una cerimonia tra pochi giorni: riuscite ad aiutarmi?</button>
+        <div class="faq-risposta"><p>Sì, è una delle situazioni che gestiamo più spesso. In boutique teniamo sempre una selezione di abiti da cerimonia e completi uomo disponibili in più taglie, e la sartoria interna dà priorità alle modifiche con data di cerimonia vicina. Vieni appena puoi: in un unico appuntamento risolviamo abito, accessori e modifiche.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso cambiare taglia o colore dopo l'acquisto?</button>
+        <div class="faq-risposta"><p>Certo: entro 14 giorni puoi cambiare taglia, colore o modello con lo scontrino e il cartellino integro. I capi già modificati in sartoria su misura, invece, non possono essere cambiati: per questo facciamo sempre una prova accurata prima di tagliare.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La consulenza della personal shopper è a pagamento?</button>
+        <div class="faq-risposta"><p>Il primo appuntamento in boutique è gratuito e senza obbligo di acquisto: dura circa un'ora e serve a capire colori, forme e capi chiave per il tuo guardaroba. Se poi vuoi un servizio completo a domicilio, con riordino dell'armadio e piano acquisti stagionale, lo concordiamo con un preventivo chiaro.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Passa a scoprire la nuova collezione</h2>
+      <p>Ti aspettiamo in boutique a Termini Imerese: prova i capi con calma, fatti consigliare dal nostro staff e approfitta della sartoria interna per un capo perfetto su di te.</p>
+      <a class="pulsante" href="contatti.html">Prenota una consulenza gratuita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Boutique Aurora<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Boutique di abbigliamento a Termini Imerese: collezioni donna e uomo, cerimonia, sartoria interna e consulenza di stile. Eleganza per ogni giorno e per le occasioni che contano, dal 2007.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Vittorio Emanuele 45<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@boutiqueaurora-esempio.it">info@boutiqueaurora-esempio.it</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Lunedì – Sabato: 16:00 – 20:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Sartoria: consegne in 48 ore</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#donna">Collezioni donna</a></li>
+          <li><a href="servizi.html#uomo">Collezioni uomo</a></li>
+          <li><a href="servizi.html#cerimonia">Cerimonia e occasioni speciali</a></li>
+          <li><a href="servizi.html#sartoria">Sartoria e modifiche</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Boutique Aurora — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
