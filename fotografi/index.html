@@ -1,97 +1,302 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Fotografico Obiettivo — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6a1b9a;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Fotografico Obiettivo — Fotografo a Termini Imerese | Matrimoni, ritratti e stampe fine art</title>
+<meta name="description" content="Studio Fotografico Obiettivo a Termini Imerese: matrimoni, ritratti e book in studio, cerimonie ed eventi, fotografia commerciale, newborn e stampe fine art con fotolibri artigianali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Franklin:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Studio Fotografico Obiettivo</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Emozioni da rivivere per sempre</h1>
-  <p>Servizi fotografici e video per matrimoni, eventi e ritratti professionali.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Studio Fotografico Obiettivo è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Fotografia matrimoni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Video e riprese con drone</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ritratti e book fotografici</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Fotografia per aziende</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Stampe e album fine art</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M20 5h-3.2L15 3H9L7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-8 13.2A5.2 5.2 0 1 1 17.2 13 5.2 5.2 0 0 1 12 18.2zm0-2.2a3 3 0 1 0-3-3 3 3 0 0 0 3 3z"/></svg></span>
+      <span class="logo-testo">Studio Fotografico Obiettivo<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un servizio</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Fotografo dello Studio Obiettivo al lavoro durante un ritratto di matrimonio all'aperto">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 260 recensioni di sposi e famiglie</span>
+      <h1>Le vostre storie, <em>in bianco e nero</em> e a colori</h1>
+      <p>Dal 2011 raccontiamo matrimoni, volti e momenti irripetibili a Termini Imerese e in tutta la Sicilia: uno sguardo discreto, stampe che durano generazioni e la vostra galleria online privata, pronta da condividere.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota un servizio</a>
+        <a class="pulsante pulsante-contorno" href="galleria.html">Guarda la galleria</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Fotografia matrimoni</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Video e riprese con drone</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Ritratti e book fotografici</p></div>
-      <div class="tile"><div class="shape"></div><p>Fotografia per aziende</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg></span>
+      <div>
+        <h3>Galleria online privata</h3>
+        <p>Ogni servizio arriva in una galleria protetta da password: guardate, scaricate e condividete con chi volete, da qualsiasi dispositivo.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Anteprima in 48 ore</h3>
+        <p>Una selezione dei momenti più belli entro due giorni dall'evento, per rivivere subito le emozioni mentre sono ancora fresche.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="11" r="3"/><path d="M8 17h8"/></svg></span>
+      <div>
+        <h3>Stampe fine art</h3>
+        <p>Carte pregiate, inchiostri pigmentati e fotolibri rilegati a mano: le vostre foto meritano di vivere fuori da uno schermo.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Sei modi di fermare il tempo, con la stessa cura</h2>
+      <p>Dagli sposi ai neonati, dai ritratti d'autore alle foto che fanno vendere i vostri prodotti: ogni servizio è seguito personalmente, dallo scatto alla stampa.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/matrimonio.jpg" alt="Ritratto elegante di due sposi nel giorno del matrimonio">
+        <div class="scheda-corpo">
+          <h3>Matrimoni</h3>
+          <p>Il racconto completo del vostro giorno: dai preparativi alla festa, con discrezione e occhi sempre pronti sui momenti veri, non solo sulle pose.</p>
+          <p class="prezzo-da">Servizio matrimonio <span>da 690€</span></p>
+          <a href="servizi.html#matrimoni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/ritratto-bn.jpg" alt="Ritratto in bianco e nero realizzato in studio">
+        <div class="scheda-corpo">
+          <h3>Ritratti e book in studio</h3>
+          <p>Ritratti d'autore in bianco e nero o a colori, book per attori, modelli e professionisti: la luce giusta per raccontare chi siete davvero.</p>
+          <p class="prezzo-da">Ritratto in studio <span>da 59€</span></p>
+          <a href="servizi.html#ritratti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/eventi.jpg" alt="Fotografia di una cerimonia con invitati durante i festeggiamenti">
+        <div class="scheda-corpo">
+          <h3>Cerimonie ed eventi</h3>
+          <p>Battesimi, comunioni, cresime, diciottesimi e feste di laurea: la copertura completa della giornata, con foto di gruppo organizzate senza stress.</p>
+          <p class="prezzo-da">Servizio cerimonia <span>da 249€</span></p>
+          <a href="servizi.html#eventi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/commerciale.jpg" alt="Set fotografico per la fotografia di prodotto in studio">
+        <div class="scheda-corpo">
+          <h3>Foto per attività e prodotti</h3>
+          <p>Still life, food, interni e ritratti corporate per negozi, ristoranti e artigiani: immagini che danno valore a ciò che vendete, online e in vetrina.</p>
+          <p class="prezzo-da">Servizio commerciale <span>da 149€</span></p>
+          <a href="servizi.html#commerciale">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/famiglia.jpg" alt="Servizio fotografico newborn con un neonato e i suoi genitori">
+        <div class="scheda-corpo">
+          <h3>Newborn e famiglia</h3>
+          <p>I primi giorni di vita e i ritratti di famiglia in uno studio riscaldato e sicuro, con tempi morbidi dettati dal bambino, mai da noi.</p>
+          <p class="prezzo-da">Servizio newborn <span>da 129€</span></p>
+          <a href="servizi.html#famiglia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/fotolibro.jpg" alt="Fotolibro di matrimonio aperto con fotografie degli sposi">
+        <div class="scheda-corpo">
+          <h3>Stampa fine art e fotolibri</h3>
+          <p>Fotolibri rilegati a mano, stampe fine art su carte pregiate e quadri su misura: il modo più bello di conservare e regalare i vostri ricordi.</p>
+          <p class="prezzo-da">Fotolibro artigianale <span>da 120€</span></p>
+          <a href="servizi.html#stampe">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Fotografi, non semplici «clic»</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Dietro ogni scatto c'è un mestiere fatto di luce, pazienza e post-produzione curata foto per foto. Non consegniamo mai file grezzi a caso: ogni immagine che arriva nella vostra galleria è selezionata, corretta e pronta da stampare in grande formato.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Due fotografi ai matrimoni</strong> — lei segue la sposa, lui lo sposo: nessun momento importante resta senza copertura.</span></li>
+        <li><span><strong>Galleria online privata</strong> — protetta da password, con download in alta risoluzione e sezione dedicata alle stampe.</span></li>
+        <li><span><strong>Diritti di stampa inclusi</strong> — i file consegnati sono vostri: potete stamparli dove volete, per sempre.</span></li>
+        <li><span><strong>Archivio garantito 10 anni</strong> — conserviamo una copia sicura dei vostri servizi: se perdete i file, ve li rimandiamo.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>2011</strong><span>anno di apertura</span></div>
+        <div class="numero"><strong>450+</strong><span>matrimoni raccontati</span></div>
+        <div class="numero"><strong>48 ore</strong><span>per l'anteprima online</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/studio.jpg" alt="Modella in posa nello studio fotografico tra fondali e luci professionali">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Studio Fotografico Obiettivo<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La galleria</span>
+      <h2>Foto grandi, come meritano i vostri ricordi</h2>
+      <p>La galleria è il cuore del nostro lavoro: entrate e guardate con calma, è lì che si capisce davvero uno stile fotografico.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/matrimonio.jpg" alt="Ritratto di due sposi">
+      <img src="img/ritratto-bn.jpg" alt="Ritratto in bianco e nero in studio">
+      <img src="img/cerimonia.jpg" alt="Momento di una cerimonia di matrimonio">
+      <img src="img/famiglia.jpg" alt="Servizio fotografico di famiglia con neonato">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ci ha affidato i suoi giorni più belli</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Non ci siamo quasi accorti della loro presenza, eppure nel fotolibro c'è tutto: le lacrime di mio padre, le risate, persino il tramonto sul mare. L'anteprima dopo due giorni ci ha fatto rivivere tutto.»</p>
+        <footer>Chiara e Salvo<small>Termini Imerese — Matrimonio</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Odio farmi fotografare, ma per il mio profilo professionale servivano foto serie. In studio mi hanno messo a mio agio in dieci minuti: il ritratto in bianco e nero è appeso anche in ufficio.»</p>
+        <footer>Avv. Roberta G.<small>Cefalù — Ritratto in studio</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per il nostro agriturismo hanno fotografato piatti, camere e dettagli con una cura rara. Da quando abbiamo le foto nuove, le prenotazioni dal sito sono aumentate e i complimenti arrivano ogni settimana.»</p>
+        <footer>Famiglia Cottone<small>Caccamo — Fotografia commerciale</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Tempi, consegne e diritti: tutto chiaro</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">In quanto tempo riceviamo le nostre foto?</button>
+        <div class="faq-risposta"><p>Per matrimoni ed eventi pubblichiamo un'anteprima selezionata nella galleria online privata entro 48 ore. La galleria completa, con tutte le foto post-prodotte, è pronta entro 20 giorni lavorativi; il fotolibro, dalla vostra approvazione dell'impaginato, arriva in circa 30 giorni. Per i ritratti in studio bastano in genere 5 giorni lavorativi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona la galleria online privata?</button>
+        <div class="faq-risposta"><p>Vi inviamo un link personale e una password: da lì potete guardare le foto da telefono, tablet e computer, scaricarle in alta risoluzione e condividerle con parenti e amici. Dalla stessa galleria si possono ordinare stampe e ingrandimenti, e i vostri ospiti possono scegliere le loro foto preferite senza disturbare voi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Possiamo stampare le foto dove vogliamo?</button>
+        <div class="faq-risposta"><p>Sì. Con ogni servizio consegniamo i file in alta risoluzione con diritti di stampa per uso personale inclusi: potete stamparli dal vostro laboratorio di fiducia o da noi. Restano nostri solo gli usi commerciali e pubblicitari delle immagini, che si concordano a parte con una liberatoria dedicata.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo prima bisogna prenotare un matrimonio?</button>
+        <div class="faq-risposta"><p>Per i sabati da maggio a settembre consigliamo di muovervi 10–12 mesi prima: le date si esauriscono in fretta. Per gli altri periodi e per cerimonie e ritratti bastano in genere poche settimane. La data si blocca con la firma del contratto e un piccolo acconto; il resto si salda alla consegna.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Hai una storia da raccontare in fotografia?</h2>
+      <p>Passa in studio per un caffè e un portfolio da sfogliare dal vivo, oppure scrivici: ti rispondiamo con disponibilità, idee e un preventivo chiaro, senza impegno.</p>
+      <a class="pulsante" href="contatti.html">Prenota il tuo servizio</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Fotografico Obiettivo<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio fotografico a Termini Imerese: matrimoni, ritratti in studio, eventi, fotografia per attività e stampe fine art. Raccontiamo le vostre storie in bianco, nero e un tocco di rosso dal 2011.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Corso Umberto I 64<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@studioobiettivo-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Lunedì – Sabato: 16:00 – 19:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Servizi esterni: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#matrimoni">Matrimoni</a></li>
+          <li><a href="servizi.html#ritratti">Ritratti e book in studio</a></li>
+          <li><a href="servizi.html#eventi">Cerimonie ed eventi</a></li>
+          <li><a href="servizi.html#commerciale">Foto per attività e prodotti</a></li>
+          <li><a href="prezzi.html">Pacchetti e prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Fotografico Obiettivo — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
