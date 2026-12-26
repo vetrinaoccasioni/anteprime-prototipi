@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Salone Glamour | Termini Imerese, Via Roma 34</title>
+<meta name="description" content="Contatti e prenotazioni del Salone Glamour: Via Roma 34, Termini Imerese (PA). Orari Mar–Sab 9:00–19:00, lunedì e domenica chiuso. Prenota online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88"/><path d="M14.47 14.48L20 20"/><path d="M8.12 8.12L12 12"/></svg>
+      </span>
+      <span class="logo-testo">Salone Glamour<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un appuntamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e prenotazioni</h1>
+    <p>Scrivici o passa a trovarci: la consulenza è gratuita e il primo passo per trovare il tuo nuovo look.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Salone Glamour</strong><br>Via Roma 34<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@saloneglamour-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">In pieno centro, a pochi minuti a piedi dalla stazione: parcheggio libero nelle vie adiacenti e ingresso al piano terra, senza barriere.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>Chiuso</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Sabato</span><strong>9:00 – 19:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Orario continuato dal martedì al sabato: perfetto per la pausa pranzo. Per cerimonie e spose, appuntamenti speciali anche fuori orario su richiesta.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione del salone">
+        <span class="pin">📍</span>
+        <strong>Via Roma 34 — Termini Imerese</strong>
+        <p>In centro, raggiungibile a piedi dalla stazione e con parcheggio libero nelle vicinanze.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Prenota un appuntamento</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per fissare l'appuntamento all'orario più comodo per te.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Taglio e piega</option>
+          <option>Colore, balayage e schiariture</option>
+          <option>Trattamenti di ricostruzione e cheratina</option>
+          <option>Acconciatura cerimonia o sposa</option>
+          <option>Taglio e barba uomo</option>
+          <option>Extension e infoltimento</option>
+          <option>Consulenza gratuita</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci cosa vorresti fare ai tuoi capelli e quando preferisci venire..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per fissare l'appuntamento.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email del salone e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Salone Glamour<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Parrucchiere uomo e donna a Termini Imerese: taglio e piega, colore e balayage, trattamenti alla cheratina, acconciature sposa ed extension, con consulenza colore personalizzata.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Roma 34<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@saloneglamour-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Martedì – Sabato: 9:00 – 19:00</li>
+          <li>Lunedì: chiuso</li>
+          <li>Domenica: chiuso</li>
+          <li>Si riceve su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#taglio">Taglio e piega</a></li>
+          <li><a href="servizi.html#colore">Colore e balayage</a></li>
+          <li><a href="servizi.html#trattamenti">Ricostruzione e cheratina</a></li>
+          <li><a href="servizi.html#cerimonia">Cerimonia e sposa</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Salone Glamour — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

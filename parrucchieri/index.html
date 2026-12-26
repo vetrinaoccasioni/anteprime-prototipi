@@ -1,97 +1,305 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salone Glamour — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#c2185b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salone Glamour — Parrucchiere uomo e donna a Termini Imerese | Taglio, colore e balayage</title>
+<meta name="description" content="Salone Glamour a Termini Imerese: taglio e piega, colore e balayage, trattamenti alla cheratina, acconciature sposa, taglio e barba uomo, extension. Consulenza colore personalizzata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Salone Glamour</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Capelli sani, stile unico</h1>
-  <p>Taglio, colore e trattamenti professionali in un ambiente accogliente e rilassante.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Salone Glamour è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Taglio e piega</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Colore e meches</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Trattamenti ricostruzione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Acconciature sposa ed eventi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Barba e taglio uomo</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88"/><path d="M14.47 14.48L20 20"/><path d="M8.12 8.12L12 12"/></svg>
+      </span>
+      <span class="logo-testo">Salone Glamour<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un appuntamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno elegante del Salone Glamour con postazioni specchio e poltrone cipria">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 620 recensioni delle nostre clienti e dei nostri clienti</span>
+      <h1>Capelli da sogno, <em>cura su misura</em></h1>
+      <p>Nel cuore di Termini Imerese, un salone dove ogni testa è un progetto: consulenza colore personalizzata, tecniche dolci e prodotti professionali per capelli sani, luminosi e facili da gestire anche a casa.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota un appuntamento</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Taglio e piega</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Colore e meches</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Trattamenti ricostruzione</p></div>
-      <div class="tile"><div class="shape"></div><p>Acconciature sposa ed eventi</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
+      <div>
+        <h3>Consulenza colore inclusa</h3>
+        <p>Prima di ogni colore analizziamo incarnato, base naturale e storia dei tuoi capelli: la tonalità giusta nasce da lì.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5.5L4.8 18a2.4 2.4 0 0 0 2.1 3.5h10.2a2.4 2.4 0 0 0 2.1-3.5L14 8.5V3"/><path d="M7.5 14h9"/></svg></span>
+      <div>
+        <h3>Prodotti professionali</h3>
+        <p>Colori senza ammoniaca, decolorazioni con protezione della fibra e trattamenti ricostituenti certificati.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Tempi rispettati</h3>
+        <p>Su appuntamento non aspetti: ti sediamo all'orario fissato e ti diciamo subito quanto dura ogni servizio.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dal taglio al giorno del sì, pensiamo a tutto noi</h2>
+      <p>Servizi donna e uomo, tecniche di schiaritura dolci e trattamenti che ricostruiscono davvero: scopri cosa possiamo fare per i tuoi capelli.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/piega.jpg" alt="Parrucchiera che asciuga i capelli di una cliente con spazzola rotonda">
+        <div class="scheda-corpo">
+          <h3>Taglio e piega</h3>
+          <p>Tagli studiati sulla forma del viso e sulla natura del capello, con piega che dura e consigli pratici per rifarla a casa in dieci minuti.</p>
+          <p class="prezzo-da">Taglio donna <span>da 18€</span></p>
+          <a href="servizi.html#taglio">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/colore.jpg" alt="Capelli lunghi con balayage biondo luminoso visti da dietro">
+        <div class="scheda-corpo">
+          <h3>Colore, balayage e schiariture</h3>
+          <p>Dal colore completo al balayage effetto «baciata dal sole»: schiariture graduali, senza stacchi netti e con ricrescita morbida.</p>
+          <p class="prezzo-da">Colore completo <span>da 35€</span></p>
+          <a href="servizi.html#colore">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/trattamenti.jpg" alt="Capelli lisci e lucenti dopo un trattamento alla cheratina">
+        <div class="scheda-corpo">
+          <h3>Ricostruzione e cheratina</h3>
+          <p>Trattamenti che riparano la fibra dall'interno e lisciatura alla cheratina per dire addio al crespo per mesi, anche con l'umidità siciliana.</p>
+          <p class="prezzo-da">Trattamento cheratina <span>da 60€</span></p>
+          <a href="servizi.html#trattamenti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cerimonia.jpg" alt="Acconciatura raccolta elegante per una sposa">
+        <div class="scheda-corpo">
+          <h3>Acconciature cerimonia e sposa</h3>
+          <p>Raccolti romantici, onde morbide e chignon che tengono dalla cerimonia all'ultimo ballo, con prova inclusa per arrivare serene al grande giorno.</p>
+          <p class="prezzo-da">Acconciatura cerimonia <span>da 45€</span></p>
+          <a href="servizi.html#cerimonia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/uomo.jpg" alt="Barbiere al lavoro su un taglio uomo in salone">
+        <div class="scheda-corpo">
+          <h3>Taglio e barba uomo</h3>
+          <p>Tagli classici e sfumature precise, rifinitura a rasoio e barba modellata con panno caldo: il corner uomo curato come una barberia.</p>
+          <p class="prezzo-da">Taglio uomo <span>da 15€</span></p>
+          <a href="servizi.html#uomo">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/extension.jpg" alt="Capelli lunghissimi e folti dopo l'applicazione di extension">
+        <div class="scheda-corpo">
+          <h3>Extension e infoltimento</h3>
+          <p>Lunghezze e volume in una sola seduta con ciocche di capelli veri abbinate al tuo colore: risultato naturale e invisibile al tatto.</p>
+          <p class="prezzo-da">Infoltimento <span>da 120€</span></p>
+          <a href="servizi.html#extension">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Bellezza sì, ma prima la salute del capello</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un colore bellissimo su capelli rovinati dura poco. Per questo ogni servizio inizia da un'analisi gratuita di cute e lunghezze e da una chiacchierata onesta: se i tuoi capelli non sono pronti per una decolorazione, te lo diciamo e costruiamo insieme il percorso per arrivarci.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Consulenza colore personalizzata</strong> — studiamo incarnato, occhi e stile di vita prima di proporre qualsiasi tonalità.</span></li>
+        <li><span><strong>Decolorazione protetta</strong> — schiariture graduali con additivi che proteggono i legami della fibra capillare.</span></li>
+        <li><span><strong>Prezzi chiari «da»</strong> — il costo finale lo concordiamo prima di iniziare, in base a lunghezza e quantità di prodotto.</span></li>
+        <li><span><strong>Piano di mantenimento a casa</strong> — ti indichiamo shampoo, maschera e gesti giusti per far durare il risultato settimane in più.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>12+</strong><span>anni di salone</span></div>
+        <div class="numero"><strong>4.800</strong><span>clienti serviti</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti che ritornano</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/lavaggio.jpg" alt="Lavaggio rilassante dei capelli alla postazione shampoo del salone">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Salone Glamour<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il salone</span>
+      <h2>Un angolo di relax nel cuore di Termini Imerese</h2>
+      <p>Postazioni luminose, poltrone comode e l'angolo lavaggio dove concedersi dieci minuti di pausa vera: entra a dare un'occhiata.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Interno elegante del salone con specchi dorati">
+      <img src="img/colore.jpg" alt="Balayage biondo luminoso su capelli lunghi visti da dietro">
+      <img src="img/cerimonia.jpg" alt="Raccolto da sposa con boccoli morbidi">
+      <img src="img/piega.jpg" alt="Piega mossa realizzata con phon e spazzola">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi si siede sulle nostre poltrone, poi ritorna</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Avevo i capelli rovinati da una decolorazione fai-da-te. Mi hanno detto la verità, fatto due trattamenti di ricostruzione e poi il balayage: risultato stupendo e capelli di nuovo morbidi.»</p>
+        <footer>Federica T.<small>Termini Imerese — Balayage e ricostruzione</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Taglio e barba sempre precisi, appuntamento rispettato al minuto e fuori in mezz'ora. Per chi lavora è una manna: prenoto, entro, esco a posto.»</p>
+        <footer>Salvatore G.<small>Caccamo — Taglio e barba uomo</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per il mio matrimonio abbiamo fatto la prova un mese prima: il giorno delle nozze ero serenissima e il raccolto ha tenuto fino a notte fonda, foto comprese.»</p>
+        <footer>Rosalia M.<small>Trabia — Pacchetto sposa</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il balayage rovina i capelli?</button>
+        <div class="faq-risposta"><p>No, se fatto con criterio. Il balayage schiarisce soprattutto lunghezze e punte, lontano dalla cute, e noi lavoriamo con decoloranti a bassa forza arricchiti da protettori della fibra. Prima di iniziare facciamo sempre il test della ciocca: se il capello è troppo sensibilizzato, proponiamo prima un percorso di ricostruzione e rimandiamo la schiaritura.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ogni quanto va ritoccato il colore?</button>
+        <div class="faq-risposta"><p>Dipende dalla tecnica: il colore completo sulla ricrescita si ritocca ogni 4–5 settimane, il balayage invece cresce in modo morbido e può essere rinfrescato ogni 3–4 mesi, con un tonalizzante intermedio da circa 30 minuti per riaccendere riflessi e lucentezza. In consulenza ti diamo un piano scritto con tempi e costi, senza sorprese.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto dura il trattamento alla cheratina?</button>
+        <div class="faq-risposta"><p>In media da 3 a 5 mesi, a seconda di quanto spesso lavi i capelli e dei prodotti che usi a casa. Per farlo durare consigliamo shampoo senza solfati e sodio, e di evitare acqua di mare e cloro senza protezione nelle prime settimane: alla fine del servizio ti consegniamo le indicazioni complete, passo passo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Per la sposa serve la prova dell'acconciatura?</button>
+        <div class="faq-risposta"><p>Sì, ed è inclusa nel pacchetto sposa: la facciamo 3–4 settimane prima delle nozze, provando fino a due varianti e fotografando il risultato da ogni lato. Il giorno del matrimonio sappiamo già tempi, prodotti e accessori da usare: tu devi solo rilassarti.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronta a vederti con occhi nuovi?</h2>
+      <p>Prenota la consulenza gratuita: analizziamo i tuoi capelli, ascoltiamo cosa desideri e ti proponiamo taglio e colore su misura, con prezzo chiaro prima di iniziare.</p>
+      <a class="pulsante" href="contatti.html">Prenota il tuo appuntamento</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Salone Glamour<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Parrucchiere uomo e donna a Termini Imerese: taglio e piega, colore e balayage, trattamenti alla cheratina, acconciature sposa ed extension, con consulenza colore personalizzata.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Roma 34<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@saloneglamour-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Martedì – Sabato: 9:00 – 19:00</li>
+          <li>Lunedì: chiuso</li>
+          <li>Domenica: chiuso</li>
+          <li>Si riceve su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#taglio">Taglio e piega</a></li>
+          <li><a href="servizi.html#colore">Colore e balayage</a></li>
+          <li><a href="servizi.html#trattamenti">Ricostruzione e cheratina</a></li>
+          <li><a href="servizi.html#cerimonia">Cerimonia e sposa</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Salone Glamour — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
