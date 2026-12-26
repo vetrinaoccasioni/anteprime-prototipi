@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Autofficina Sprint | Termini Imerese, Via del Progresso 22</title>
+<meta name="description" content="Contatti e preventivi dell'Autofficina Sprint: Via del Progresso 22, Termini Imerese (PA). Orari Lun–Ven 8:00–13:00 / 14:30–18:30, Sab 8:00–12:30.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></span>
+      <span class="logo-testo">Autofficina Sprint<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Chiedi un preventivo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e prenotazioni</h1>
+    <p>Scrivici per un preventivo o per prenotare il tagliando: ti rispondiamo entro un giorno lavorativo.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Autofficina Sprint</strong><br>Via del Progresso 22<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@autofficinasprint-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Ampio piazzale per la sosta e la consegna dell'auto, nella zona artigianale di Termini Imerese, facilmente raggiungibile anche da fuori città.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>8:00 – 13:00 / 14:30 – 18:30</strong></li>
+          <li><span>Martedì</span><strong>8:00 – 13:00 / 14:30 – 18:30</strong></li>
+          <li><span>Mercoledì</span><strong>8:00 – 13:00 / 14:30 – 18:30</strong></li>
+          <li><span>Giovedì</span><strong>8:00 – 13:00 / 14:30 – 18:30</strong></li>
+          <li><span>Venerdì</span><strong>8:00 – 13:00 / 14:30 – 18:30</strong></li>
+          <li><span>Sabato</span><strong>8:00 – 12:30</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Per i tagliandi consigliamo la prenotazione: lasci l'auto la mattina e la ritiri nel pomeriggio.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione dell'officina">
+        <span class="pin">📍</span>
+        <strong>Via del Progresso 22 — Termini Imerese</strong>
+        <p>Nella zona artigianale, con ampio piazzale per consegna e ritiro dell'auto.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Richiedi un preventivo</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo con il preventivo o per fissare l'appuntamento in officina.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Tagliando e manutenzione programmata</option>
+          <option>Diagnosi elettronica / spia accesa</option>
+          <option>Freni, frizione o distribuzione</option>
+          <option>Clima e ricarica aria condizionata</option>
+          <option>Gomme e convergenza</option>
+          <option>Pre-revisione e bollino</option>
+          <option>Guasto o rumore da controllare</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Dicci marca e modello dell'auto e cosa ti serve: es. tagliando, spia accesa, freni che fischiano..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto con il preventivo o per fissare l'appuntamento.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dell'officina e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Autofficina Sprint<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Officina meccanica a Termini Imerese: tagliandi, diagnosi elettronica, freni, clima e gomme. Preventivo chiaro prima di ogni lavoro e garanzia 12 mesi sui ricambi.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via del Progresso 22<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@autofficinasprint-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 13:00 / 14:30 – 18:30</li>
+          <li>Sabato: 8:00 – 12:30</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#tagliandi">Tagliandi e manutenzione</a></li>
+          <li><a href="servizi.html#diagnosi">Diagnosi elettronica</a></li>
+          <li><a href="servizi.html#meccanica">Freni, frizione e distribuzione</a></li>
+          <li><a href="servizi.html#gomme">Gomme e convergenza</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Autofficina Sprint — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

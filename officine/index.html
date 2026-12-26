@@ -1,97 +1,285 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autofficina Sprint — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#1565c0;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autofficina Sprint — Officina meccanica a Termini Imerese | Tagliandi, diagnosi e riparazioni</title>
+<meta name="description" content="Autofficina Sprint a Termini Imerese: tagliandi, diagnosi elettronica, freni, frizione, clima e gomme. Preventivo prima di ogni lavoro, garanzia 12 mesi sui ricambi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Autofficina Sprint</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>La tua auto in mani sicure</h1>
-  <p>Manutenzione, tagliandi e riparazioni multimarca con ricambi garantiti.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Autofficina Sprint è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Tagliandi e manutenzione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Diagnosi elettronica</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Freni e sospensioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Cambio olio e filtri</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Revisione pre-controllo</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></span>
+      <span class="logo-testo">Autofficina Sprint<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Chiedi un preventivo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno dell'Autofficina Sprint con auto sollevate sui ponti">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,8 su 5 — oltre 320 recensioni dei nostri clienti</span>
+      <h1>La tua auto, <em>riparata a regola d'arte</em></h1>
+      <p>Tagliandi, diagnosi elettronica e riparazioni meccaniche a Termini Imerese: preventivo scritto prima di ogni lavoro, ricambi originali o equivalenti garantiti e auto riconsegnata pulita, nei tempi promessi.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Chiedi un preventivo</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Tagliandi e manutenzione</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Diagnosi elettronica</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Freni e sospensioni</p></div>
-      <div class="tile"><div class="shape"></div><p>Cambio olio e filtri</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
+      <div><h3>Preventivo prima di tutto</h3><p>Nessun lavoro parte senza la tua approvazione scritta: sai quanto spendi prima, mai dopo.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div><h3>Garanzia 12 mesi</h3><p>Ricambi e manodopera garantiti 12 mesi: se il pezzo sostituito dà problemi, lo sistemiamo noi.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div><h3>Tagliando in giornata</h3><p>Prenoti, lasci l'auto la mattina e la ritiri nel pomeriggio: per i tagliandi, riconsegna in giornata.</p></div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto quello che serve alla tua auto, sotto un unico tetto</h2>
+      <p>Tre ponti sollevatori, diagnosi multimarca e un magazzino ricambi ben fornito: dalla manutenzione programmata alla riparazione complessa.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/tagliando.jpg" alt="Meccanico durante un tagliando con controllo dell'olio motore">
+        <div class="scheda-corpo">
+          <h3>Tagliandi e manutenzione</h3>
+          <p>Tagliando completo con olio, filtri e 20 controlli di sicurezza: manteniamo valida la garanzia della casa costruttrice.</p>
+          <p class="prezzo-da">Tagliando completo <span>da 89€</span></p>
+          <a href="servizi.html#tagliandi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/diagnosi.jpg" alt="Meccanico che esegue una diagnosi elettronica con tablet">
+        <div class="scheda-corpo">
+          <h3>Diagnosi elettronica</h3>
+          <p>Spia accesa o auto che non va come prima? Leggiamo le centraline con tester multimarca e troviamo il guasto vero, senza cambiare pezzi a caso.</p>
+          <p class="prezzo-da">Diagnosi elettronica <span>da 25€</span></p>
+          <a href="servizi.html#diagnosi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/meccanica.jpg" alt="Meccanico al lavoro sull'impianto frenante di un'auto">
+        <div class="scheda-corpo">
+          <h3>Freni, frizione e distribuzione</h3>
+          <p>Pastiglie, dischi, kit frizione e cinghia di distribuzione: gli interventi che non possono aspettare, fatti con ricambi garantiti.</p>
+          <p class="prezzo-da">Pastiglie freni <span>da 49€</span></p>
+          <a href="servizi.html#meccanica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/clima.jpg" alt="Tecnico durante la ricarica dell'aria condizionata dell'auto">
+        <div class="scheda-corpo">
+          <h3>Clima e ricariche</h3>
+          <p>Ricarica gas, sanificazione e ricerca perdite: torni a viaggiare fresco d'estate e con i vetri sbrinati d'inverno.</p>
+          <p class="prezzo-da">Ricarica clima <span>da 59€</span></p>
+          <a href="servizi.html#clima">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/gomme.jpg" alt="Cambio gomme in officina con equilibratura">
+        <div class="scheda-corpo">
+          <h3>Gomme e convergenza</h3>
+          <p>Montaggio, equilibratura e convergenza in sede, deposito stagionale e pneumatici delle principali marche per ogni budget.</p>
+          <p class="prezzo-da">Cambio 4 gomme <span>da 40€</span></p>
+          <a href="servizi.html#gomme">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/ponte.jpg" alt="Meccanico al lavoro sotto un'auto sollevata sul ponte">
+        <div class="scheda-corpo">
+          <h3>Pre-revisione e bollino</h3>
+          <p>Controllo completo prima della revisione ministeriale: freni, luci, emissioni e giochi meccanici, così superi il collaudo al primo colpo.</p>
+          <p class="prezzo-da">Pre-revisione completa <span>da 35€</span></p>
+          <a href="servizi.html#revisione">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Il meccanico di fiducia, come una volta — con la tecnologia di oggi</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Ti mostriamo i pezzi sostituiti, ti spieghiamo il guasto in parole semplici e ti consegniamo la fattura voce per voce. Niente lavori inventati, niente sorprese alla cassa: solo quello che serve davvero alla tua auto.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Preventivo prima di ogni lavoro</strong> — controlli gratuiti, poi decidi tu se e cosa riparare.</span></li>
+        <li><span><strong>Ricambi originali o equivalenti garantiti</strong> — marchi di primo impianto, con garanzia 12 mesi.</span></li>
+        <li><span><strong>Auto sostitutiva su prenotazione</strong> — resti in movimento mentre ripariamo la tua.</span></li>
+        <li><span><strong>Tagliandi in garanzia ufficiale</strong> — manutenzione valida anche per auto nuove, secondo il Regolamento europeo.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>22</strong><span>anni di officina</span></div>
+        <div class="numero"><strong>4.800</strong><span>auto riparate</span></div>
+        <div class="numero"><strong>12 mesi</strong><span>garanzia ricambi</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/motore.jpg" alt="Primo piano delle mani di un meccanico al lavoro sul motore">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Autofficina Sprint<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">L'officina</span>
+      <h2>Attrezzature moderne e un ambiente in ordine</h2>
+      <p>Ponti recenti, tester aggiornati e postazioni pulite: guarda dove lavorerà la tua auto.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/officina.jpg" alt="Interno moderno dell'officina con postazioni di lavoro">
+      <img src="img/ponte.jpg" alt="Auto sollevata sul ponte durante un controllo">
+      <img src="img/diagnosi.jpg" alt="Diagnosi elettronica con tablet in officina">
+      <img src="img/gomme.jpg" alt="Cambio gomme in officina">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che tornano, perché si fidano</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Mi hanno mostrato le pastiglie vecchie e spiegato tutto prima di cambiarle. Prezzo identico al preventivo, auto pronta in due ore.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Freni</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«La spia motore mi aveva già fatto spendere soldi altrove senza risolvere. Qui con la diagnosi hanno trovato un sensore e basta. Onesti.»</p>
+        <footer>Maria G.<small>Cefalù — Diagnosi elettronica</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Faccio il tagliando da loro da cinque anni, anche con l'auto in garanzia. Auto sostitutiva quando serve e mai un ritardo.»</p>
+        <footer>Francesco T.<small>Trabia — Tagliandi</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo serve per un tagliando?</button>
+        <div class="faq-risposta"><p>Un tagliando standard richiede in genere 2–3 ore: se prenoti e lasci l'auto la mattina, la ritiri nel pomeriggio dello stesso giorno. Per interventi più lunghi — distribuzione, frizione — ti indichiamo i tempi esatti nel preventivo, prima di iniziare.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Avete un'auto di cortesia o sostitutiva?</button>
+        <div class="faq-risposta"><p>Sì, su prenotazione mettiamo a disposizione un'auto sostitutiva per gli interventi che richiedono più di una giornata, così non resti a piedi. Per le attese brevi c'è la sala d'attesa con caffè e Wi-Fi. Segnalaci la necessità quando prenoti: le auto disponibili sono limitate.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Se faccio il tagliando da voi perdo la garanzia ufficiale?</button>
+        <div class="faq-risposta"><p>No. Secondo il Regolamento europeo (Block Exemption), la manutenzione eseguita da un'officina indipendente con ricambi originali o di qualità equivalente e secondo le specifiche della casa mantiene valida la garanzia ufficiale. Timbramo e registriamo ogni tagliando sul libretto di manutenzione.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il preventivo è gratuito? E se poi decido di non riparare?</button>
+        <div class="faq-risposta"><p>Il controllo e il preventivo scritto sono gratuiti e senza impegno: se decidi di non procedere paghi solo l'eventuale diagnosi elettronica concordata prima. Nessun lavoro viene mai eseguito — e fatturato — senza la tua approvazione.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Auto ferma? Ripariamola senza sorprese</h2>
+      <p>Raccontaci il problema o prenota il tagliando: prima controlliamo, poi ti consegniamo un preventivo chiaro. Lavoriamo solo dopo la tua approvazione.</p>
+      <a class="pulsante" href="contatti.html">Chiedi un preventivo gratuito</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Autofficina Sprint<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Officina meccanica a Termini Imerese: tagliandi, diagnosi elettronica, freni, clima e gomme. Preventivo chiaro prima di ogni lavoro e garanzia 12 mesi sui ricambi.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via del Progresso 22<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@autofficinasprint-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 8:00 – 13:00 / 14:30 – 18:30</li>
+          <li>Sabato: 8:00 – 12:30</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#tagliandi">Tagliandi e manutenzione</a></li>
+          <li><a href="servizi.html#diagnosi">Diagnosi elettronica</a></li>
+          <li><a href="servizi.html#meccanica">Freni, frizione e distribuzione</a></li>
+          <li><a href="servizi.html#gomme">Gomme e convergenza</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Autofficina Sprint — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
