@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Catering Sapori | Termini Imerese, Via dei Gelsomini 8</title>
+<meta name="description" content="Contatti di Catering Sapori: laboratorio in Via dei Gelsomini 8, Termini Imerese (PA). Orari Lun–Sab 8:00–18:00, sopralluoghi e assaggi su appuntamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"><path d="M4 16.5h16"/><path d="M5.5 16.5a6.5 6.5 0 0 1 13 0"/><path d="M12 10V8.2"/><circle cx="12" cy="7" r="1" fill="#ffffff"/><path d="M3 20h18"/></svg></span>
+      <span class="logo-testo">Catering Sapori<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Richiedi un preventivo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e preventivi</h1>
+    <p>Raccontaci data, luogo e numero di invitati: ti rispondiamo con una prima proposta e ti invitiamo in laboratorio per la degustazione.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Catering Sapori</strong> (laboratorio)<br>Via dei Gelsomini 8<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@cateringsapori-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Il laboratorio è la nostra cucina e il nostro ufficio eventi: qui facciamo sopralluoghi di partenza, incontri e degustazioni, sempre su appuntamento.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Martedì</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Mercoledì</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Giovedì</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Venerdì</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Sabato</span><strong>8:00 – 18:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Sopralluoghi nelle location e assaggi dei menù si svolgono su appuntamento, anche in orari da concordare in base al tuo evento.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione del laboratorio">
+        <span class="pin">📍</span>
+        <strong>Via dei Gelsomini 8 — Termini Imerese</strong>
+        <p>Il nostro laboratorio, punto di partenza per eventi a Termini Imerese, Cefalù, Palermo e in tutta la provincia.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Richiedi un preventivo</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo con le prime idee di menù e le date libere per la degustazione.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Che evento stai organizzando?</label>
+        <select id="servizio" name="servizio">
+          <option>Matrimonio</option>
+          <option>Buffet o festa (compleanno, laurea, inaugurazione)</option>
+          <option>Evento aziendale o coffee break</option>
+          <option>Battesimo, comunione o cresima</option>
+          <option>Torta o pasticceria su misura</option>
+          <option>Noleggio attrezzature o personale di sala</option>
+          <option>Altro evento</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci data, luogo, numero di invitati e cosa hai in mente..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per parlare del tuo evento.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dell'attività e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Catering Sapori<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Catering e banqueting a Termini Imerese: matrimoni, buffet, eventi aziendali e cerimonie, con cucina propria in laboratorio e menù degustazione prima di ogni evento.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via dei Gelsomini 8<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@cateringsapori-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Sopralluoghi e assaggi: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#matrimoni">Matrimoni</a></li>
+          <li><a href="servizi.html#buffet">Buffet e finger food</a></li>
+          <li><a href="servizi.html#aziendali">Eventi aziendali</a></li>
+          <li><a href="servizi.html#torte">Torte su misura</a></li>
+          <li><a href="prezzi.html">Menù e prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Catering Sapori — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

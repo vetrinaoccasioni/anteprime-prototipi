@@ -1,97 +1,200 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catering Sapori — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6a1b9a;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catering Sapori — Catering e banqueting a Termini Imerese | Matrimoni, buffet ed eventi</title>
+<meta name="description" content="Catering Sapori a Termini Imerese: matrimoni, buffet e finger food, eventi aziendali, cerimonie e torte su misura. Cucina propria, menù degustazione e servizio completo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Catering Sapori</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Il gusto dei tuoi momenti speciali</h1>
-  <p>Catering per matrimoni, eventi privati e aziendali con menu personalizzati.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Catering Sapori è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Catering matrimoni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Buffet e aperitivi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Eventi aziendali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Menu personalizzati</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Servizio completo con personale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"><path d="M4 16.5h16"/><path d="M5.5 16.5a6.5 6.5 0 0 1 13 0"/><path d="M12 10V8.2"/><circle cx="12" cy="7" r="1" fill="#ffffff"/><path d="M3 20h18"/></svg></span>
+      <span class="logo-testo">Catering Sapori<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Richiedi un preventivo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Buffet elegante allestito da Catering Sapori per un ricevimento">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 260 eventi curati in Sicilia</span>
+      <h1>Il gusto giusto per i tuoi <em>giorni più belli</em></h1>
+      <p>Matrimoni, feste e eventi aziendali curati dalla cucina al servizio in sala: cuciniamo tutto nel nostro laboratorio di Termini Imerese e portiamo in tavola i sapori di Sicilia, belli da vedere e buoni da ricordare.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Richiedi un preventivo</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Catering matrimoni</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Buffet e aperitivi</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Eventi aziendali</p></div>
-      <div class="tile"><div class="shape"></div><p>Menu personalizzati</p></div>
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5h16"/><path d="M5.5 16.5a6.5 6.5 0 0 1 13 0"/><path d="M12 10V8"/></svg></span>
+      <div><h3>Cucina propria</h3><p>Ogni piatto nasce nel nostro laboratorio: niente preparazioni industriali, solo materie prime fresche e di stagione.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5.5"/></svg></span>
+      <div><h3>Menù degustazione</h3><p>Prima dell'evento assaggi il menù completo in laboratorio: scegli con la pancia, non solo sulla carta.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></span>
+      <div><h3>Servizio completo</h3><p>Camerieri, allestimento, attrezzature e torta: un unico referente dall'aperitivo al taglio della torta.</p></div>
+    </div>
+  </div>
+</div>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Ogni occasione ha il suo menù</h2>
+      <p>Dal matrimonio da favola al coffee break in ufficio: costruiamo ogni evento intorno ai tuoi ospiti, al luogo e al tuo budget.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela"><img src="img/matrimoni.jpg" alt="Tavolo apparecchiato con eleganza per un matrimonio"><div class="scheda-corpo"><h3>Matrimoni</h3><p>Ricevimenti completi in ville, masserie e sale ricevimento: aperitivo di benvenuto, cena servita e angolo dolci curati in ogni dettaglio.</p><p class="prezzo-da">Menù matrimonio <span>da 65€ a persona</span></p><a href="servizi.html#matrimoni">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/finger.jpg" alt="Primo piano di finger food e piccoli assaggi per buffet"><div class="scheda-corpo"><h3>Buffet e finger food</h3><p>Per feste di compleanno, lauree e inaugurazioni: isole tematiche, finger food caldi e freddi e angolo dei fritti espresso, amato da tutti.</p><p class="prezzo-da">Buffet completo <span>da 18€ a persona</span></p><a href="servizi.html#buffet">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/aziendali.jpg" alt="Coffee break e buffet per un evento aziendale"><div class="scheda-corpo"><h3>Eventi aziendali</h3><p>Coffee break puntuali, pranzi di lavoro e cene aziendali con servizio discreto e veloce, perché i tuoi ospiti pensino solo all'incontro.</p><p class="prezzo-da">Coffee break <span>da 9€ a persona</span></p><a href="servizi.html#aziendali">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/cerimonie.jpg" alt="Tavola festosa apparecchiata per una cerimonia in famiglia"><div class="scheda-corpo"><h3>Cerimonie in famiglia</h3><p>Battesimi, comunioni e cresime senza pensieri: menù per grandi e bambini, torta della cerimonia e allestimento nei colori che scegli tu.</p><p class="prezzo-da">Menù cerimonia <span>da 32€ a persona</span></p><a href="servizi.html#cerimonie">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/torte.jpg" alt="Torta nuziale elegante a più piani"><div class="scheda-corpo"><h3>Torte su misura</h3><p>La nostra pasticceria realizza torte nuziali e per cerimonie disegnate con te: assaggio delle creme incluso e consegna in location.</p><p class="prezzo-da">Torta su misura <span>da 28€ al kg</span></p><a href="servizi.html#torte">Scopri di più →</a></div></article>
+      <article class="scheda rivela"><img src="img/noleggio.jpg" alt="Cameriere che serve gli ospiti a tavola durante un ricevimento"><div class="scheda-corpo"><h3>Noleggio e personale</h3><p>Tavoli, sedie, tovagliato, piatti e bicchieri, più camerieri e personale di sala con esperienza: anche se a cucinare pensi tu.</p><p class="prezzo-da">Personale di sala <span>da 90€ a servizio</span></p><a href="servizi.html#noleggio">Scopri di più →</a></div></article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Tu pensi agli ospiti, noi a tutto il resto</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un evento riuscito si gioca sui tempi e sui dettagli: quando arrivano gli ospiti, quando esce il primo piatto, quando si taglia la torta. Noi coordiniamo cucina, sala e allestimento con un unico referente che segue il tuo evento dall'inizio alla fine.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Cucina propria in laboratorio</strong> — prepariamo tutto noi, con menù stagionali e ricette siciliane rivisitate con garbo.</span></li>
+        <li><span><strong>Degustazione prima dell'evento</strong> — assaggi i piatti scelti e li aggiustiamo insieme, voce per voce.</span></li>
+        <li><span><strong>Attenzione alle intolleranze</strong> — menù dedicati senza glutine, senza lattosio, vegetariani e vegani, preparati in aree separate.</span></li>
+        <li><span><strong>Preventivo chiaro voce per voce</strong> — cibo, servizio, attrezzature e torta separati: sai esattamente cosa paghi.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>18+</strong><span>anni di eventi</span></div>
+        <div class="numero"><strong>260+</strong><span>eventi curati</span></div>
+        <div class="numero"><strong>15</strong><span>persone tra cucina e sala</span></div>
+      </div>
+    </div>
+    <div class="rivela"><img class="foto-arrotondata" src="img/cucina.jpg" alt="La brigata di Catering Sapori al lavoro in cucina"></div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Catering Sapori<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri eventi</span>
+      <h2>Tavole che raccontano una festa</h2>
+      <p>Buffet, tavole apparecchiate e torte: uno sguardo ai ricevimenti che abbiamo curato di recente.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Buffet elegante con antipasti e fiori">
+      <img src="img/matrimoni.jpg" alt="Tavolo apparecchiato per un matrimonio">
+      <img src="img/finger.jpg" alt="Finger food in primo piano">
+      <img src="img/torte.jpg" alt="Torta nuziale elegante">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ci ha affidato il suo giorno speciale</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Per il nostro matrimonio ci hanno fatto assaggiare tutto prima: il giorno delle nozze era ancora più buono. Gli ospiti parlano ancora dell'aperitivo in giardino.»</p><footer>Martina e Salvo<small>Cefalù — Matrimonio</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Coffee break e pranzo per quaranta colleghi, puntuali al minuto e con un menù leggero come avevamo chiesto. Da allora li chiamiamo per ogni riunione importante.»</p><footer>Dott. Andrea R.<small>Palermo — Evento aziendale</small></footer></blockquote>
+      <blockquote class="testimonianza rivela"><div class="stelle" aria-label="5 stelle su 5">★★★★★</div><p>«Comunione di mia figlia con menù senza glutine per tre ospiti, servito con la stessa cura di tutti gli altri piatti. E la torta era bellissima.»</p><footer>Rosaria G.<small>Termini Imerese — Comunione</small></footer></blockquote>
+    </div>
+  </div>
+</section>
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item"><button class="faq-domanda" type="button">Avete menù per intolleranze e allergie?</button><div class="faq-risposta"><p>Sì: prepariamo menù dedicati senza glutine, senza lattosio, senza frutta a guscio, vegetariani e vegani. Le preparazioni per gli ospiti con allergie avvengono in aree separate del laboratorio e i piatti vengono serviti in modo riconoscibile dal nostro personale, così nessuno deve rinunciare a nulla — nemmeno al dolce.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">C'è un numero minimo di ospiti?</button><div class="faq-risposta"><p>Lavoriamo a partire da 20 ospiti per buffet e cerimonie e da 40 per i matrimoni con servizio completo al tavolo. Per gruppi più piccoli offriamo la consegna di buffet pronti da servire e il noleggio delle attrezzature: chiedici, troviamo insieme la formula giusta.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Quali zone servite?</button><div class="faq-risposta"><p>Partiamo da Termini Imerese e serviamo abitualmente Cefalù, Palermo e tutta la provincia, oltre a Caccamo, Cerda, Trabia e Bagheria. Per eventi numerosi valutiamo anche altre zone della Sicilia: nel preventivo indichiamo sempre in modo chiaro l'eventuale costo di trasferta.</p></div></div>
+      <div class="faq-item"><button class="faq-domanda" type="button">Posso assaggiare il menù prima di confermare?</button><div class="faq-risposta"><p>È il cuore del nostro modo di lavorare: dopo il primo preventivo organizziamo una degustazione in laboratorio per due persone, con i piatti principali del menù scelto. Per i matrimoni la degustazione è inclusa alla conferma; per gli altri eventi ha un piccolo costo che scontiamo dal totale se confermi.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Raccontaci il tuo evento: al resto pensiamo noi</h2>
+      <p>Scrivici data, luogo e numero di invitati: ti prepariamo una proposta con menù degustazione in laboratorio, così assaggi tutto prima di decidere.</p>
+      <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Catering Sapori<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Catering e banqueting a Termini Imerese: matrimoni, buffet, eventi aziendali e cerimonie, con cucina propria in laboratorio e menù degustazione prima di ogni evento.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via dei Gelsomini 8<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@cateringsapori-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Sopralluoghi e assaggi: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#matrimoni">Matrimoni</a></li>
+          <li><a href="servizi.html#buffet">Buffet e finger food</a></li>
+          <li><a href="servizi.html#aziendali">Eventi aziendali</a></li>
+          <li><a href="servizi.html#torte">Torte su misura</a></li>
+          <li><a href="prezzi.html">Menù e prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Catering Sapori — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
