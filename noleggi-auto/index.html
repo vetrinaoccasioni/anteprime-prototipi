@@ -1,97 +1,294 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noleggio Auto Facile — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#1565c0;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noleggio Auto Facile — Autonoleggio a Termini Imerese | Citycar da 29€/giorno, furgoni e lungo termine</title>
+<meta name="description" content="Noleggio Auto Facile a Termini Imerese, vicino alla stazione: noleggio breve e lungo termine, furgoni per traslochi, auto per cerimonie, consegna a domicilio. Nessun costo nascosto, cauzione chiara.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Noleggio Auto Facile</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Muoviti in libertà, senza pensieri</h1>
-  <p>Noleggio auto a breve e lungo termine, con consegna anche a domicilio.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Noleggio Auto Facile è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Noleggio breve termine</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Noleggio lungo termine</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Furgoni e veicoli commerciali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Consegna a domicilio</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Tariffe weekend speciali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5l1.7-5A2 2 0 0 1 6.6 9.1h10.8a2 2 0 0 1 1.9 1.4l1.7 5M3 15.5h18M3 15.5V18h2M21 15.5V18h-2"/><circle cx="7.4" cy="17.8" r="1.7"/><circle cx="16.6" cy="17.8" r="1.7"/><path d="M9.1 17.8h5.8"/></svg></span>
+      <span class="logo-testo">Noleggio Auto Facile<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota la tua auto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Cliente che riceve le chiavi dell'auto a noleggio alla consegna">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,8 su 5 — oltre 320 recensioni dei nostri clienti</span>
+      <h1>Un'auto quando ti serve, <em>senza costi nascosti</em></h1>
+      <p>Siamo a due passi dalla stazione di Termini Imerese: prenoti, firmi un contratto chiaro con cauzione dichiarata in anticipo e parti. Citycar da 29€ al giorno, furgoni da 49€, lungo termine da 249€ al mese.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota la tua auto</a>
+        <a class="pulsante pulsante-contorno" href="prezzi.html">Vedi le tariffe</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Noleggio breve termine</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Noleggio lungo termine</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Furgoni e veicoli commerciali</p></div>
-      <div class="tile"><div class="shape"></div><p>Consegna a domicilio</p></div>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.1-7 10-4-1.9-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Cauzione chiara, prima</h3>
+        <p>L'importo della cauzione te lo diciamo alla prenotazione, per iscritto: nessun addebito a sorpresa dopo la riconsegna.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div>
+        <h3>Prezzo finale subito</h3>
+        <p>La tariffa che vedi è quella che paghi: km, assicurazione e secondo guidatore sono scritti nel preventivo, voce per voce.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Assistenza sempre attiva</h3>
+        <p>Soccorso stradale giorno e notte e auto sostitutiva in caso di guasto: non resti mai a piedi, nemmeno in vacanza.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dal weekend al trasloco: il mezzo giusto, al prezzo giusto</h2>
+      <p>Una flotta giovane e controllata dopo ogni noleggio: scegli la formula, noi pensiamo a manutenzione, assicurazione e burocrazia.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/chiavi.jpg" alt="Cliente che ritira un'auto a noleggio e riceve le chiavi">
+        <div class="scheda-corpo">
+          <h3>Noleggio breve termine</h3>
+          <p>Citycar, familiari e SUV per un giorno, un weekend o una vacanza intera: ritiri l'auto pulita e con il pieno, e la riconsegni quando vuoi, anche fuori orario.</p>
+          <p class="prezzo-da">Citycar <span>da 29€/giorno</span></p>
+          <a href="servizi.html#breve">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/lungo.jpg" alt="Auto familiare a noleggio lungo termine in viaggio">
+        <div class="scheda-corpo">
+          <h3>Noleggio lungo termine</h3>
+          <p>Un'unica rata mensile per privati, professionisti e aziende: assicurazione, manutenzione e cambio gomme inclusi, senza pensieri e senza immobilizzare capitali.</p>
+          <p class="prezzo-da">Rata mensile <span>da 249€/mese</span></p>
+          <a href="servizi.html#lungo">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/furgone.jpg" alt="Furgone bianco a noleggio per traslochi e lavoro">
+        <div class="scheda-corpo">
+          <h3>Furgoni per traslochi e lavoro</h3>
+          <p>Furgoni di varie misure per il trasloco fai-da-te, consegne e cantieri: vano ampio, sponda comoda e patente B sufficiente per quasi tutti i modelli.</p>
+          <p class="prezzo-da">Furgone <span>da 49€/giorno</span></p>
+          <a href="servizi.html#furgoni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cerimonia.jpg" alt="Auto elegante bianca decorata per una cerimonia">
+        <div class="scheda-corpo">
+          <h3>Noleggio cerimonie</h3>
+          <p>Un'auto elegante per matrimoni ed eventi speciali, con o senza autista: la consegniamo già decorata e la ritiriamo noi a fine festa.</p>
+          <p class="prezzo-da">Auto cerimonia <span>da 149€</span></p>
+          <a href="servizi.html#cerimonie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/consegna.jpg" alt="Consegna delle chiavi dell'auto a noleggio al cliente">
+        <div class="scheda-corpo">
+          <h3>Consegna e ritiro a domicilio</h3>
+          <p>Non devi venire tu da noi: portiamo l'auto a casa tua, in ufficio o davanti alla stazione di Termini Imerese, e la riprendiamo dove ti è più comodo.</p>
+          <p class="prezzo-da">Consegna in zona <span>da 10€</span></p>
+          <a href="servizi.html#consegna">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/assistenza.jpg" alt="Cliente assistito al banco del noleggio per l'assicurazione">
+        <div class="scheda-corpo">
+          <h3>Assicurazione e assistenza incluse</h3>
+          <p>RCA, soccorso stradale attivo giorno e notte e auto sostitutiva in caso di guasto: parti sapendo che, se succede qualcosa, ci pensiamo noi.</p>
+          <p class="prezzo-da">Assistenza <span>inclusa</span></p>
+          <a href="servizi.html#assistenza">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Noleggiare da noi è semplice, dall'inizio alla fine</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Siamo un autonoleggio di zona, non un call center: le persone che ti rispondono sono le stesse che ti consegnano le chiavi. Per questo teniamo alla chiarezza più che alle clausole piccole: sai prima quanto costa, quanto lasci di cauzione e cosa fare se qualcosa va storto.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Nessun costo nascosto</strong> — preventivo scritto voce per voce, cauzione dichiarata e sbloccata alla riconsegna regolare.</span></li>
+        <li><span><strong>Auto controllate e pulite</strong> — check completo, sanificazione e pieno di carburante a ogni rientro.</span></li>
+        <li><span><strong>Vicini alla stazione</strong> — arrivi in treno e riparti in auto in pochi minuti, oppure te la consegniamo noi.</span></li>
+        <li><span><strong>Flessibilità vera</strong> — ritiri fuori orario, riconsegne anticipate e proroghe gestite con una semplice telefonata.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>12+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>40+</strong><span>veicoli in flotta</span></div>
+        <div class="numero"><strong>8.500</strong><span>noleggi completati</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/flotta.jpg" alt="Fila di citycar della flotta pronte per il noleggio">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Noleggio Auto Facile<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La flotta</span>
+      <h2>Auto giovani, pulite e pronte a partire</h2>
+      <p>Dalla citycar per la città al furgone per il trasloco: guarda i mezzi che puoi trovare da noi.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/flotta.jpg" alt="Fila di citycar pronte a noleggio">
+      <img src="img/citycar.jpg" alt="Citycar compatta ideale per la città">
+      <img src="img/furgone.jpg" alt="Furgone bianco per traslochi">
+      <img src="img/cerimonia.jpg" alt="Auto elegante per cerimonie">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ci ha provato, torna a noleggiare da noi</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Treno in arrivo alle 21, auto già pronta davanti alla stazione con le chiavi in mano. Cauzione sbloccata il giorno dopo la riconsegna, come promesso.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — Noleggio breve</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Trasloco fatto in un giorno con il loro furgone: prezzo detto al telefono e prezzo pagato identici, senza le solite sorprese su km e carburante.»</p>
+        <footer>Martina C.<small>Cefalù — Furgone trasloco</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per la ditta abbiamo tre auto a lungo termine da due anni: manutenzione e gomme pensano a tutto loro, noi guardiamo solo la rata mensile.»</p>
+        <footer>Ing. Paolo D.<small>Palermo — Lungo termine aziende</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Prima di partire: le risposte che ti servono</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quali documenti servono per noleggiare?</button>
+        <div class="faq-risposta"><p>Patente di guida valida (categoria B per auto e quasi tutti i furgoni), documento d'identità e una carta intestata al guidatore per la cauzione. Se l'auto la guida anche un'altra persona, va registrata come secondo guidatore con la sua patente: è incluso nelle nostre tariffe standard.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Qual è l'età minima per noleggiare?</button>
+        <div class="faq-risposta"><p>Per citycar e auto familiari servono almeno 21 anni e patente da almeno un anno. Per auto di categoria superiore e furgoni grandi l'età minima è 25 anni. I guidatori sotto i 25 anni possono noleggiare le categorie base con un piccolo supplemento giovani, sempre dichiarato nel preventivo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona la cauzione?</button>
+        <div class="faq-risposta"><p>La cauzione è una pre-autorizzazione sulla carta, non un addebito: l'importo dipende dalla categoria (da 300€ per le citycar) e te lo comunichiamo prima della firma. Alla riconsegna regolare, dopo il controllo dell'auto, lo sblocco viene richiesto subito alla banca.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come avviene la riconsegna dell'auto?</button>
+        <div class="faq-risposta"><p>Riporti l'auto in sede — o dove abbiamo concordato la riconsegna — con lo stesso livello di carburante della partenza. Controlliamo insieme carrozzeria e interni in pochi minuti e chiudiamo il contratto davanti a te. Fuori orario puoi lasciare l'auto nel nostro parcheggio e le chiavi nella cassetta sicura: il controllo avviene alla riapertura, con foto che ti inviamo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>La tua auto ti aspetta, senza pensieri</h2>
+      <p>Raccontaci quando parti e dove devi andare: ti consigliamo la categoria giusta, ti diciamo subito quanto spendi — cauzione compresa — e alla consegna sei in strada in pochi minuti.</p>
+      <a class="pulsante" href="contatti.html">Prenota la tua auto</a>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Noleggio Auto Facile<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Autonoleggio a Termini Imerese, a due passi dalla stazione: citycar, auto familiari, furgoni e auto per cerimonie. Tariffe chiare, cauzione dichiarata prima e nessuna sorpresa alla riconsegna.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Stazione 2<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@noleggioautofacile-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:00 – 19:00</li>
+          <li>Domenica: su prenotazione</li>
+          <li>Ritiri fuori orario: su richiesta</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#breve">Noleggio breve termine</a></li>
+          <li><a href="servizi.html#lungo">Noleggio lungo termine</a></li>
+          <li><a href="servizi.html#furgoni">Furgoni per traslochi</a></li>
+          <li><a href="servizi.html#cerimonie">Noleggio cerimonie</a></li>
+          <li><a href="prezzi.html">Tariffe e prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Noleggio Auto Facile — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

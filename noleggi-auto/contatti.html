@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Noleggio Auto Facile | Termini Imerese, Via Stazione 2</title>
+<meta name="description" content="Contatti e prenotazioni di Noleggio Auto Facile: Via Stazione 2, Termini Imerese (PA), vicino alla stazione. Orari Lun–Sab 8:00–19:00, domenica su prenotazione.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5l1.7-5A2 2 0 0 1 6.6 9.1h10.8a2 2 0 0 1 1.9 1.4l1.7 5M3 15.5h18M3 15.5V18h2M21 15.5V18h-2"/><circle cx="7.4" cy="17.8" r="1.7"/><circle cx="16.6" cy="17.8" r="1.7"/><path d="M9.1 17.8h5.8"/></svg></span>
+      <span class="logo-testo">Noleggio Auto Facile<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota la tua auto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e prenotazioni</h1>
+    <p>Scrivici indicando date e tipo di auto: ti rispondiamo con disponibilità, prezzo finale e importo della cauzione, senza impegno.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Noleggio Auto Facile</strong><br>Via Stazione 2<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@noleggioautofacile-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Siamo a pochi passi dalla stazione ferroviaria di Termini Imerese: scendi dal treno e trovi l'auto pronta, oppure chiedi la consegna a domicilio.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Martedì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Mercoledì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Giovedì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Venerdì</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Sabato</span><strong>8:00 – 19:00</strong></li>
+          <li><span>Domenica</span><strong>Su prenotazione</strong></li>
+        </ul>
+        <p style="margin-top:10px">Ritiri e riconsegne fuori orario sono possibili su richiesta: organizzali con noi al momento della prenotazione.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione del noleggio">
+        <span class="pin">📍</span>
+        <strong>Via Stazione 2 — Termini Imerese</strong>
+        <p>A due passi dalla stazione ferroviaria, con parcheggio per la riconsegna davanti alla sede.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Richiedi disponibilità e prezzo</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo con disponibilità, prezzo finale e importo della cauzione.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Cosa ti serve?</label>
+        <select id="servizio" name="servizio">
+          <option>Noleggio breve termine</option>
+          <option>Noleggio lungo termine</option>
+          <option>Furgone per trasloco o lavoro</option>
+          <option>Auto per cerimonia</option>
+          <option>Consegna a domicilio o in stazione</option>
+          <option>Assicurazione e coperture</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Dicci le date di ritiro e riconsegna e, se lo sai, i km che prevedi di fare..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto con disponibilità e prezzo finale.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email del noleggio e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Noleggio Auto Facile<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Autonoleggio a Termini Imerese, a due passi dalla stazione: citycar, auto familiari, furgoni e auto per cerimonie. Tariffe chiare, cauzione dichiarata prima e nessuna sorpresa alla riconsegna.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Stazione 2<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@noleggioautofacile-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:00 – 19:00</li>
+          <li>Domenica: su prenotazione</li>
+          <li>Ritiri fuori orario: su richiesta</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#breve">Noleggio breve termine</a></li>
+          <li><a href="servizi.html#lungo">Noleggio lungo termine</a></li>
+          <li><a href="servizi.html#furgoni">Furgoni per traslochi</a></li>
+          <li><a href="servizi.html#cerimonie">Noleggio cerimonie</a></li>
+          <li><a href="prezzi.html">Tariffe e prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Noleggio Auto Facile — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
