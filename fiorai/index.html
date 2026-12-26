@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fiori &amp; Colori — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#b7791f;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiori &amp; Colori — Fioraio a Termini Imerese | Bouquet, matrimoni e consegna in giornata</title>
+<meta name="description" content="Fiori & Colori a Termini Imerese: bouquet e composizioni con fiori di stagione, allestimenti per matrimoni ed eventi, piante da interno e consegna a domicilio in giornata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Fiori &amp; Colori</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Fiori freschi per ogni emozione</h1>
-  <p>Composizioni floreali, bouquet e allestimenti per eventi, con consegna a domicilio.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Fiori &amp; Colori è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Bouquet e mazzi personalizzati</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Allestimenti per matrimoni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Piante da interno ed esterno</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Consegna a domicilio</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Abbonamento fiori freschi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><circle cx="12" cy="6.6" r="3.1"/><circle cx="17.2" cy="10.8" r="3.1"/><circle cx="15.2" cy="16.8" r="3.1"/><circle cx="8.8" cy="16.8" r="3.1"/><circle cx="6.8" cy="10.8" r="3.1"/><circle cx="12" cy="11.6" r="2.3" fill="#ffd9cf"/></svg>
+      </span>
+      <span class="logo-testo">Fiori &amp; Colori<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Ordina i tuoi fiori</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno luminoso del negozio Fiori e Colori pieno di fiori freschi di stagione">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 320 recensioni dei nostri clienti</span>
+      <h1>Fiori freschi, <em>emozioni vere</em></h1>
+      <p>Nel cuore di Termini Imerese componiamo bouquet e allestimenti con i fiori di stagione arrivati al mattino: per un regalo, un matrimonio o semplicemente per colorare la casa.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Ordina un bouquet</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Bouquet e mazzi personalizzati</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Allestimenti per matrimoni</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Piante da interno ed esterno</p></div>
-      <div class="tile"><div class="shape"></div><p>Consegna a domicilio</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-7-6.8-7-10.5C5 7 7.5 5 10 5c1 0 1.7.3 2 .8.3-.5 1-.8 2-.8 2.5 0 5 2 5 5.5 0 3.7-3 7-7 10.5z" transform="scale(.92) translate(1,0)"/><path d="M12 21v-8"/></svg></span>
+      <div>
+        <h3>Fiori di stagione</h3>
+        <p>Arrivano ogni mattina dai mercati floreali: scegliamo solo steli freschi, che durano di più in vaso.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Consegna in giornata</h3>
+        <p>Ordini entro le 12:00 e consegniamo nel pomeriggio a Termini Imerese e dintorni, con biglietto scritto a mano.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span>
+      <div>
+        <h3>Composizioni su misura</h3>
+        <p>Colori, fiori e budget li scegli tu: noi li trasformiamo in un bouquet che parla di te e di chi lo riceve.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dal singolo mazzo al grande evento, sempre fiori freschissimi</h2>
+      <p>Ogni composizione nasce al banco, al momento dell'ordine: niente bouquet pronti da giorni, solo fiori scelti e abbinati per l'occasione giusta.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/fiorista.jpg" alt="Fiorista che compone a mano un bouquet colorato in negozio">
+        <div class="scheda-corpo">
+          <h3>Bouquet e composizioni floreali</h3>
+          <p>Bouquet legati a mano, composizioni in spugna e in vaso per compleanni, anniversari e «pensieri» improvvisi: pronti anche in mezz'ora.</p>
+          <p class="prezzo-da">Bouquet di stagione <span>da 25€</span></p>
+          <a href="servizi.html#bouquet">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/matrimonio.jpg" alt="Allestimento floreale elegante per un matrimonio">
+        <div class="scheda-corpo">
+          <h3>Matrimoni ed eventi</h3>
+          <p>Bouquet da sposa, arco cerimonia, centrotavola e allestimento completo di chiesa e location, studiati con voi in un incontro dedicato.</p>
+          <p class="prezzo-da">Allestimento completo <span>da 350€</span></p>
+          <a href="servizi.html#matrimoni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cerimonie.jpg" alt="Corona di fiori bianchi per una cerimonia di ultimo saluto">
+        <div class="scheda-corpo">
+          <h3>Cerimonie e ultimo saluto</h3>
+          <p>Corone, cuscini e composizioni sobrie ed eleganti per accompagnare con delicatezza i momenti del ricordo, anche con consegna urgente.</p>
+          <p class="prezzo-da">Composizione <span>da 45€</span></p>
+          <a href="servizi.html#cerimonie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/abbonamenti.jpg" alt="Centrotavola floreale fresco su un tavolo di ristorante">
+        <div class="scheda-corpo">
+          <h3>Abbonamenti per attività</h3>
+          <p>Fiori freschi ogni settimana per uffici, negozi, hotel e ristoranti: composizioni cambiate e ritirate da noi, senza pensieri per voi.</p>
+          <p class="prezzo-da">Abbonamento mensile <span>da 60€</span></p>
+          <a href="servizi.html#abbonamenti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/piante.jpg" alt="Piante verdi da interno in vaso nel reparto piante del negozio">
+        <div class="scheda-corpo">
+          <h3>Piante da interno e da balcone</h3>
+          <p>Monstera, ficus, orchidee e piante fiorite da balcone, con consigli pratici per farle crescere rigogliose e il vaso giusto abbinato.</p>
+          <p class="prezzo-da">Piante in vaso <span>da 12€</span></p>
+          <a href="servizi.html#piante">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/consegna.jpg" alt="Consegna a domicilio di un bouquet di fiori freschi">
+        <div class="scheda-corpo">
+          <h3>Consegna a domicilio in giornata</h3>
+          <p>Un pensiero che arriva oggi stesso: consegniamo a Termini Imerese e nei paesi vicini, con foto di conferma alla consegna.</p>
+          <p class="prezzo-da">Consegna <span>da 5€</span> · gratuita sopra 40€</p>
+          <a href="servizi.html#consegna">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Una bottega di quartiere, con la cura di un atelier</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Da noi non trovi fiori «da catalogo»: ogni mattina scegliamo al mercato quello che la stagione offre di meglio e lo lavoriamo davanti a te. Ti consigliamo il fiore giusto per il messaggio che vuoi mandare, per la durata in vaso e per il tuo budget, senza mai forzarti la mano.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Solo fiori di stagione</strong> — più belli, più profumati e più duraturi, perché non hanno viaggiato per giorni.</span></li>
+        <li><span><strong>Biglietto scritto a mano</strong> — incluso in ogni consegna, con le tue parole copiate con cura.</span></li>
+        <li><span><strong>Consigli nel linguaggio dei fiori</strong> — ogni fiore dice qualcosa: ti aiutiamo a dire la cosa giusta.</span></li>
+        <li><span><strong>Prezzi chiari da subito</strong> — composizioni per ogni tasca, a partire da un piccolo pensiero da 10€.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>20+</strong><span>anni di bottega</span></div>
+        <div class="numero"><strong>350+</strong><span>eventi allestiti</span></div>
+        <div class="numero"><strong>4,9/5</strong><span>valutazione media</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/interno.jpg" alt="L'ingresso del negozio Fiori e Colori con vasi di fiori colorati">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Fiori &amp; Colori<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il negozio</span>
+      <h2>Colori e profumi che cambiano con le stagioni</h2>
+      <p>Tulipani in primavera, girasoli d'estate, dalie d'autunno e amaryllis d'inverno: entra a dare un'occhiata alle ultime creazioni.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/bouquet.jpg" alt="Bouquet estivo di rose e fiori misti appena composto">
+      <img src="img/matrimonio.jpg" alt="Allestimento floreale per un matrimonio">
+      <img src="img/piante.jpg" alt="Angolo delle piante verdi da interno">
+      <img src="img/lavoro.jpg" alt="Fiorista al lavoro mentre prepara un bouquet">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ha ricevuto i nostri fiori, torna a ordinarli</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per il nostro matrimonio hanno capito al volo lo stile che sognavo: bouquet di peonie bianche e allestimento da favola. A distanza di settimane ricevo ancora complimenti.»</p>
+        <footer>Valentina R.<small>Cefalù — Matrimonio</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Con l'abbonamento settimanale i tavoli del mio ristorante hanno sempre fiori freschi e di stagione. Puntuali, e cambiano stile ogni settimana: i clienti lo notano.»</p>
+        <footer>Salvatore G.<small>Termini Imerese — Abbonamento ristorante</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Abito fuori e ogni compleanno di mia madre ordino da loro: bouquet bellissimo, consegnato in giornata con la foto su WhatsApp. È come esserci.»</p>
+        <footer>Chiara M.<small>Caccamo — Consegna a domicilio</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Tutto quello che vuoi sapere prima di ordinare</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Che cosa significa il linguaggio dei fiori?</button>
+        <div class="faq-risposta"><p>Ogni fiore porta un messaggio: le rose rosse dicono amore, le peonie augurano felicità e prosperità, i girasoli trasmettono allegria, i gigli parlano di purezza e l'orchidea di eleganza e ammirazione. Dicci cosa vuoi comunicare e componiamo il bouquet con i fiori giusti: è il nostro modo di trasformare un regalo in un messaggio.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso ordinare la mattina e far consegnare nel pomeriggio?</button>
+        <div class="faq-risposta"><p>Sì: per le consegne in giornata a Termini Imerese accettiamo ordini fino alle 12:00. Per i paesi vicini — Trabia, Cerda, Caccamo, Cefalù — ti confermiamo subito tempi e costo. La consegna è gratuita per ordini sopra i 40€ in città.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto durano i fiori recisi e come li mantengo freschi?</button>
+        <div class="faq-risposta"><p>Con i fiori di stagione scelti al mattino, un bouquet dura in genere dai 5 ai 10 giorni. I segreti sono pochi: taglia gli steli in diagonale, cambia l'acqua ogni due giorni, tieni il vaso lontano da sole diretto e frutta matura. A ogni acquisto ti diamo anche la bustina di nutrimento e i consigli giusti per quel fiore.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Fate abbonamenti per ristoranti, hotel e uffici?</button>
+        <div class="faq-risposta"><p>Sì, è uno dei servizi più richiesti dalle attività locali: portiamo composizioni fresche a cadenza settimanale o bisettimanale, le sostituiamo e ritiriamo le precedenti. L'abbonamento si può sospendere o modificare in qualsiasi momento e la prima composizione di prova è scontata.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Hai un pensiero da far arrivare oggi?</h2>
+      <p>Raccontaci l'occasione e il budget: componiamo il bouquet giusto e, se vuoi, lo consegniamo noi in giornata con il tuo biglietto scritto a mano.</p>
+      <a class="pulsante" href="contatti.html">Ordina i tuoi fiori</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Fiori &amp; Colori<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Fioraio a Termini Imerese: bouquet e composizioni con fiori di stagione, matrimoni ed eventi, piante da interno e consegna a domicilio in giornata.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Piazza Duomo 3<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@fioriecolori-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:30 – 13:00 / 15:30 – 19:30</li>
+          <li>Domenica: 9:00 – 12:30</li>
+          <li>Consegne in giornata: ordini entro le 12:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#bouquet">Bouquet e composizioni</a></li>
+          <li><a href="servizi.html#matrimoni">Matrimoni ed eventi</a></li>
+          <li><a href="servizi.html#cerimonie">Cerimonie e ultimo saluto</a></li>
+          <li><a href="servizi.html#abbonamenti">Abbonamenti per attività</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Fiori &amp; Colori — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
