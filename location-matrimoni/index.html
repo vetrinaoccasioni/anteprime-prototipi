@@ -1,97 +1,306 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Villa Le Rose — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6a1b9a;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Villa Le Rose — Location per matrimoni ed eventi a Termini Imerese</title>
+<meta name="description" content="Villa Le Rose a Termini Imerese: location per matrimoni ed eventi con giardino, piscina e sala interna. Una sola festa al giorno, in esclusiva. Affitto location da 1.900€, menu da 75€ a persona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Villa Le Rose</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Il giorno più bello, nella cornice perfetta</h1>
-  <p>Location per matrimoni ed eventi con giardino, sala ricevimenti e catering interno.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Villa Le Rose è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Matrimoni e ricevimenti</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Eventi aziendali</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Battesimi e comunioni</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Allestimenti personalizzati</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Suite per gli sposi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 21c-4.8-3.1-8-6.6-8-10.4C4 7 6.2 5 8.7 5c1.4 0 2.6.7 3.3 1.7C12.7 5.7 13.9 5 15.3 5 17.8 5 20 7 20 10.6c0 3.8-3.2 7.3-8 10.4z"/></svg>
+      </span>
+      <span class="logo-testo">Villa Le Rose<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Verifica la tua data</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Il giardino formale di Villa Le Rose con il viale che conduce alla villa">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 210 coppie hanno festeggiato da noi</span>
+      <h1>Il vostro giorno, <em>in una villa tutta per voi</em></h1>
+      <p>Giardini curati, piscina, sala interna e una sola regola: una sola festa al giorno. Villa Le Rose, a pochi minuti da Termini Imerese, diventa la casa del vostro matrimonio, dall'aperitivo al taglio della torta sotto le stelle.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Verifica la tua data</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Matrimoni e ricevimenti</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Eventi aziendali</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Battesimi e comunioni</p></div>
-      <div class="tile"><div class="shape"></div><p>Allestimenti personalizzati</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.8-3.1-8-6.6-8-10.4C4 7 6.2 5 8.7 5c1.4 0 2.6.7 3.3 1.7C12.7 5.7 13.9 5 15.3 5 17.8 5 20 7 20 10.6c0 3.8-3.2 7.3-8 10.4z"/></svg></span>
+      <div>
+        <h3>Esclusiva vera</h3>
+        <p>Una sola festa al giorno: giardino, sala e piscina sono solo vostri, senza altri eventi in contemporanea.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/></svg></span>
+      <div>
+        <h3>Piano B sempre pronto</h3>
+        <p>Se il tempo cambia idea, la sala interna e il portico coperto accolgono cerimonia e ricevimento senza stress.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Fino a 180 ospiti</h3>
+        <p>Dal matrimonio intimo alla grande festa: spazi modulabili e coordinatrice dedicata per tutta la giornata.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello-decorazione">i nostri servizi</span>
+      <span class="occhiello">Cosa possiamo fare per voi</span>
+      <h2>Ogni momento della festa, curato in un unico luogo</h2>
+      <p>Dalla cerimonia nel giardino al pernottamento degli ospiti: costruiamo la giornata intorno a voi, con partner fidati e un'unica referente che segue tutto.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/matrimoni.jpg" alt="Sposi che passeggiano nel giardino della villa">
+        <div class="scheda-corpo">
+          <h3>Matrimoni completi</h3>
+          <p>La formula tutto incluso: location in esclusiva, cerimonia, banchetto, allestimenti e coordinamento dal primo sopralluogo al ballo finale.</p>
+          <p class="prezzo-da">Affitto location <span>da 1.900€</span></p>
+          <a href="servizi.html#matrimoni">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cerimonie.jpg" alt="Arco di fiori per la cerimonia civile nel giardino">
+        <div class="scheda-corpo">
+          <h3>Cerimonie civili in villa</h3>
+          <p>Il rito civile celebrato nel giardino, sotto l'arco di fiori, con la stessa emozione della chiesa e la comodità di non spostarsi mai.</p>
+          <p class="prezzo-da">Allestimento cerimonia <span>da 450€</span></p>
+          <a href="servizi.html#cerimonie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/banchetti.jpg" alt="Lungo tavolo da banchetto elegante allestito all'aperto">
+        <div class="scheda-corpo">
+          <h3>Ricevimenti e banchetti</h3>
+          <p>Cucina interna e menu costruiti con voi, dalla degustazione alla torta: tavoli imperiali sotto le luci o cena placée in sala.</p>
+          <p class="prezzo-da">Menu completo <span>da 75€</span> a persona</p>
+          <a href="servizi.html#banchetti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/eventi.jpg" alt="Festa privata elegante nel giardino della villa">
+        <div class="scheda-corpo">
+          <h3>Eventi privati e compleanni</h3>
+          <p>Diciottesimi, compleanni speciali, comunioni e feste aziendali: la villa si veste a tema e la piscina diventa scenografia.</p>
+          <p class="prezzo-da">Affitto per eventi <span>da 690€</span></p>
+          <a href="servizi.html#eventi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/bouquet.jpg" alt="Bouquet di rose rosa antico e dettagli floreali">
+        <div class="scheda-corpo">
+          <h3>Foto e fiori partner</h3>
+          <p>Fotografi e fioristi partner che conoscono ogni angolo della villa: bouquet, arco cerimonia e reportage completo della giornata.</p>
+          <p class="prezzo-da">Pacchetto fiori <span>da 590€</span></p>
+          <a href="servizi.html#servizi-extra">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/suite.jpg" alt="Suite degli sposi elegante e luminosa">
+        <div class="scheda-corpo">
+          <h3>Suite sposi e ospiti</h3>
+          <p>La suite per la prima notte e le camere per gli ospiti che vengono da lontano: nessuno deve rimettersi in viaggio dopo la festa.</p>
+          <p class="prezzo-da">Camera ospiti <span>da 70€</span> a notte</p>
+          <a href="servizi.html#suite">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Una villa, una festa, <span class="decorazione">la vostra</span></h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Molte location ospitano due o tre matrimoni nello stesso giorno. Noi abbiamo scelto l'opposto: un solo evento, seguito dalla mattina alla notte dalla stessa squadra. Voi arrivate da ospiti e ve ne andate da padroni di casa, senza mai incrociare un'altra festa.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Esclusiva totale</strong> — giardino, sala, piscina e suite riservati a voi per l'intera giornata.</span></li>
+        <li><span><strong>Cucina interna</strong> — niente catering improvvisati: menu degustati prima e piatti preparati sul momento.</span></li>
+        <li><span><strong>Coordinatrice dedicata</strong> — una sola referente per fornitori, tempi e imprevisti, dal sopralluogo al brindisi.</span></li>
+        <li><span><strong>Prezzi chiari «da»</strong> — preventivo scritto voce per voce, acconto del 30% e saldo a festa conclusa.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>210+</strong><span>matrimoni celebrati</span></div>
+        <div class="numero"><strong>180</strong><span>ospiti di capienza massima</span></div>
+        <div class="numero"><strong>12.000 m²</strong><span>di giardino e parco</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/piscina.jpg" alt="Ricevimento a bordo piscina nella villa">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Villa Le Rose<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">La villa</span>
+      <h2>Giardino, piscina e sale: venite a immaginarvi qui</h2>
+      <p>Ogni angolo è pensato per le foto e per stare bene: dal viale delle rose alla sala interna con vista sul parco.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Il viale e i giardini formali della villa">
+      <img src="img/banchetti.jpg" alt="Banchetto all'aperto al tramonto">
+      <img src="img/cerimonie.jpg" alt="Cerimonia sotto l'arco di fiori">
+      <img src="img/sala.jpg" alt="La sala interna allestita per un ricevimento">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Le coppie che si sono sposate qui raccontano</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Cerimonia in giardino e cena a bordo piscina: sembrava un film. La coordinatrice ha gestito tutto e noi ci siamo solo goduti la giornata.»</p>
+        <footer>Chiara e Marco<small>Termini Imerese — Matrimonio, giugno</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Il giorno prima davano pioggia e io ero nel panico: in un'ora hanno spostato tutto in sala, ed era bellissima lo stesso. Piano B vero, non parole.»</p>
+        <footer>Federica e Salvo<small>Cefalù — Matrimonio, settembre</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Abbiamo festeggiato i 50 anni di mia madre con 80 invitati: cena ottima, giardino illuminato da favola e ospiti che ancora ne parlano.»</p>
+        <footer>Lucia R.<small>Palermo — Compleanno speciale</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanti ospiti può accogliere la villa?</button>
+        <div class="faq-risposta"><p>Il giardino e la sala accolgono fino a 180 ospiti seduti per il banchetto, mentre per cerimonie e aperitivi in piedi arriviamo a circa 220 persone. Per i matrimoni più intimi allestiamo una zona riservata del parco, così anche 40 ospiti si sentono coccolati e mai «persi» negli spazi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">E se il giorno del matrimonio piove?</button>
+        <div class="faq-risposta"><p>È il nostro piano B, deciso insieme già alla firma del contratto: la sala interna e il portico coperto ospitano cerimonia e ricevimento con lo stesso allestimento previsto per il giardino. La decisione si prende con calma la mattina stessa, guardando le previsioni con la coordinatrice: voi dovete solo arrivare e sorridere.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto serve di acconto per bloccare la data?</button>
+        <div class="faq-risposta"><p>Per riservare la data in esclusiva chiediamo un acconto del 30% del preventivo concordato. Un secondo acconto del 40% è previsto un mese prima dell'evento e il saldo si versa a festa conclusa, dopo aver verificato insieme che tutto sia andato come promesso.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Possiamo portare i nostri fornitori (fotografo, DJ, fiorista)?</button>
+        <div class="faq-risposta"><p>Sì, i fornitori esterni sono i benvenuti: chiediamo solo di incontrarli prima per coordinare tempi e spazi. Se invece preferite affidarvi ai nostri partner — fotografi, fioristi, musicisti e pasticcerie che lavorano in villa da anni — li includiamo nel preventivo con un unico referente per tutto.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>La vostra data è ancora libera?</h2>
+      <p>Le date dei sabati primavera–autunno si esauriscono con largo anticipo: prenotate una visita guidata gratuita e venite a vedere la villa con i vostri occhi.</p>
+      <a class="pulsante" href="contatti.html">Prenota la visita guidata</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Villa Le Rose<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Location per matrimoni ed eventi a Termini Imerese: giardino, piscina, sala interna e suite sposi. Una sola festa al giorno, in esclusiva.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Contrada Rosamarina, Via delle Rose 120<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@villalerose-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Visite su appuntamento</li>
+          <li>Lunedì – Sabato: 10:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Eventi: secondo prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#matrimoni">Matrimoni completi</a></li>
+          <li><a href="servizi.html#cerimonie">Cerimonie civili in villa</a></li>
+          <li><a href="servizi.html#banchetti">Ricevimenti e banchetti</a></li>
+          <li><a href="servizi.html#eventi">Eventi privati</a></li>
+          <li><a href="prezzi.html">Pacchetti matrimonio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Villa Le Rose — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

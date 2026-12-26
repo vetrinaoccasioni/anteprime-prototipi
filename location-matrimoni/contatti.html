@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Villa Le Rose | Contrada Rosamarina, Termini Imerese</title>
+<meta name="description" content="Contatti e visite guidate di Villa Le Rose: Contrada Rosamarina, Via delle Rose 120, Termini Imerese (PA). Visite su appuntamento Lun–Sab 10:00–18:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 21c-4.8-3.1-8-6.6-8-10.4C4 7 6.2 5 8.7 5c1.4 0 2.6.7 3.3 1.7C12.7 5.7 13.9 5 15.3 5 17.8 5 20 7 20 10.6c0 3.8-3.2 7.3-8 10.4z"/></svg>
+      </span>
+      <span class="logo-testo">Villa Le Rose<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Verifica la tua data</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e visite guidate</h1>
+    <p>Raccontateci la festa che immaginate: vi rispondiamo con disponibilità della data e un primo preventivo di massima.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Villa Le Rose</strong><br>Contrada Rosamarina, Via delle Rose 120<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@villalerose-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">A dieci minuti dal centro di Termini Imerese e dall'uscita autostradale, con parcheggio interno per gli ospiti e accesso comodo anche per i fornitori.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Visite su appuntamento</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Martedì</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Mercoledì</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Giovedì</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Venerdì</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Sabato</span><strong>10:00 – 18:00</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Le visite sono solo su appuntamento, per dedicarvi tutto il tempo che serve: la villa si visita in circa un'ora, caffè nel roseto incluso.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione della villa">
+        <span class="pin">📍</span>
+        <strong>Contrada Rosamarina — Termini Imerese</strong>
+        <p>Nella campagna tra Termini Imerese e il mare, raggiungibile in dieci minuti dal centro e dall'autostrada.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Verifica la tua data</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per dirti se la data è libera e fissare la visita guidata.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Giulia Romano">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Che festa state organizzando?</label>
+        <select id="servizio" name="servizio">
+          <option>Matrimonio completo</option>
+          <option>Cerimonia civile in villa</option>
+          <option>Ricevimento / banchetto</option>
+          <option>Compleanno o evento privato</option>
+          <option>Comunione / cresima / laurea</option>
+          <option>Evento aziendale</option>
+          <option>Solo visita guidata della villa</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci la data che avete in mente, il numero indicativo di ospiti e il tipo di festa che sognate..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per la disponibilità della data e la visita guidata.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email della villa e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>La vostra data è ancora libera?</h2>
+      <p>Le date dei sabati primavera–autunno si esauriscono con largo anticipo: prenotate una visita guidata gratuita e venite a vedere la villa con i vostri occhi.</p>
+      <a class="pulsante" href="contatti.html">Prenota la visita guidata</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Villa Le Rose<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Location per matrimoni ed eventi a Termini Imerese: giardino, piscina, sala interna e suite sposi. Una sola festa al giorno, in esclusiva.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Contrada Rosamarina, Via delle Rose 120<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@villalerose-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Visite su appuntamento</li>
+          <li>Lunedì – Sabato: 10:00 – 18:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Eventi: secondo prenotazione</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#matrimoni">Matrimoni completi</a></li>
+          <li><a href="servizi.html#cerimonie">Cerimonie civili in villa</a></li>
+          <li><a href="servizi.html#banchetti">Ricevimenti e banchetti</a></li>
+          <li><a href="servizi.html#eventi">Eventi privati</a></li>
+          <li><a href="prezzi.html">Pacchetti matrimonio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Villa Le Rose — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
