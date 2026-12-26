@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sport Point — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#b7791f;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sport Point — Negozio di articoli sportivi a Termini Imerese | Corri, gioca, vivi lo sport</title>
+<meta name="description" content="Sport Point a Termini Imerese: running, calcio, fitness, outdoor, nuoto e ciclismo. Scarpe da corsa da 59€, divise per squadre e consigli di chi lo sport lo vive ogni giorno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Sport Point</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Pronto per la prossima sfida</h1>
-  <p>Abbigliamento e attrezzatura sportiva per ogni disciplina, con personale esperto.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Sport Point è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Running e fitness</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Calcio e sport di squadra</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Outdoor e trekking</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Bici e accessori</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Assistenza e manutenzione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M13.2 2 4.6 13.6h5.6L8.8 22l8.8-11.8h-5.7L13.2 2z"/></svg>
+      </span>
+      <span class="logo-testo">Sport Point<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Vieni a trovarci</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno luminoso del negozio Sport Point con reparti di articoli sportivi">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">⚡ Il negozio degli sportivi di Termini Imerese e dintorni</span>
+      <h1>Corri, gioca, <em>supera i tuoi limiti</em></h1>
+      <p>Sei reparti, un'unica passione: running, calcio, fitness, outdoor, nuoto e ciclismo. Attrezzatura giusta per ogni livello, consigli veri di chi lo sport lo pratica e prezzi onesti, sempre.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="servizi.html">Scopri i reparti</a>
+        <a class="pulsante pulsante-contorno" href="prezzi.html">Guarda i prezzi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Running e fitness</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Calcio e sport di squadra</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Outdoor e trekking</p></div>
-      <div class="tile"><div class="shape"></div><p>Bici e accessori</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+      <div>
+        <h3>Prova in negozio</h3>
+        <p>Scarpe e attrezzatura si provano con calma: corri sul tappeto, pedala sul rullo, senti la racchetta in mano prima di decidere.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5L21 6.5l-4 4"/><path d="M3 12.5v-1a5 5 0 0 1 5-5h13"/><path d="M7 21.5L3 17.5l4-4"/><path d="M21 11.5v1a5 5 0 0 1-5 5H3"/></svg></span>
+      <div>
+        <h3>Cambio taglia facile</h3>
+        <p>Taglia sbagliata? Entro 30 giorni cambi senza pensieri, con scontrino e articolo mai usato fuori casa.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M15.5 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+      <div>
+        <h3>Divise per squadre</h3>
+        <p>Completi personalizzati con nomi e numeri per le società del territorio, con convenzioni dedicate alle squadre locali.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI / REPARTI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri reparti</span>
+      <h2>Sei mondi di sport, un solo negozio</h2>
+      <p>Dal primo paio di scarpe da corsa alla bici per le salite del San Calogero: ogni reparto è seguito da chi quello sport lo fa davvero.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/running.jpg" alt="Parete di scarpe da running e trail esposte in negozio">
+        <div class="scheda-corpo">
+          <h3>Running e trail</h3>
+          <p>Scarpe da strada e da sterrato per ogni appoggio e ogni ritmo, con analisi della falcata in negozio e consigli su misura per i tuoi chilometri.</p>
+          <p class="prezzo-da">Scarpe running <span>da 59€</span></p>
+          <a href="servizi.html#running">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/calcio.jpg" alt="Reparto calcio con maglie, palloni e scarpini">
+        <div class="scheda-corpo">
+          <h3>Calcio e sport di squadra</h3>
+          <p>Scarpini per erba naturale e sintetica, palloni, parastinchi e completi da gara: tutto per il calcio, il calcetto, la pallavolo e il basket.</p>
+          <p class="prezzo-da">Completi squadra <span>da 19€</span></p>
+          <a href="servizi.html#calcio">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/fitness.jpg" alt="Abbigliamento fitness e abbigliamento tecnico in negozio">
+        <div class="scheda-corpo">
+          <h3>Fitness e palestra</h3>
+          <p>Abbigliamento tecnico traspirante, manubri, kettlebell, bande elastiche e tappetini: per allenarti in palestra o a casa, con costanza.</p>
+          <p class="prezzo-da">Completi fitness <span>da 24€</span></p>
+          <a href="servizi.html#fitness">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/outdoor.jpg" alt="Zaini da trekking colorati esposti nel reparto outdoor">
+        <div class="scheda-corpo">
+          <h3>Outdoor e trekking</h3>
+          <p>Zaini, scarponi, bastoncini e abbigliamento a strati per le escursioni sul Monte San Calogero, nelle Madonie e lungo la costa.</p>
+          <p class="prezzo-da">Zaini trekking <span>da 29€</span></p>
+          <a href="servizi.html#outdoor">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/nuoto.jpg" alt="Reparto nuoto con costumi, occhialini e accessori piscina">
+        <div class="scheda-corpo">
+          <h3>Nuoto e mare</h3>
+          <p>Costumi da gara e da allenamento, occhialini, cuffie e pinne per la piscina, più maschere e accessori per il mare di Termini e Cefalù.</p>
+          <p class="prezzo-da">Occhialini <span>da 9€</span></p>
+          <a href="servizi.html#nuoto">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/bici.jpg" alt="Reparto biciclette con bici da città, MTB e da corsa">
+        <div class="scheda-corpo">
+          <h3>Bici e ciclismo</h3>
+          <p>Bici da città, mountain bike e da corsa, caschi e accessori, con officina per tagliandi, riparazioni e messa a punto completa.</p>
+          <p class="prezzo-da">Bici da città <span>da 249€</span></p>
+          <a href="servizi.html#bici">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Consigli da sportivi, non da commessi</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Da Sport Point non trovi venditori improvvisati: trovi runner, calciatori, ciclisti ed escursionisti che provano in prima persona ciò che vendono. Ti diciamo cosa fa per te — e anche cosa non ti serve, quando non ti serve.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Scelta della scarpa guidata</strong> — appoggio del piede, peso, distanze e terreno: la scarpa giusta si sceglie così, non a occhio.</span></li>
+        <li><span><strong>Prezzi chiari «da» veri</strong> — il prezzo esposto è quello che paghi: niente sorprese alla cassa, mai.</span></li>
+        <li><span><strong>Assistenza dopo l'acquisto</strong> — regolazioni bici, consigli su manutenzione e usura: restiamo il tuo riferimento anche dopo.</span></li>
+        <li><span><strong>Vicini alle società locali</strong> — convenzioni per squadre e scuole calcio del territorio, con divise personalizzate.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>12+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>6</strong><span>reparti specializzati</span></div>
+        <div class="numero"><strong>40+</strong><span>squadre vestite da noi</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/prova.jpg" alt="Cliente che prova un paio di scarpe da running con l'aiuto dello staff">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Sport Point<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- CONSIGLIO VELOCE -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il consiglio del reparto running</span>
+      <h2>Come scegliere la tua prima scarpa da corsa</h2>
+      <p>Tre cose da guardare prima del colore: l'appoggio (neutro o pronatore), il terreno (asfalto o sterrato) e i chilometri che vuoi fare. In negozio provi più modelli sullo stesso piede, corri qualche metro e confronti le sensazioni: la scarpa giusta è quella che «sparisce» dal piede dopo pochi passi. Ricorda: mezzo numero in più del solito, perché correndo il piede si gonfia.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/interno.jpg" alt="Panoramica interna del negozio Sport Point">
+      <img src="img/running.jpg" alt="Scaffale di scarpe running">
+      <img src="img/bici.jpg" alt="Biciclette esposte nel reparto ciclismo">
+      <img src="img/outdoor.jpg" alt="Zaini da trekking nel reparto outdoor">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Gli sportivi del territorio si fidano di noi</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Dovevo preparare la salita al Monte San Calogero: zaino e scarponi scelti con calma, provati e ri-provati. Escursione fatta senza una vescica.»</p>
+        <footer>Salvatore G.<small>Termini Imerese — Outdoor e trekking</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Corro tre volte a settimana sul lungomare. Mi hanno analizzato l'appoggio e consigliato la scarpa giusta: spariti i dolori al ginocchio.»</p>
+        <footer>Marianna R.<small>Cefalù — Running</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Hanno vestito tutta la nostra squadra di calcetto, nomi e numeri compresi, in due settimane. Prezzo onesto e maglie bellissime.»</p>
+        <footer>Antonio P.<small>Trabia — Calcio e squadre</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Taglie, resi e divise: le risposte rapide</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Se sbaglio taglia, posso cambiare l'articolo?</button>
+        <div class="faq-risposta"><p>Sì: entro 30 giorni dall'acquisto, con scontrino e articolo mai usato all'esterno, il cambio taglia o modello è gratuito. Per le scarpe ti chiediamo di provarle in casa sul pavimento pulito: se non convincono, le cambiamo senza problemi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Fate divise personalizzate per le squadre?</button>
+        <div class="faq-risposta"><p>Sì, è uno dei nostri servizi più richiesti: completi da calcio, calcetto, basket e pallavolo con stampa di nome, numero e logo della società. Tempi medi di consegna 10–15 giorni lavorativi dall'approvazione della bozza grafica, che ti mostriamo sempre prima di stampare.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ci sono sconti per società sportive e scuole calcio?</button>
+        <div class="faq-risposta"><p>Sì: le società sportive del territorio hanno una convenzione dedicata con sconti su divise, palloni e attrezzatura da allenamento. Passa in negozio con i dati della società e attiviamo la convenzione in pochi minuti.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La bici si può far riparare da voi?</button>
+        <div class="faq-risposta"><p>Sì, abbiamo l'officina interna: tagliando completo, sostituzione camere d'aria e copertoni, regolazione cambio e freni. Per le riparazioni semplici cerchiamo di riconsegnare la bici in giornata; per i lavori più lunghi ti diciamo subito tempi e costi, prima di iniziare.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Passa a trovarci: la prossima sfida inizia da qui</h2>
+      <p>Siamo in Via Libertà 56 a Termini Imerese, aperti dal lunedì al sabato mattina e pomeriggio. Vieni a provare, toccare e confrontare: lo sport si sceglie dal vivo.</p>
+      <a class="pulsante" href="contatti.html">Dove siamo e orari</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Sport Point<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Negozio di articoli sportivi a Termini Imerese: running e trail, calcio e sport di squadra, fitness, outdoor, nuoto e ciclismo. Consigli da sportivi, prezzi chiari dal 2013.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Libertà 56<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@sportpoint-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Pomeriggio: 16:00 – 20:00</li>
+          <li>Domenica: chiuso</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reparti</h4>
+        <ul>
+          <li><a href="servizi.html#running">Running e trail</a></li>
+          <li><a href="servizi.html#calcio">Calcio e sport di squadra</a></li>
+          <li><a href="servizi.html#fitness">Fitness e palestra</a></li>
+          <li><a href="servizi.html#outdoor">Outdoor e trekking</a></li>
+          <li><a href="prezzi.html">Prezzi e offerte</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Sport Point — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
