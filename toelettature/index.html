@@ -1,97 +1,305 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Toelettatura Zampe Felici — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6d4c41;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toelettatura Zampe Felici — Toelettatura cani e gatti a Termini Imerese</title>
+<meta name="description" content="Toelettatura Zampe Felici a Termini Imerese: bagno, taglio, stripping, unghie e trattamenti delicati per cani e gatti. Prodotti delicati, tempi rapidi e solo su appuntamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Toelettatura Zampe Felici</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Belli, puliti e coccolati</h1>
-  <p>Bagno, taglio e cura del pelo per cani e gatti, con prodotti delicati e naturali.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Toelettatura Zampe Felici è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Bagno e asciugatura</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Taglio e tosatura</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pulizia orecchie e unghie</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Trattamenti pelo lungo</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Toelettatura gatti</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 13.4c2.9 0 5.6 2.2 5.6 4.6 0 1.6-1.2 2.6-2.9 2.6-1 0-1.7-.4-2.7-.4s-1.7.4-2.7.4c-1.7 0-2.9-1-2.9-2.6 0-2.4 2.7-4.6 5.6-4.6zM6.1 8.6c1 .3 1.5 1.7 1.1 3-.4 1.4-1.5 2.3-2.5 2-1-.3-1.5-1.7-1.1-3 .4-1.4 1.5-2.3 2.5-2zm11.8 0c1-.3 2.1.6 2.5 2 .4 1.3-.1 2.7-1.1 3-1 .3-2.1-.6-2.5-2-.4-1.3.1-2.7 1.1-3zM9.4 4.8c1.1.2 1.8 1.6 1.6 3-.2 1.5-1.2 2.6-2.3 2.4C7.6 10 6.9 8.6 7.1 7.1c.2-1.4 1.2-2.5 2.3-2.3zm5.2 0c1.1-.2 2.1.9 2.3 2.3.2 1.5-.5 2.9-1.6 3.1-1.1.2-2.1-.9-2.3-2.4-.2-1.4.5-2.8 1.6-3z"/></svg>
+      </span>
+      <span class="logo-testo">Toelettatura Zampe Felici<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un appuntamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Toelettatrice che fa il bagno a un golden retriever nella vasca professionale del salone">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 350 recensioni dei nostri clienti a quattro zampe</span>
+      <h1>Belli, profumati e <em>senza stress</em></h1>
+      <p>Bagno, taglio e coccole per cani e gatti a Termini Imerese: prodotti delicati sulla pelle, tempi rapidi per non stancare il tuo amico e un salone dove si entra scodinzolando.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota un appuntamento</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Bagno e asciugatura</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Taglio e tosatura</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Pulizia orecchie e unghie</p></div>
-      <div class="tile"><div class="shape"></div><p>Trattamenti pelo lungo</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1.1 4.5 2.6l1 1.5 1-1.5C14 6.1 15.5 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9z" transform="scale(0.92) translate(1,1)"/></svg></span>
+      <div>
+        <h3>Prodotti delicati</h3>
+        <p>Shampoo e balsami specifici per animali, a pH bilanciato e senza profumazioni aggressive: rispettano cute e pelo di ogni razza.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Tempi rapidi, zero attese</h3>
+        <p>Lavoriamo solo su appuntamento e un animale alla volta: niente gabbie d'attesa e niente ore di stress in salone.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5L20 20M8.5 15.5L20 4"/></svg></span>
+      <div>
+        <h3>Tagli su misura</h3>
+        <p>Dal taglio di razza alla tosatura pratica per l'estate: ascoltiamo le tue richieste e consigliamo ciò che sta meglio al tuo animale.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dal bagno al taglio completo, pensiamo a tutto noi</h2>
+      <p>Sei servizi per la cura completa di cani e gatti, svolti con calma, dolcezza e strumenti professionali sanificati a ogni utilizzo.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/bagno.jpg" alt="Cagnolino con la schiuma in testa durante il bagno">
+        <div class="scheda-corpo">
+          <h3>Bagno e asciugatura</h3>
+          <p>Bagno con shampoo delicato scelto per tipo di pelo e cute, risciacquo accurato e asciugatura completa con phon a bassa rumorosità.</p>
+          <p class="prezzo-da">Bagno cane piccolo <span>da 20€</span></p>
+          <a href="servizi.html#bagno">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/taglio.jpg" alt="Barboncino sul tavolo da toelettatura mentre la toelettatrice rifinisce il taglio a forbice">
+        <div class="scheda-corpo">
+          <h3>Taglio e tosatura</h3>
+          <p>Taglio a forbice per i mantelli più pregiati e tosatura a macchinetta per un risultato pratico e uniforme, sempre nel rispetto della razza.</p>
+          <p class="prezzo-da">Taglio completo <span>da 35€</span></p>
+          <a href="servizi.html#taglio">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/stripping.jpg" alt="Cane a pelo ruvido durante la spazzolatura e lo sfoltimento del mantello">
+        <div class="scheda-corpo">
+          <h3>Stripping e sfoltimento</h3>
+          <p>Per i mantelli a pelo ruvido e per chi perde pelo in casa: stripping a mano e sfoltimento del sottopelo senza rovinare la tessitura naturale.</p>
+          <p class="prezzo-da">Stripping <span>da 30€</span></p>
+          <a href="servizi.html#stripping">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/unghie.jpg" alt="Taglio delle unghie di un cane eseguito dalla toelettatrice">
+        <div class="scheda-corpo">
+          <h3>Taglio unghie e pulizia orecchie</h3>
+          <p>Il servizio veloce che si può fare anche da solo: unghie accorciate e limate in sicurezza e pulizia delicata delle orecchie.</p>
+          <p class="prezzo-da">Solo unghie <span>da 8€</span></p>
+          <a href="servizi.html#unghie">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/trattamenti.jpg" alt="Cane durante un bagno trattante in vasca professionale">
+        <div class="scheda-corpo">
+          <h3>Bagno medicato e trattamenti cute</h3>
+          <p>Bagni con prodotti specifici per cute sensibile, secca o con tendenza a irritarsi, e trattamenti idratanti e deodoranti per mantelli difficili.</p>
+          <p class="prezzo-da">Bagno medicato <span>da 28€</span></p>
+          <a href="servizi.html#trattamenti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cuccioli.jpg" alt="Cucciolo spazzolato con dolcezza sul tavolo alla sua prima toelettatura">
+        <div class="scheda-corpo">
+          <h3>Toelettatura cuccioli</h3>
+          <p>Prime esperienze brevi e positive per i cuccioli: conoscenza del salone, spazzolatura dolce e mini bagno, per crescere senza paura del toelettatore.</p>
+          <p class="prezzo-da">Prima toelettatura <span>da 18€</span></p>
+          <a href="servizi.html#cuccioli">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>La toelettatura che mette l'animale al primo posto</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un animale rilassato si lascia curare meglio e torna a casa più felice. Per questo ogni appuntamento è individuale, i tempi sono quelli giusti — mai di fretta, mai troppo lunghi — e ogni passaggio viene fatto con calma, premiando il tuo amico con coccole e piccoli snack quando se li merita.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Prodotti delicati e professionali</strong> — linee specifiche per animali, scelte in base a pelo, cute ed età.</span></li>
+        <li><span><strong>Un animale alla volta</strong> — appuntamenti individuali, senza attese in gabbia e senza confusione.</span></li>
+        <li><span><strong>Tempi rapidi e misurati</strong> — la maggior parte dei servizi si conclude in circa un'ora, per non stressare l'animale.</span></li>
+        <li><span><strong>Foto a fine lavoro</strong> — ti mandiamo la foto del risultato, così vedi subito quanto è bello il tuo amico.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>9+</strong><span>anni di esperienza</span></div>
+        <div class="numero"><strong>2.800</strong><span>amici a quattro zampe curati</span></div>
+        <div class="numero"><strong>60 min</strong><span>tempo medio di un servizio completo</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/salone.jpg" alt="Interno del salone Zampe Felici con le toelettatrici al lavoro sui tavoli professionali">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Toelettatura Zampe Felici<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il salone</span>
+      <h2>Un ambiente pulito, luminoso e a misura di zampa</h2>
+      <p>Vasca professionale, tavoli regolabili e angolo relax per i più timidi: vieni a vedere con i tuoi occhi.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/salone.jpg" alt="Interno luminoso del salone di toelettatura">
+      <img src="img/bagno.jpg" alt="Cagnolino con la schiuma durante il bagno">
+      <img src="img/gatto.jpg" alt="Gatto a pelo lungo spazzolato sul tavolo da toelettatura">
+      <img src="img/cuccioli.jpg" alt="Cucciolo alla sua prima spazzolatura">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Padroni felici, animali ancora di più</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Il mio barboncino Toby odiava farsi lavare: qui entra tranquillo e ne esce profumato e con un taglio bellissimo. In un'ora è tutto fatto.»</p>
+        <footer>Valentina R.<small>Termini Imerese — Taglio completo</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ho portato la mia gatta persiana per lo sfoltimento: pelo morbidissimo, zero nodi e lei rilassata dall'inizio alla fine. Non pensavo fosse possibile.»</p>
+        <footer>Marco D.<small>Cefalù — Sfoltimento gatto</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«La prima toelettatura del nostro cucciolo è stata una festa: visita breve, tante coccole e un mini bagno. Ora quando passiamo davanti tira lui verso la porta!»</p>
+        <footer>Giulia e Paolo S.<small>Trabia — Prima toelettatura cucciolo</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ogni quanto va fatta la toelettatura?</button>
+        <div class="faq-risposta"><p>Dipende da razza e tipo di pelo: per la maggior parte dei cani consigliamo un bagno ogni 4–6 settimane e il taglio ogni 6–8 settimane. I mantelli lunghi e ricci richiedono anche una spazzolatura a casa tra un appuntamento e l'altro: al primo incontro ti spieghiamo la routine giusta per il tuo animale.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quando può fare la prima toelettatura un cucciolo?</button>
+        <div class="faq-risposta"><p>Già dai 3–4 mesi, dopo il primo ciclo di vaccinazioni. La prima esperienza è volutamente breve e giocosa: conoscenza del salone, spazzolatura dolce, mini bagno e taglio delle unghie. Così il cucciolo impara che la toelettatura è un momento piacevole e da adulto sarà tranquillo a ogni appuntamento.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso restare presente durante il servizio?</button>
+        <div class="faq-risposta"><p>Per la maggior parte degli animali la presenza del padrone aumenta l'agitazione, perché cercano continuamente il suo sguardo. Per questo preferiamo lavorare in tranquillità e richiamarti appena finito: nella maggior parte dei casi bastano circa 60 minuti. Per i cuccioli alla prima esperienza, invece, la tua presenza è benvenuta.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Fate anche la toelettatura dei gatti?</button>
+        <div class="faq-risposta"><p>Sì: bagno, sfoltimento del sottopelo, rimozione dei nodi e taglio unghie, con orari dedicati in cui in salone non ci sono cani. Per i gatti non pratichiamo tosature complete se non per necessità di nodi o su indicazione del veterinario: il pelo del gatto ha funzioni importanti di termoregolazione.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronto a far splendere il tuo amico a quattro zampe?</h2>
+      <p>Prenota il suo appuntamento: bagno, taglio e tante coccole, in circa un'ora e senza stress. Lavoriamo solo su appuntamento, un animale alla volta.</p>
+      <a class="pulsante" href="contatti.html">Prenota un appuntamento</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Toelettatura Zampe Felici<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Toelettatura per cani e gatti a Termini Imerese: bagno, taglio, stripping e trattamenti delicati, solo su appuntamento e un animale alla volta.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Roma 156<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@zampefelici-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>e 15:30 – 19:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Solo su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#bagno">Bagno e asciugatura</a></li>
+          <li><a href="servizi.html#taglio">Taglio e tosatura</a></li>
+          <li><a href="servizi.html#stripping">Stripping e sfoltimento</a></li>
+          <li><a href="servizi.html#unghie">Taglio unghie e orecchie</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Toelettatura Zampe Felici — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
