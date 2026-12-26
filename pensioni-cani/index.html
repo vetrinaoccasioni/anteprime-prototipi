@@ -1,97 +1,304 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pensione per Cani Bau Park — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#6d4c41;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pensione per Cani Bau Park — Pensione e asilo per cani a Termini Imerese</title>
+<meta name="description" content="Bau Park a Termini Imerese: pensione per cani in campagna con grandi recinti erbosi, asilo diurno, passeggiate, alimentazione personalizzata e foto quotidiane ai proprietari. Inserimento graduale con mezza giornata di prova.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Pensione per Cani Bau Park</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Una vacanza anche per lui</h1>
-  <p>Pensione per cani con ampi spazi verdi, passeggiate quotidiane e tante coccole.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Pensione per Cani Bau Park è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Soggiorni brevi e lunghi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Asilo diurno</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Passeggiate quotidiane</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Foto e aggiornamenti ai proprietari</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Alimentazione personalizzata</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 13.2c-2.9 0-5.6 2.3-5.6 4.7 0 1.5 1.1 2.5 2.7 2.5 1 0 1.7-.4 2.9-.4s1.9.4 2.9.4c1.6 0 2.7-1 2.7-2.5 0-2.4-2.7-4.7-5.6-4.7zM6.2 8.6c-1-.3-2.1.7-2.4 2.1-.3 1.4.3 2.7 1.3 3 1 .3 2.1-.7 2.4-2.1.3-1.4-.3-2.7-1.3-3zm11.6 0c-1 .3-1.6 1.6-1.3 3 .3 1.4 1.4 2.4 2.4 2.1 1-.3 1.6-1.6 1.3-3-.3-1.4-1.4-2.4-2.4-2.1zM9.3 3.6c-1.1.1-1.9 1.4-1.8 2.9.1 1.5 1 2.6 2.1 2.5 1.1-.1 1.9-1.4 1.8-2.9-.1-1.5-1-2.6-2.1-2.5zm5.4 0c-1.1-.1-2 1-2.1 2.5-.1 1.5.7 2.8 1.8 2.9 1.1.1 2-1 2.1-2.5.1-1.5-.7-2.8-1.8-2.9z"/></svg>
+      </span>
+      <span class="logo-testo">Pensione per Cani Bau Park<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una prova</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Cani felici che giocano e corrono nel grande recinto erboso di Bau Park">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — le recensioni dei nostri amici a quattro zampe… e dei loro umani</span>
+      <h1>Una vacanza nel verde, <em>mentre tu sei in vacanza</em></h1>
+      <p>In campagna a Termini Imerese, tra grandi recinti erbosi, box accoglienti e coccole tutto il giorno: il tuo cane non «aspetta» il tuo ritorno, si gode le sue giornate. E tu lo segui ogni giorno con foto e video.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota la prova gratuita</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Soggiorni brevi e lunghi</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Asilo diurno</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Passeggiate quotidiane</p></div>
-      <div class="tile"><div class="shape"></div><p>Foto e aggiornamenti ai proprietari</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.5-9C.9 8.9 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4l1.7 2.6 1.7-2.6C14.5 6.1 15.9 5 17.9 5c3.5 0 5.2 3.9 3.6 7-2.5 4.4-9.5 9-9.5 9z" transform="scale(0.92) translate(1,0)"/></svg></span>
+      <div>
+        <h3>Inserimento graduale</h3>
+        <p>Si comincia con una mezza giornata di prova gratuita: il tuo cane conosce spazi, odori e nuovi amici senza stress.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.2-2h5.6L16 5"/></svg></span>
+      <div>
+        <h3>Foto e video ogni giorno</h3>
+        <p>Ogni giorno ti mandiamo foto e brevi video del tuo cane: lo vedi giocare, mangiare e riposare, come se fossi qui.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
+      <div>
+        <h3>Ritiro e consegna a casa</h3>
+        <p>Se non puoi accompagnarlo tu, passiamo noi a prenderlo e a riportarlo a casa, in tutta tranquillità e sicurezza.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto quello che serve al tuo cane, in un unico parco</h2>
+      <p>Dalla giornata in asilo alle lunghe vacanze estive: gruppi piccoli, divisi per taglia e carattere, e personale presente tutto il giorno.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/pensione.jpg" alt="Box accogliente e luminoso della pensione per cani">
+        <div class="scheda-corpo">
+          <h3>Pensione giornaliera e lunghi soggiorni</h3>
+          <p>Box ampi e accoglienti per la notte, tanto verde di giorno: la soluzione per weekend, ferie e soggiorni lunghi, con sconti dedicati.</p>
+          <p class="prezzo-da">Pensione <span>da 25€/giorno</span></p>
+          <a href="servizi.html#pensione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/asilo.jpg" alt="Gruppo di cani che socializza nell'area dell'asilo diurno">
+        <div class="scheda-corpo">
+          <h3>Asilo diurno</h3>
+          <p>Lo lasci la mattina e lo riprendi la sera: una giornata di gioco, socializzazione e riposini, invece di tante ore da solo in casa.</p>
+          <p class="prezzo-da">Giornata in asilo <span>da 15€</span></p>
+          <a href="servizi.html#asilo">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/gioco.jpg" alt="Cani che giocano insieme nel grande recinto erboso recintato">
+        <div class="scheda-corpo">
+          <h3>Passeggiate e gioco in aree recintate</h3>
+          <p>Grandi aree erbose recintate per correre e giocare in libertà e in sicurezza, più passeggiate quotidiane tra gli ulivi della campagna.</p>
+          <p class="prezzo-da">Incluso <span>in ogni soggiorno</span></p>
+          <a href="servizi.html#gioco">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/alimentazione.jpg" alt="Cane che mangia dalla sua ciotola con cibo personalizzato">
+        <div class="scheda-corpo">
+          <h3>Alimentazione personalizzata e farmaci</h3>
+          <p>Il suo cibo, ai suoi orari, nelle sue dosi: seguiamo la dieta abituale e somministriamo i farmaci secondo le indicazioni del veterinario.</p>
+          <p class="prezzo-da">Dieta personalizzata <span>inclusa</span></p>
+          <a href="servizi.html#alimentazione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/foto.jpg" alt="Operatrice di Bau Park che abbraccia un golden retriever felice">
+        <div class="scheda-corpo">
+          <h3>Foto e video quotidiani ai proprietari</h3>
+          <p>Ogni giorno ricevi foto e video del tuo cane: giochi, pasti, passeggiate e pisolini. La lontananza pesa meno, per entrambi.</p>
+          <p class="prezzo-da">Aggiornamenti quotidiani <span>inclusi</span></p>
+          <a href="servizi.html#foto">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/trasporto.jpg" alt="Cane felice con la testa fuori dal finestrino durante il trasporto">
+        <div class="scheda-corpo">
+          <h3>Ritiro e consegna a domicilio</h3>
+          <p>Passiamo a prendere il tuo cane a casa e te lo riportiamo a fine soggiorno, con trasportino sicuro e viaggio tranquillo.</p>
+          <p class="prezzo-da">Servizio trasporto <span>da 10€</span></p>
+          <a href="servizi.html#trasporto">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Non una gabbia: una seconda casa, con il prato</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Bau Park nasce in una campagna vera, in Contrada Barratina: niente cemento e file di gabbie, ma terra, erba, ombra degli alberi e box pensati per riposare bene. I cani stanno in gruppo solo se compatibili, e chi preferisce la tranquillità ha i suoi spazi dedicati.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Inserimento graduale</strong> — mezza giornata di prova gratuita prima di ogni primo soggiorno, per arrivare sereni.</span></li>
+        <li><span><strong>Libretto sanitario obbligatorio</strong> — vaccini in regola per tutti gli ospiti: la salute del gruppo viene prima di tutto.</span></li>
+        <li><span><strong>Gruppi per taglia e carattere</strong> — giochi e passeggiate con compagni adatti, mai mischiati a caso.</span></li>
+        <li><span><strong>Presenza costante</strong> — personale in struttura tutti i giorni dalle 8:00 alle 19:00 e reperibilità per i soggiorni lunghi.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>6.000 m²</strong><span>di verde recintato</span></div>
+        <div class="numero"><strong>850+</strong><span>ospiti felici ogni anno</span></div>
+        <div class="numero"><strong>9</strong><span>anni di attività</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/riposo.jpg" alt="Cane che riposa sereno nella sua cuccia accogliente a Bau Park">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Pensione per Cani Bau Park<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il parco</span>
+      <h2>Grandi spazi, code che scodinzolano</h2>
+      <p>Recinti erbosi, zone d'ombra, cucce comode e tanti compagni di gioco: guarda tu stesso dove passerà le giornate il tuo cane.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Cani che giocano nel grande recinto erboso">
+      <img src="img/gioco.jpg" alt="Ora di gioco in libertà nell'area recintata">
+      <img src="img/passeggiata.jpg" alt="Passeggiata di gruppo con più cani al guinzaglio">
+      <img src="img/riposo.jpg" alt="Momento di riposo in cuccia dopo il gioco">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Proprietari tranquilli, cani che tornano volentieri</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«La nostra cagnolina è anziana e prende farmaci due volte al giorno: a Bau Park hanno seguito tutto alla lettera e ogni sera avevamo le sue foto. È tornata a casa serena, come dopo una vacanza vera.»</p>
+        <footer>Rosaria G.<small>Termini Imerese — Pensione 12 giorni</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«L'asilo diurno ha cambiato le nostre giornate: prima distruggeva casa dalla noia, ora torna stanco e felice. La mezza giornata di prova ci ha convinti subito.»</p>
+        <footer>Salvatore M.<small>Caccamo — Asilo diurno</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Due cani grandi e pieni di energia: li hanno divisi per carattere nei giochi e ce li hanno riportati a casa loro. Nei video si vedeva che si stavano divertendo più di noi in ferie!»</p>
+        <footer>Elena e Marco T.<small>Trabia — Pensione e trasporto</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona l'inserimento del mio cane?</button>
+        <div class="faq-risposta"><p>Prima di ogni primo soggiorno fissiamo una mezza giornata di prova gratuita: il cane esplora il parco, conosce il personale e qualche compagno, e noi valutiamo come si ambienta. Solo se è sereno confermiamo la prenotazione: niente inserimenti «a freddo» il giorno della partenza.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Cosa devo portare da casa?</button>
+        <div class="faq-risposta"><p>Porta il libretto sanitario (obbligatorio, con i vaccini in regola), il suo cibo abituale in quantità sufficiente, eventuali farmaci con le istruzioni scritte e un oggetto con l'odore di casa — una copertina o un suo gioco — che lo aiuti a sentirsi al sicuro. Collare e guinzaglio restano a noi per le passeggiate.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il mio cane sta con gli altri o da solo?</button>
+        <div class="faq-risposta"><p>Dipende da lui: formiamo gruppi di gioco per taglia, età e carattere, sempre sorvegliati. I cani più timidi o anziani hanno aree tranquille e passeggiate individuali. La notte, invece, ogni ospite dorme nel proprio box: riposo vero, senza stress.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso venire a visitare la pensione prima di prenotare?</button>
+        <div class="faq-risposta"><p>Certo, ed è una cosa che consigliamo: le visite si fanno su appuntamento, tutti i giorni tra le 8:00 e le 19:00, così vedi i recinti, i box e conosci il personale. Molti proprietari prenotano la mezza giornata di prova proprio durante la visita.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Il tuo cane merita una vacanza felice quanto la tua</h2>
+      <p>Prenota la mezza giornata di prova gratuita: vieni a vedere il parco, conosciamoci e lasciamo che sia il tuo cane a dirti se si è trovato bene.</p>
+      <a class="pulsante" href="contatti.html">Prenota la prova gratuita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Pensione per Cani Bau Park<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Pensione e asilo diurno per cani in campagna a Termini Imerese: grandi recinti erbosi, box accoglienti, alimentazione personalizzata e foto quotidiane ai proprietari.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Contrada Barratina, Via dei Pini 4<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@baupark-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Tutti i giorni: 8:00 – 19:00</li>
+          <li>Visite alla struttura: su appuntamento</li>
+          <li>Consegne e ritiri: entro le 19:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pensione">Pensione e lunghi soggiorni</a></li>
+          <li><a href="servizi.html#asilo">Asilo diurno</a></li>
+          <li><a href="servizi.html#gioco">Passeggiate e gioco</a></li>
+          <li><a href="servizi.html#alimentazione">Alimentazione e farmaci</a></li>
+          <li><a href="prezzi.html">Tariffe e pacchetti</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Pensione per Cani Bau Park — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
