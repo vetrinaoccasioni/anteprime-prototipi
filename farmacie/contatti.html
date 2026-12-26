@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Farmacia San Lorenzo | Termini Imerese</title>
+<meta name="description" content="Contatti della Farmacia San Lorenzo: Via San Lorenzo 25, Termini Imerese (PA). Orari con turno e servizio di prenotazione farmaci.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="barra-demo"><strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così? <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span>
+      <span class="logo-testo">Farmacia San Lorenzo<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota un servizio</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti</h1>
+    <p>Passa in farmacia o scrivici: per controlli, prenotazioni e consigli non serve prendere appuntamenti complicati.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Farmacia San Lorenzo</strong><br>Via San Lorenzo 25<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@farmaciasanlorenzo-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">La farmacia è al piano terra con ingresso senza scalini e fermata dell'autobus a pochi metri: comoda anche per chi accompagna anziani e bambini.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Martedì</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Mercoledì</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Giovedì</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Venerdì</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Sabato</span><strong>8:30 – 13:00 / 16:00 – 19:30</strong></li>
+          <li><span>Domenica</span><strong>Secondo turno comunale</strong></li>
+        </ul>
+        <p style="margin-top:10px">Quando siamo di turno restiamo aperti con orario continuato e servizio notturno a chiamata tramite citofono. Fuori turno, in bacheca trovi sempre indicata la farmacia aperta più vicina.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione">
+        <span class="pin">📍</span>
+        <strong>Via San Lorenzo 25 — Termini Imerese</strong>
+        <p>Nel quartiere San Lorenzo, facilmente raggiungibile a piedi e con parcheggio nelle vie adiacenti.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Scrivici o prenota un servizio</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti rispondiamo entro un giorno lavorativo. Per le urgenze di terapia, ti consigliamo di passare direttamente in farmacia.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Misurazione pressione</option>
+          <option>Autoanalisi del sangue</option>
+          <option>Tampone rapido</option>
+          <option>Prenotazione farmaco</option>
+          <option>Consulenza dermocosmetica</option>
+          <option>Integratori e parafarmacia</option>
+          <option>Consegna a domicilio</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe cosa ti serve: un farmaco da ordinare, un controllo da fare, un dubbio su una terapia..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto dalla farmacia.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dell'attività e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Farmacia San Lorenzo<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Farmacia e parafarmacia a Termini Imerese: servizi di prevenzione, autoanalisi, dermocosmesi e prenotazione farmaci con consegna rapida, dal 1998.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via San Lorenzo 25<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@farmaciasanlorenzo-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 8:30 – 13:00 / 16:00 – 19:30</li>
+          <li>Domenica: secondo turno</li>
+          <li>Turni notturni e festivi in bacheca</li>
+          <li>Consegna a domicilio per chi è in difficoltà</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pressione">Misurazione della pressione</a></li>
+          <li><a href="servizi.html#autoanalisi">Autoanalisi del sangue</a></li>
+          <li><a href="servizi.html#tamponi">Tamponi rapidi</a></li>
+          <li><a href="servizi.html#prenotazione">Prenotazione farmaci</a></li>
+          <li><a href="prezzi.html">Prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Farmacia San Lorenzo — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
