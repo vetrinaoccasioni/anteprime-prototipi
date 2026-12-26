@@ -307,17 +307,6 @@ h3{font-size:1.3rem}
   .striscia-item + .striscia-item{border-left:none;border-top:1px solid var(--bordo)}
 }
 @media (max-width:760px){
-  .menu{
-    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
-    flex-direction:column;align-items:stretch;gap:0;padding:10px 5%;
-    border-bottom:1px solid var(--bordo);box-shadow:var(--ombra);
-  }
-  .menu.aperto{display:flex}
-  .menu li{border-bottom:1px solid var(--bordo)}
-  .menu li:last-child{border-bottom:none;padding:12px 0}
-  .menu a{display:block;padding:13px 4px}
-  .testata-interna{position:relative}
-  .menu-toggle{display:block}
   .due-colonne,.servizio-dettaglio,.griglia-contatti{grid-template-columns:1fr}
   .servizio-dettaglio:nth-child(even) .servizio-foto{order:0}
   .griglia-galleria{grid-template-columns:repeat(2,1fr)}
@@ -348,3 +337,18 @@ h3{font-size:1.3rem}
 }
 .box-5x1000 small{display:block;margin-top:16px;color:#eecdb2;font-size:.86rem}
 @media (max-width:760px){.box-5x1000{padding:38px 22px}}
+
+/* Menu sempre visibile (niente hamburger), come il sito principale */
+@media (max-width:1024px){
+  .menu-toggle{display:none}
+  .testata-interna{flex-wrap:wrap;justify-content:center}
+  .testata nav{width:100%}
+  .menu{
+    display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;
+    position:static;padding:6px 0 2px;background:transparent;border:none;box-shadow:none;
+  }
+  .menu li{border:none}
+  .menu a{display:inline-block;padding:7px 13px;border:1px solid var(--bordo);border-radius:999px;background:#fff;font-size:.9rem}
+  .menu a.attivo{background:var(--azzurro-chiaro);border-color:var(--oro)}
+  .menu a.pulsante{padding:8px 16px;border:none}
+}
