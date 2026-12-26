@@ -1,97 +1,281 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autosalone Motori — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#1565c0;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autosalone Motori — Auto nuove e usate garantite a Termini Imerese</title>
+<meta name="description" content="Autosalone Motori a Termini Imerese: auto usate garantite 12 mesi e controllate in 120 punti, auto nuove e km 0, finanziamenti da 99€/mese e permuta del tuo usato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Autosalone Motori</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
+<div class="barra-demo"><strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così? <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16"/><path d="M3 16h18v3h-2.2"/><path d="M3 19h2.2"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="16.5" cy="19" r="1.6"/><path d="M9.1 19h5.8"/></svg></span>
+      <span class="logo-testo">Autosalone Motori<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Auto in evidenza</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una prova</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<div class="hero" id="home">
-  <h1>L&#x27;auto giusta ti sta aspettando</h1>
-  <p>Auto nuove e usate garantite, finanziamenti su misura e permuta del tuo usato.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Salone luminoso di Autosalone Motori con auto in esposizione">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,8 su 5 — oltre 320 recensioni dei nostri clienti</span>
+      <h1>L'auto giusta, <em>garantita 12 mesi</em></h1>
+      <p>Usato controllato in 120 punti, nuove e km 0 in pronta consegna, finanziamenti su misura e la tua vecchia auto in permuta: a Termini Imerese compri l'auto senza pensieri.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="prezzi.html">Vedi le auto in evidenza</a>
+        <a class="pulsante pulsante-contorno" href="contatti.html">Prenota una prova</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div><h3>Garanzia 12 mesi inclusa</h3><p>Su ogni usato, senza costi aggiuntivi: motore, cambio e parti elettriche coperte per un anno intero.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div><h3>Controllo in 120 punti</h3><p>Meccanica, elettronica, carrozzeria e chilometraggio certificato: la scheda di controllo la vedi prima di firmare.</p></div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div><h3>Rate da 99€/mese</h3><p>Finanziamenti e leasing costruiti sul tuo budget, con esito rapido e prima rata differibile.</p></div>
+    </div>
+  </div>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Autosalone Motori è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Auto usate garantite</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Auto nuove e km 0</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Finanziamenti personalizzati</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Valutazione e permuta usato</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Consegna in tutta Italia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Dalla scelta alla consegna, ci pensiamo noi</h2>
+      <p>Non vendiamo solo auto: ti seguiamo nella scelta, nel finanziamento, nella permuta e nell'assistenza, con un unico interlocutore in salone.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/usate.jpg" alt="Fila di auto usate in esposizione nel piazzale dell'autosalone">
+        <div class="scheda-corpo">
+          <h3>Auto usate garantite 12 mesi</h3>
+          <p>Ogni usato viene controllato in 120 punti, tagliandato e sanificato prima della vendita: parti con 12 mesi di garanzia inclusi nel prezzo.</p>
+          <p class="prezzo-da">Usato garantito <span>da 5.900€</span></p>
+          <a href="servizi.html#usate">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/rossa.jpg" alt="Auto sportiva rossa in esposizione in salone">
+        <div class="scheda-corpo">
+          <h3>Auto nuove e km 0</h3>
+          <p>Le ultime novità e le km 0 in pronta consegna, già immatricolate e con garanzia ufficiale della casa: il nuovo, senza attese.</p>
+          <p class="prezzo-da">Nuova o km 0 <span>da 13.900€</span></p>
+          <a href="servizi.html#nuove">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/contratto.jpg" alt="Firma del contratto di finanziamento in autosalone">
+        <div class="scheda-corpo">
+          <h3>Finanziamenti e leasing su misura</h3>
+          <p>Rate costruite sul tuo budget, per privati e partite IVA: risposta rapida e possibilità di includere assicurazione e manutenzione.</p>
+          <p class="prezzo-da">Finanziamento <span>da 99€/mese</span></p>
+          <a href="servizi.html#finanziamenti">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/citycar.jpg" alt="Citycar pronta per la valutazione della permuta">
+        <div class="scheda-corpo">
+          <h3>Permuta del tuo usato</h3>
+          <p>Valutiamo la tua auto attuale con una perizia trasparente e la scaliamo dal prezzo della nuova: un solo passaggio, zero pensieri.</p>
+          <p class="prezzo-da">Valutazione permuta <span>gratuita</span></p>
+          <a href="servizi.html#permuta">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/officina.jpg" alt="Tecnico che controlla un'auto in officina con scheda di ispezione">
+        <div class="scheda-corpo">
+          <h3>Tagliando e assistenza post-vendita</h3>
+          <p>L'officina interna segue la tua auto anche dopo l'acquisto: tagliandi programmati, ricambi originali e auto sostitutiva su richiesta.</p>
+          <p class="prezzo-da">Tagliando completo <span>da 129€</span></p>
+          <a href="servizi.html#assistenza">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/chiavi.jpg" alt="Consegna delle chiavi al cliente al momento del ritiro dell'auto">
+        <div class="scheda-corpo">
+          <h3>Consegna e passaggio inclusi</h3>
+          <p>Passaggio di proprietà, bollo e messa su strada sono compresi: tu devi solo venire a ritirare le chiavi e partire.</p>
+          <p class="prezzo-da">Passaggio incluso <span>0€ di pratiche</span></p>
+          <a href="servizi.html#consegna">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Auto usate garantite</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Auto nuove e km 0</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Finanziamenti personalizzati</p></div>
-      <div class="tile"><div class="shape"></div><p>Valutazione e permuta usato</p></div>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>Comprare un'auto usata, senza brutte sorprese</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Un usato è un buon affare solo se sai esattamente cosa stai comprando. Per questo ogni vettura che entra nel nostro piazzale supera un controllo tecnico completo prima di essere messa in vendita, e la scheda con tutti gli esiti resta a tua disposizione.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Chilometraggio certificato</strong> — verifichiamo storico tagliandi e revisioni, e lo dichiariamo per iscritto sul contratto.</span></li>
+        <li><span><strong>Prova su strada sempre possibile</strong> — l'auto si sceglie guidandola: prenota la prova e prenditi il tuo tempo.</span></li>
+        <li><span><strong>Prezzo tutto compreso</strong> — passaggio, messa su strada e garanzia sono già nel prezzo esposto, senza voci a sorpresa.</span></li>
+        <li><span><strong>Assistenza interna</strong> — la nostra officina conosce la tua auto dal primo giorno e ti segue per tutta la sua vita.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>120</strong><span>punti controllati su ogni usato</span></div>
+        <div class="numero"><strong>1.400+</strong><span>auto vendute dal 2008</span></div>
+        <div class="numero"><strong>12 mesi</strong><span>di garanzia inclusa</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/prova.jpg" alt="Cliente alla guida durante una prova su strada">
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Il salone</span>
+      <h2>Vieni a vedere le auto dal vivo</h2>
+      <p>Salone coperto, piazzale esterno e officina interna: tutto in un'unica sede, in Via Nazionale 402.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Il salone coperto con le auto in esposizione">
+      <img src="img/usate.jpg" alt="La fila delle auto usate nel piazzale">
+      <img src="img/interni.jpg" alt="Dettaglio degli interni di un'auto in vendita">
+      <img src="img/chiavi.jpg" alt="La consegna delle chiavi a un cliente">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Autosalone Motori<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Chi ha comprato da noi, torna da noi</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ho preso un SUV usato per la famiglia: scheda di controllo completa, chilometraggio vero e dopo sei mesi un richiamo gratuito per un controllo. Mai visto un usato venduto così.»</p>
+        <footer>Salvatore R.<small>Termini Imerese — SUV usato garantito</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Mi hanno valutato la vecchia citycar in permuta più di quanto mi aspettassi e la rata della nuova è quella concordata, senza spese nascoste. Consigliati da mio fratello, ora li consiglio io.»</p>
+        <footer>Maria G.<small>Cefalù — Permuta e finanziamento</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Prima auto di mio figlio: ci hanno fatto provare tre modelli con calma, spiegato tutto e consegnato l'auto in tre giorni con passaggio incluso. Professionalità vera.»</p>
+        <footer>Giuseppe T.<small>Caccamo — Prima auto</small></footer>
+      </blockquote>
+    </div>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Permuta, finanziamento e garanzia: le risposte chiare</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Come funziona la permuta del mio usato?</button>
+        <div class="faq-risposta"><p>Porti la tua auto in salone (o ci mandi foto e dati per una prima stima): la periziamo su meccanica, carrozzeria e chilometraggio e ti consegniamo la valutazione per iscritto. Se accetti, il valore della permuta viene scalato dal prezzo dell'auto che acquisti e al passaggio pensiamo noi: non devi occuparti di vendere la vecchia auto né di trattare con sconosciuti.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso finanziare anche solo una parte dell'importo?</button>
+        <div class="faq-risposta"><p>Sì: puoi versare un anticipo libero — anche con la permuta come anticipo — e finanziare solo il resto, da 99€/mese in base a importo e durata. Costruiamo insieme rata, durata ed eventuale maxi rata finale, e puoi includere nel finanziamento assicurazione furto e incendio e pacchetto tagliandi. L'esito della pratica è rapido e senza impegno.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Cosa copre la garanzia di 12 mesi sugli usati?</button>
+        <div class="faq-risposta"><p>La garanzia inclusa copre motore, cambio, trasmissione e principali componenti elettrici per 12 mesi dalla consegna, con assistenza nella nostra officina. Prima della vendita ogni usato supera il controllo in 120 punti e viene consegnato tagliandato: la garanzia è la nostra firma su quel lavoro. Su richiesta è possibile estenderla fino a 24 mesi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Il passaggio di proprietà è davvero incluso?</button>
+        <div class="faq-risposta"><p>Sì: passaggio, pratiche di immatricolazione per le km 0 e messa su strada sono compresi nel prezzo esposto. Devi solo portarci i documenti necessari: alle volture, ai bolli e alle code agli sportelli pensiamo noi, e ti consegniamo l'auto pronta da guidare.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>La tua prossima auto ti aspetta in salone</h2>
+      <p>Passa a trovarci in Via Nazionale 402 o prenota una prova su strada: ti seguiamo dalla scelta alla consegna, con garanzia e pratiche incluse.</p>
+      <a class="pulsante" href="contatti.html">Prenota una prova su strada</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Autosalone Motori<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Autosalone a Termini Imerese: auto usate garantite 12 mesi e controllate in 120 punti, auto nuove e km 0, finanziamenti su misura e permuta del tuo usato.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Nazionale 402<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@autosalonemotori-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Sabato: 9:00 – 13:00</li>
+          <li>Lunedì – Sabato: 15:30 – 19:30</li>
+          <li>Domenica: chiuso</li>
+          <li>Prove su strada: su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#usate">Auto usate garantite</a></li>
+          <li><a href="servizi.html#nuove">Auto nuove e km 0</a></li>
+          <li><a href="servizi.html#finanziamenti">Finanziamenti e leasing</a></li>
+          <li><a href="servizi.html#permuta">Permuta del tuo usato</a></li>
+          <li><a href="prezzi.html">Auto in evidenza</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Autosalone Motori — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
