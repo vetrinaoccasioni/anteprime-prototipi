@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contatti — Studio Tecnico Progetto | Via Mazzini 39, Termini Imerese</title>
+<meta name="description" content="Contatti dello Studio Tecnico Progetto: Via Mazzini 39, Termini Imerese (PA). Orari Lun–Ven 9:00–13:00 e 15:30–18:30, ricevimento su appuntamento. Richiedi un preventivo gratuito online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
+</div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8.5L12 3l7 5.5V21"/><path d="M9.5 21v-6h5v6"/><path d="M9 11.5h.01M15 11.5h.01"/></svg></span>
+      <span class="logo-testo">Studio Tecnico Progetto<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html" class="attivo">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Richiedi un preventivo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section class="intestazione-pagina">
+  <div class="contenitore">
+    <h1>Contatti e appuntamenti</h1>
+    <p>Passa in studio o scrivici dal modulo: il primo colloquio e il preventivo sono gratuiti e senza impegno.</p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore griglia-contatti">
+    <div class="rivela">
+      <div class="scheda-info">
+        <h3>Dove siamo</h3>
+        <p><strong>Studio Tecnico Progetto</strong><br>Via Mazzini 39<br>90018 Termini Imerese (PA)</p>
+        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@studiotecnicoprogetto-esempio.it">Scrivici</a></p>
+        <p style="margin-top:10px">Lo studio riceve su appuntamento, per dedicare a ogni pratica il tempo che merita: i sopralluoghi presso gli immobili dei clienti si fissano in tutta la provincia di Palermo.</p>
+      </div>
+      <div class="scheda-info">
+        <h3>Orari di apertura</h3>
+        <ul>
+          <li><span>Lunedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Martedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Mercoledì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Giovedì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Venerdì</span><strong>9:00 – 13:00 · 15:30 – 18:30</strong></li>
+          <li><span>Sabato</span><strong>Chiuso</strong></li>
+          <li><span>Domenica</span><strong>Chiuso</strong></li>
+        </ul>
+        <p style="margin-top:10px">Ricevimento in studio su appuntamento: contattaci per fissare giorno e ora, anche per un semplice primo colloquio conoscitivo gratuito.</p>
+      </div>
+      <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione dello studio">
+        <span class="pin">📍</span>
+        <strong>Via Mazzini 39 — Termini Imerese</strong>
+        <p>In pieno centro, a pochi minuti a piedi dal Comune e dagli uffici tecnici.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
+      </div>
+    </div>
+    <div class="rivela">
+      <form class="modulo" id="modulo-contatti" action="#" method="post">
+        <h2 style="font-size:1.5rem;margin-bottom:6px">Richiedi un appuntamento</h2>
+        <p style="color:var(--testo-soft)">Compila il modulo: ti ricontattiamo entro un giorno lavorativo per fissare il primo colloquio gratuito, in studio o presso il tuo immobile.</p>
+        <label for="nome">Nome e cognome *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Es. Maria Rossi">
+        <label for="telefono">Telefono *</label>
+        <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Il numero a cui possiamo richiamarti">
+        <label for="servizio">Per cosa ci contatti?</label>
+        <select id="servizio" name="servizio">
+          <option>Pratiche edilizie CILA/SCIA e permessi</option>
+          <option>Progettazione e ristrutturazioni</option>
+          <option>Certificazione energetica APE</option>
+          <option>Pratiche catastali e successioni</option>
+          <option>Direzione lavori e sicurezza cantieri</option>
+          <option>Perizie e stime immobiliari</option>
+          <option>Altro</option>
+        </select>
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" placeholder="Raccontaci in due righe cosa devi fare: ristrutturare, vendere, regolarizzare..."></textarea>
+        <button type="submit" class="pulsante pulsante-azzurro">Invia la richiesta</button>
+        <div class="messaggio-ok" id="messaggio-ok">Grazie! La tua richiesta è stata registrata: ti ricontatteremo al più presto per fissare l'appuntamento.</div>
+        <p class="nota-modulo">Modulo dimostrativo del prototipo: in questa versione di esempio l'invio non trasmette dati reali. Nel sito definitivo il modulo arriva direttamente all'email dello studio e, su richiesta, anche su WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Tecnico Progetto<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio tecnico a Termini Imerese: pratiche edilizie, progettazione e ristrutturazioni, certificazioni energetiche, catasto, direzione lavori e perizie. Un unico referente, dall'idea alla consegna.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Mazzini 39<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@studiotecnicoprogetto-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 13:00 / 15:30 – 18:30</li>
+          <li>Sabato e Domenica: chiuso</li>
+          <li>Ricevimento su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pratiche">Pratiche edilizie CILA/SCIA</a></li>
+          <li><a href="servizi.html#progettazione">Progettazione e ristrutturazioni</a></li>
+          <li><a href="servizi.html#ape">Certificazioni energetiche APE</a></li>
+          <li><a href="servizi.html#catasto">Pratiche catastali</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Tecnico Progetto — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

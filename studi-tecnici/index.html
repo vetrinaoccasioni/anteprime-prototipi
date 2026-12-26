@@ -1,97 +1,299 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Tecnico Progetto — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#2e7d32;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Tecnico Progetto — Geometra e progettazione a Termini Imerese | Pratiche edilizie, APE, catasto</title>
+<meta name="description" content="Studio Tecnico Progetto a Termini Imerese: pratiche edilizie CILA e SCIA, progettazione e ristrutturazioni, certificazioni energetiche APE, pratiche catastali, direzione lavori e perizie. Primo colloquio e preventivo gratuiti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Studio Tecnico Progetto</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Dall&#x27;idea al cantiere, senza stress</h1>
-  <p>Progettazione, pratiche edilizie e direzione lavori per privati e aziende.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Studio Tecnico Progetto è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Progettazione edilizia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Pratiche e permessi</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Direzione lavori</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Certificazioni energetiche</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ristrutturazioni chiavi in mano</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8.5L12 3l7 5.5V21"/><path d="M9.5 21v-6h5v6"/><path d="M9 11.5h.01M15 11.5h.01"/></svg></span>
+      <span class="logo-testo">Studio Tecnico Progetto<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Richiedi un preventivo gratuito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Tecnico al lavoro sulle planimetrie di un progetto edilizio">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 210 recensioni dei nostri clienti</span>
+      <h1>Dall'idea alla consegna, <em>un unico referente tecnico</em></h1>
+      <p>Pratiche edilizie, progettazione, catasto ed energia: seguiamo il tuo progetto in Comune, in cantiere e in Conservatoria, senza farti rincorrere uffici e scadenze. Primo colloquio e preventivo sempre gratuiti.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Progettazione edilizia</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Pratiche e permessi</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Direzione lavori</p></div>
-      <div class="tile"><div class="shape"></div><p>Certificazioni energetiche</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Pratiche senza pensieri</h3>
+        <p>CILA, SCIA e permessi: prepariamo, protocolliamo e seguiamo la pratica fino all'esito, tenendoti aggiornato passo passo.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Tempi chiari e rispettati</h3>
+        <p>All'inizio ti diciamo quanto dura ogni fase e quanto costa: niente attese infinite e niente costi che spuntano a metà strada.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.85"/></svg></span>
+      <div>
+        <h3>Un unico referente</h3>
+        <p>Parli sempre con la stessa persona, che conosce la tua pratica dall'inizio alla fine: in studio, al telefono e in cantiere.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutto quello che serve alla tua casa, in un unico studio</h2>
+      <p>Dal rilievo alla pratica comunale, dal progetto alla direzione dei lavori: sei servizi tecnici coordinati da un solo professionista.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/planimetrie.jpg" alt="Planimetrie e documenti tecnici sul tavolo dello studio">
+        <div class="scheda-corpo">
+          <h3>Pratiche edilizie CILA/SCIA</h3>
+          <p>CILA, SCIA e permessi di costruire per ristrutturazioni, manutenzioni straordinarie e nuove opere: pratica completa, dall'istruttoria alla fine lavori.</p>
+          <p class="prezzo-da">Pratica CILA <span>da 490€</span></p>
+          <a href="servizi.html#pratiche">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cad.jpg" alt="Progettazione tecnica al computer con software CAD">
+        <div class="scheda-corpo">
+          <h3>Progettazione e ristrutturazioni</h3>
+          <p>Progetti su misura per ristrutturare casa o costruire ex novo: rilievo, disegni CAD, computo metrico e capitolato, per sapere prima quanto spenderai.</p>
+          <p class="prezzo-da">Studio di fattibilità <span>da 250€</span></p>
+          <a href="servizi.html#progettazione">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/fotovoltaico.jpg" alt="Casa con pannelli fotovoltaici sul tetto e buona classe energetica">
+        <div class="scheda-corpo">
+          <h3>Certificazioni energetiche APE</h3>
+          <p>Attestato di Prestazione Energetica redatto da tecnico abilitato, con sopralluogo e registrazione regionale: indispensabile per vendere, affittare o ristrutturare.</p>
+          <p class="prezzo-da">APE completo <span>da 120€</span></p>
+          <a href="servizi.html#ape">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/rilievo2.jpg" alt="Rilievo topografico con strumento di misura sul terreno">
+        <div class="scheda-corpo">
+          <h3>Pratiche catastali e successioni</h3>
+          <p>Planimetrie, variazioni DOCFA, accatastamenti, tipi mappali e volture per successioni: documenti in regola per vendere o ereditare senza intoppi.</p>
+          <p class="prezzo-da">Planimetria catastale <span>da 90€</span></p>
+          <a href="servizi.html#catasto">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/cantiere.jpg" alt="Tecnico con caschetto di protezione durante un sopralluogo in cantiere">
+        <div class="scheda-corpo">
+          <h3>Direzione lavori e sicurezza</h3>
+          <p>Direzione tecnica del cantiere e coordinamento della sicurezza: controlli programmati, stati di avanzamento e verbali, fino al collaudo finale.</p>
+          <p class="prezzo-da">Direzione lavori <span>da 490€</span></p>
+          <a href="servizi.html#direzione-lavori">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/interno.jpg" alt="Interno moderno di un immobile ristrutturato da valutare">
+        <div class="scheda-corpo">
+          <h3>Perizie e stime immobiliari</h3>
+          <p>Perizie giurate e stime di mercato per compravendite, divisioni ereditarie, mutui e contenziosi: il valore reale del tuo immobile, documentato.</p>
+          <p class="prezzo-da">Perizia di stima <span>da 250€</span></p>
+          <a href="servizi.html#perizie">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>La precisione di un tecnico, la chiarezza di un amico</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Costruire o ristrutturare casa è una delle spese più importanti della vita: merita un professionista che ti spieghi tutto in parole semplici e che risponda di ogni fase. Da noi non sei un numero di pratica: conosci chi ti segue e sai sempre a che punto sei.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Un unico referente</strong> — dall'idea alla consegna, in Comune, al Catasto e in cantiere ci andiamo noi.</span></li>
+        <li><span><strong>Preventivo scritto e gratuito</strong> — costi e tempi dichiarati prima di iniziare, senza sorprese.</span></li>
+        <li><span><strong>Aggiornamenti costanti</strong> — a ogni passaggio della pratica ricevi una telefonata o un messaggio con lo stato di avanzamento.</span></li>
+        <li><span><strong>Conoscenza del territorio</strong> — lavoriamo da anni con gli uffici tecnici di Termini Imerese e dei comuni vicini.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>20+</strong><span>anni di attività</span></div>
+        <div class="numero"><strong>850+</strong><span>pratiche completate</span></div>
+        <div class="numero"><strong>98%</strong><span>clienti soddisfatti</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/sopralluogo.jpg" alt="Tecnico con caschetto che guarda un edificio in costruzione durante un sopralluogo">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Studio Tecnico Progetto<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Sul campo</span>
+      <h2>Dal tavolo da disegno al cantiere</h2>
+      <p>Rilievi, progetti, sopralluoghi e case finite: uno sguardo al nostro lavoro quotidiano.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Planimetrie di progetto sul tavolo dello studio">
+      <img src="img/rilievo2.jpg" alt="Rilievo topografico con strumento di misura">
+      <img src="img/cantiere.jpg" alt="Sopralluogo tecnico in cantiere">
+      <img src="img/interno.jpg" alt="Interno di una casa ristrutturata">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>Clienti che ci hanno affidato casa loro</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Dovevamo ristrutturare il bagno e spostare un tramezzo: CILA presentata in una settimana e lavori seguiti fino alla fine. Non abbiamo dovuto pensare a niente.»</p>
+        <footer>Rosa G.<small>Termini Imerese — Pratica CILA e direzione lavori</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Per vendere casa di mia madre servivano planimetria conforme e APE: in dieci giorni era tutto a posto e il notaio non ha sollevato un'obiezione.»</p>
+        <footer>Salvatore M.<small>Cefalù — Catasto e certificazione energetica</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ristrutturazione completa del nostro appartamento: progetto chiaro, computo rispettato e cantiere seguito settimana per settimana. Il risultato è oltre le aspettative.»</p>
+        <footer>Elena e Marco T.<small>Trabia — Progettazione e ristrutturazione</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto tempo ci vuole per una pratica in Comune?</button>
+        <div class="faq-risposta"><p>Dipende dal tipo di intervento. La CILA si presenta e i lavori possono iniziare subito dopo il protocollo; per la SCIA bisogna in genere attendere 30 giorni salvo richieste di integrazione; il permesso di costruire ha tempi più lunghi, indicativamente 60–90 giorni. Al primo colloquio ti diamo una previsione realistica per il tuo caso specifico e ti aggiorniamo a ogni passaggio.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quali documenti servono per iniziare una pratica edilizia?</button>
+        <div class="faq-risposta"><p>In genere servono: documento d'identità e codice fiscale del proprietario, atto di provenienza dell'immobile (rogito o successione), planimetria catastale e visura. Se manca qualcosa, lo recuperiamo noi in Catasto o in Comune: al primo incontro ti consegniamo la lista precisa per la tua pratica, senza giri a vuoto.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">L'APE è obbligatorio per vendere o affittare casa?</button>
+        <div class="faq-risposta"><p>Sì: l'Attestato di Prestazione Energetica è obbligatorio per compravendite e locazioni e va già indicato negli annunci. Ha validità di 10 anni, salvo ristrutturazioni importanti che modificano le prestazioni energetiche dell'edificio. Lo redigiamo con sopralluogo e registrazione nel catasto energetico regionale.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La planimetria catastale non corrisponde alla casa vera: cosa succede?</button>
+        <div class="faq-risposta"><p>È una situazione frequente e va sistemata prima di vendere o ristrutturare: il notaio richiede la conformità tra stato di fatto e planimetria depositata. Con una variazione DOCFA aggiorniamo la scheda catastale; se le differenze derivano da lavori mai dichiarati, valutiamo insieme la pratica edilizia in sanatoria più adatta.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Hai un progetto in testa? Parliamone senza impegno</h2>
+      <p>Il primo colloquio e il preventivo sono gratuiti: raccontaci cosa vuoi fare e ti diciamo subito se si può fare, in quanto tempo e quanto costa.</p>
+      <a class="pulsante" href="contatti.html">Richiedi un preventivo gratuito</a>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Tecnico Progetto<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio tecnico a Termini Imerese: pratiche edilizie, progettazione e ristrutturazioni, certificazioni energetiche, catasto, direzione lavori e perizie. Un unico referente, dall'idea alla consegna.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Mazzini 39<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@studiotecnicoprogetto-esempio.it">Scrivici</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 13:00 / 15:30 – 18:30</li>
+          <li>Sabato e Domenica: chiuso</li>
+          <li>Ricevimento su appuntamento</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#pratiche">Pratiche edilizie CILA/SCIA</a></li>
+          <li><a href="servizi.html#progettazione">Progettazione e ristrutturazioni</a></li>
+          <li><a href="servizi.html#ape">Certificazioni energetiche APE</a></li>
+          <li><a href="servizi.html#catasto">Pratiche catastali</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Tecnico Progetto — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
