@@ -1,97 +1,305 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Dentistico Sorriso — Prototipo dimostrativo</title>
-<style>
-:root{--accent:#0e7c7b;--navy:#10243e;--ink:#1d2733;--bg:#f7f8fa;--card:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{text-decoration:none}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#f3e3b3;font-size:14px;text-align:center;padding:8px 12px}
-.topbar a{color:#ffd873;font-weight:bold;text-decoration:underline}
-header{margin-top:52px;background:#fff;border-bottom:3px solid var(--accent);padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:var(--navy)}
-.logo span{color:var(--accent)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:var(--navy);font-size:16px}
-nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;text-align:center;padding:64px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;max-width:640px;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin:4px}
-.btn.light{background:#fff;color:var(--navy)}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h2{color:var(--navy);font-size:28px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid #e2e6ec;border-top:4px solid var(--accent);border-radius:10px;padding:18px}
-.card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{height:150px;border-radius:12px;background:linear-gradient(150deg,var(--accent),var(--navy));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;gap:10px}
-.shape{width:44px;height:44px;border:3px solid #fff;border-radius:50%}
-.shape.sq{border-radius:8px}
-.shape.dm{transform:rotate(45deg);border-radius:8px}
-.tile p{font-size:15px}
-.contact{text-align:center}
-footer{background:var(--navy);color:#cfd8e3;text-align:center;padding:22px 16px;font-size:14px;margin-top:20px}
-footer a{color:#ffd873}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center;text-align:center}nav{justify-content:center}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Dentistico Sorriso — Dentista a Termini Imerese | Il tuo sorriso, la nostra missione</title>
+<meta name="description" content="Studio Dentistico Sorriso a Termini Imerese: implantologia, ortodonzia invisibile, igiene e sbiancamento, protesi ed estetica del sorriso. Prima visita con check-up completo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Prototipo dimostrativo realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così per la tua attività? <a href="https://gianlucabisesisocialmediamanager.space">Sito vetrina 99€: scopri come</a></div>
-<header>
-  <div class="logo">Studio Dentistico Sorriso</div>
-  <nav>
-    <a href="#home">Home</a><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#galleria">Galleria</a><a href="#contatti">Contatti</a>
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h1>Un sorriso sano è un sorriso felice</h1>
-  <p>Odontoiatria moderna e indolore per tutta la famiglia, prima visita con controllo completo.</p>
-  <a class="btn" href="#contatti">Prenota / Contattaci</a>
-  <a class="btn light" href="#servizi">Scopri i servizi</a>
+
+<div class="barra-demo">
+  <strong>Prototipo dimostrativo</strong> realizzato da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong> — vuoi un sito così?
+  <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Sito vetrina a soli 99€ per sempre</a>
 </div>
-<section id="chi-siamo">
-  <h2>Chi siamo</h2>
-  <p style="text-align:center;max-width:720px;margin:0 auto">Studio Dentistico Sorriso è un'attività di esempio creata per mostrare come potrebbe essere il tuo sito: una pagina elegante, chiara e pensata per trasformare i visitatori in clienti. Qui andrebbero la tua storia, le tue foto e le recensioni dei tuoi clienti veri.</p>
-</section>
-<section id="servizi">
-  <h2>I nostri servizi</h2>
-  <div class="grid">
-      <div class="card"><h3>Igiene e prevenzione</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Implantologia</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Ortodonzia invisibile</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Sbiancamento dentale</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
-      <div class="card"><h3>Odontoiatria pediatrica</h3><p>Servizio professionale curato dal nostro staff, con la qualità che i nostri clienti ci riconoscono.</p></div>
+
+<header class="testata">
+  <div class="contenitore testata-interna">
+    <a class="logo" href="index.html">
+      <span class="logo-marchio" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 3.2c-1.9 0-2.4-1.1-4.4-1.1C4.2 2.1 3 5.1 3 8.1c0 4.9 1.9 5.9 2.4 8.9.3 1.9 1 3.9 2.4 3.9 1.8 0 1.7-2.9 4.2-2.9s2.4 2.9 4.2 2.9c1.4 0 2.1-2 2.4-3.9.5-3 2.4-4 2.4-8.9 0-3-1.2-6-4.6-6-2 0-2.5 1.1-4.4 1.1z"/></svg>
+      </span>
+      <span class="logo-testo">Studio Dentistico Sorriso<small>Termini Imerese</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="attivo">Home</a></li>
+        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="prezzi.html">Prezzi</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="pulsante">Prenota una visita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="foto-hero" src="img/hero.jpg" alt="Interno moderno e luminoso dello Studio Dentistico Sorriso">
+  <div class="contenitore">
+    <div class="hero-contenuto">
+      <span class="hero-badge">★ 4,9 su 5 — oltre 480 recensioni dei nostri pazienti</span>
+      <h1>Il tuo sorriso, <em>la nostra missione</em></h1>
+      <p>Da oltre quindici anni ci prendiamo cura dei sorrisi di Termini Imerese e dintorni: tecnologie moderne, cure senza dolore e la trasparenza di un preventivo chiaro, prima di iniziare.</p>
+      <div class="hero-azioni">
+        <a class="pulsante" href="contatti.html">Prenota una visita</a>
+        <a class="pulsante pulsante-contorno" href="servizi.html">Scopri i servizi</a>
+      </div>
+    </div>
   </div>
 </section>
-<section id="galleria">
-  <h2>Galleria</h2>
-  <div class="gal">
-      <div class="tile"><div class="shape"></div><p>Igiene e prevenzione</p></div>
-      <div class="tile"><div class="shape sq"></div><p>Implantologia</p></div>
-      <div class="tile"><div class="shape dm"></div><p>Ortodonzia invisibile</p></div>
-      <div class="tile"><div class="shape"></div><p>Sbiancamento dentale</p></div>
+
+<!-- PUNTI DI FORZA -->
+<div class="contenitore">
+  <div class="striscia rivela">
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <div>
+        <h3>Prima visita completa</h3>
+        <p>Check-up completo con radiografia panoramica e piano di cura personalizzato, senza impegno.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+      <div>
+        <h3>Pagamenti a rate</h3>
+        <p>Rate mensili a tasso zero fino a 12 mesi: curarsi bene non deve pesare sul bilancio di famiglia.</p>
+      </div>
+    </div>
+    <div class="striscia-item">
+      <span class="striscia-icona"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+      <div>
+        <h3>Urgenze in giornata</h3>
+        <p>Mal di denti improvviso? Ogni giorno riserviamo posti per le urgenze: chiamaci e ti vediamo in giornata.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">I nostri servizi</span>
+      <h2>Tutte le cure per il tuo sorriso, in un unico studio</h2>
+      <p>Dalla prevenzione all'implantologia avanzata: seguiamo ogni paziente con un piano su misura e materiali certificati di ultima generazione.</p>
+    </div>
+    <div class="griglia-servizi">
+      <article class="scheda rivela">
+        <img src="img/cura.jpg" alt="Intervento di implantologia dentale">
+        <div class="scheda-corpo">
+          <h3>Implantologia</h3>
+          <p>Impianti in titanio di ultima generazione per tornare a masticare e sorridere con denti fissi e naturali, anche con carico immediato.</p>
+          <p class="prezzo-da">Impianto completo <span>da 590€</span></p>
+          <a href="servizi.html#implantologia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/allineatori.jpg" alt="Donna che mostra un allineatore trasparente per ortodonzia invisibile">
+        <div class="scheda-corpo">
+          <h3>Ortodonzia invisibile</h3>
+          <p>Allineatori trasparenti e rimovibili per raddrizzare i denti senza fili né attacchi metallici: nessuno si accorgerà che li indossi.</p>
+          <p class="prezzo-da">Trattamento completo <span>da 1.490€</span></p>
+          <a href="servizi.html#ortodonzia">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/sbiancamento.jpg" alt="Primo piano di un sorriso bianco e luminoso dopo lo sbiancamento">
+        <div class="scheda-corpo">
+          <h3>Igiene e sbiancamento</h3>
+          <p>Igiene professionale con ultrasuoni e sbiancamento in una sola seduta: denti puliti, gengive sane e un sorriso subito più luminoso.</p>
+          <p class="prezzo-da">Igiene completa <span>da 50€</span></p>
+          <a href="servizi.html#igiene">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/visita.jpg" alt="Visita di controllo dal dentista">
+        <div class="scheda-corpo">
+          <h3>Protesi fisse e mobili</h3>
+          <p>Corone e ponti in ceramica integrale indistinguibili dai denti naturali e protesi mobili stabili, comode e su misura.</p>
+          <p class="prezzo-da">Corona in ceramica <span>da 390€</span></p>
+          <a href="servizi.html#protesi">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/sorriso.jpg" alt="Sorriso luminoso di una paziente dopo un trattamento di estetica dentale">
+        <div class="scheda-corpo">
+          <h3>Odontoiatria estetica</h3>
+          <p>Faccette in ceramica e rimodellamento del sorriso studiato sul tuo viso, con anteprima digitale del risultato finale.</p>
+          <p class="prezzo-da">Faccetta in ceramica <span>da 290€</span></p>
+          <a href="servizi.html#estetica">Scopri di più →</a>
+        </div>
+      </article>
+      <article class="scheda rivela">
+        <img src="img/bambini.jpg" alt="Dentista che visita un bambino sereno sulla poltrona">
+        <div class="scheda-corpo">
+          <h3>Pedodonzia</h3>
+          <p>Il dentista dei bambini: prime visite in allegria, senza paura e senza dolore, per crescere con denti sani e un bel rapporto con lo studio.</p>
+          <p class="prezzo-da">Prima visita bambini <span>da 30€</span></p>
+          <a href="servizi.html#pedodonzia">Scopri di più →</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Perché sceglierci</h2>
-  <div class="grid">
-      <div class="card"><h3>Esperienza</h3><p>Anni di lavoro sul campo e clienti che tornano: la fiducia si costruisce con i fatti.</p></div>
-      <div class="card"><h3>Preventivi gratuiti</h3><p>Sopralluogo e preventivo senza impegno, con prezzi chiari prima di iniziare.</p></div>
-      <div class="card"><h3>Assistenza vera</h3><p>Ci trovi facilmente e rispondiamo in fretta, prima e dopo il lavoro.</p></div>
-      <div class="card"><h3>Qualità garantita</h3><p>Materiali e lavorazioni selezionati, con garanzia su quanto realizzato.</p></div>
+
+<!-- PERCHÉ SCEGLIERCI -->
+<section class="sezione sezione-alt">
+  <div class="contenitore due-colonne">
+    <div class="rivela">
+      <span class="occhiello">Perché sceglierci</span>
+      <h2>La cura dei dettagli, dal primo giorno</h2>
+      <p style="color:var(--testo-soft);margin-top:12px">Crediamo che andare dal dentista possa essere un'esperienza serena. Per questo uniamo esperienza clinica, tecnologia e un'attenzione vera alle persone: ti spieghiamo ogni passaggio, ti mostriamo le immagini delle tue radiografie e decidiamo insieme, senza sorprese.</p>
+      <ul class="elenco-spunta">
+        <li><span><strong>Cure senza dolore</strong> — anestesia computerizzata e protocolli delicati anche per i pazienti più ansiosi.</span></li>
+        <li><span><strong>Preventivo trasparente</strong> — costi chiari e scritti prima di iniziare, rateizzabili a tasso zero.</span></li>
+        <li><span><strong>Tecnologia digitale</strong> — radiografie a bassa dose, scanner intraorale senza impronte fastidiose.</span></li>
+        <li><span><strong>Garanzia sui lavori</strong> — impianti e protesi garantiti, con richiami di controllo programmati.</span></li>
+      </ul>
+      <div class="numeri">
+        <div class="numero"><strong>15+</strong><span>anni di esperienza</span></div>
+        <div class="numero"><strong>6.200</strong><span>pazienti seguiti</span></div>
+        <div class="numero"><strong>98%</strong><span>pazienti soddisfatti</span></div>
+      </div>
+    </div>
+    <div class="rivela">
+      <img class="foto-arrotondata" src="img/trattamento.jpg" alt="Dentista dello Studio Sorriso al lavoro su una paziente">
+    </div>
   </div>
 </section>
-<section id="contatti" class="contact">
-  <h2>Contatti</h2>
-  <p>Studio Dentistico Sorriso<br>Via Esempio 12, 90018 Città (indirizzo dimostrativo)<br>Telefono: su richiesta</p>
-  <p style="margin-top:16px">Vuoi anche tu un sito come questo per la tua attività?</p>
-  <a class="btn" href="mailto:contatti@vetrina2027.it">Scrivici: contatti@vetrina2027.it</a>
-  <a class="btn light" style="border:2px solid var(--accent);color:var(--navy)" href="https://gianlucabisesisocialmediamanager.space">Visita il sito principale</a>
+
+<!-- ANTEPRIMA GALLERIA -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Lo studio</span>
+      <h2>Ambienti moderni, pensati per farti sentire a tuo agio</h2>
+      <p>Sale luminose, sterilizzazione certificata e un angolo relax per i più piccoli: guarda tu stesso.</p>
+    </div>
+    <div class="anteprima-galleria rivela">
+      <img src="img/hero.jpg" alt="Sala operatoria moderna dello studio">
+      <img src="img/visita.jpg" alt="Visita di controllo in studio">
+      <img src="img/bambini.jpg" alt="Visita pediatrica in allegria">
+      <img src="img/sorriso.jpg" alt="Sorriso di una paziente soddisfatta">
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="pulsante pulsante-azzurro" href="galleria.html">Guarda la galleria completa</a></p>
+  </div>
 </section>
-<footer>Prototipo dimostrativo — <a href="https://gianlucabisesisocialmediamanager.space">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a> · contatti@vetrina2027.it</footer>
+
+<!-- TESTIMONIANZE -->
+<section class="sezione sezione-alt">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Dicono di noi</span>
+      <h2>I sorrisi dei nostri pazienti sono la nostra pubblicità</h2>
+    </div>
+    <div class="griglia-testimonianze">
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Avevo il terrore del dentista da anni. Qui mi hanno messo a mio agio dal primo minuto: impianto fatto senza sentire nulla e risultato bellissimo.»</p>
+        <footer>Francesca L.<small>Termini Imerese — Implantologia</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Ho raddrizzato i denti con gli allineatori trasparenti in otto mesi. Al lavoro non se n'è accorto nessuno. Preventivo rispettato al centesimo.»</p>
+        <footer>Giuseppe M.<small>Cefalù — Ortodonzia invisibile</small></footer>
+      </blockquote>
+      <blockquote class="testimonianza rivela">
+        <div class="stelle" aria-label="5 stelle su 5">★★★★★</div>
+        <p>«Mio figlio di sei anni prima piangeva solo all'idea del dentista: ora entra correndo. La dottoressa ha una pazienza e una dolcezza rare.»</p>
+        <footer>Anna P.<small>Palermo — Pedodonzia</small></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sezione">
+  <div class="contenitore">
+    <div class="intestazione-sezione rivela">
+      <span class="occhiello">Domande frequenti</span>
+      <h2>Le risposte alle domande che ci fate più spesso</h2>
+    </div>
+    <div class="faq rivela">
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">La prima visita è davvero senza impegno?</button>
+        <div class="faq-risposta"><p>Sì. La prima visita comprende check-up completo, radiografia panoramica (se necessaria) e un piano di cura con preventivo dettagliato. Potrai valutarlo con calma a casa: nessun obbligo di iniziare le cure da noi.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Posso pagare a rate?</button>
+        <div class="faq-risposta"><p>Certo: per i piani di cura superiori a 300€ offriamo la rateizzazione fino a 12 mesi a tasso zero, con approvazione in studio in pochi minuti. Il costo totale resta quello del preventivo, senza interessi nascosti.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Ho paura del dentista: come potete aiutarmi?</button>
+        <div class="faq-risposta"><p>È una situazione molto comune e la affrontiamo con protocolli dedicati: anestesia computerizzata indolore, pause quando ne hai bisogno, spiegazione di ogni passaggio e, nei casi di ansia più forte, la sedazione cosciente. Il primo passo è una semplice chiacchierata conoscitiva, senza poltrona.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-domanda" type="button">Quanto dura un impianto dentale?</button>
+        <div class="faq-risposta"><p>Con una corretta igiene domiciliare e i controlli periodici, un impianto può durare decenni: i nostri impianti sono garantiti 10 anni e prevediamo richiami di controllo programmati per verificarne lo stato nel tempo, proprio come si fa con i denti naturali.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVITO FINALE -->
+<section class="sezione" style="padding-top:0">
+  <div class="contenitore">
+    <div class="invito rivela">
+      <h2>Pronto a tornare a sorridere senza pensieri?</h2>
+      <p>Prenota la prima visita con check-up completo: ti ascoltiamo, valutiamo insieme la situazione e ti consegniamo un preventivo chiaro e senza sorprese.</p>
+      <a class="pulsante" href="contatti.html">Prenota la tua visita</a>
+    </div>
+  </div>
+</section>
+
+<footer class="piede">
+  <div class="contenitore">
+    <div class="piede-griglia">
+      <div>
+        <span class="logo-testo">Studio Dentistico Sorriso<small style="color:var(--oro-chiaro)">Termini Imerese</small></span>
+        <p style="margin-top:14px">Studio dentistico a Termini Imerese: implantologia, ortodonzia invisibile, estetica del sorriso e dentista dei bambini. Cure senza dolore e preventivi trasparenti dal 2010.</p>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via Roma 12<br>90018 Termini Imerese (PA)</li>
+          <li>Telefono: su richiesta</li>
+          <li><a href="mailto:info@studiosorriso-esempio.it">info@studiosorriso-esempio.it</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Lunedì – Venerdì: 9:00 – 19:00</li>
+          <li>Sabato: 9:00 – 13:00</li>
+          <li>Domenica: chiuso</li>
+          <li>Urgenze: in giornata, su chiamata</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servizi</h4>
+        <ul>
+          <li><a href="servizi.html#implantologia">Implantologia</a></li>
+          <li><a href="servizi.html#ortodonzia">Ortodonzia invisibile</a></li>
+          <li><a href="servizi.html#igiene">Igiene e sbiancamento</a></li>
+          <li><a href="servizi.html#protesi">Protesi fisse e mobili</a></li>
+          <li><a href="prezzi.html">Listino prezzi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="piede-base">
+      © <span id="anno"></span> Studio Dentistico Sorriso — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
