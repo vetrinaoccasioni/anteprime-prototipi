@@ -9,6 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style id="protezione-copia">
+/* Protezione contenuti dalla copia (deterrente) */
+html,body{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+img{-webkit-user-drag:none!important;user-drag:none!important}
+</style>
 </head>
 <body>
 <div class="barra-demo">
@@ -19,7 +24,7 @@
 <header class="testata">
   <div class="contenitore testata-interna">
     <a class="logo" href="index.html">
-      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      <span class="logo-marchio"><img src="img/logo.jpg" alt="Dettaglio del murale «Respira», simbolo del quartiere Beato Agostino Novello"></span>
       <span class="logo-testo">Beato Agostino Novello<small>Associazione ODV · Termini Imerese</small></span>
     </a>
     <nav>
@@ -47,8 +52,13 @@
     <div class="rivela">
       <div class="scheda-info">
         <h3>Dove siamo</h3>
-        <p><strong>Associazione Beato Agostino Novello ODV</strong><br>Quartiere Beato Agostino Novello<br>90018 Termini Imerese (PA)</p>
-        <p style="margin-top:10px">Telefono: su richiesta<br><a href="mailto:info@beatoagostinonovello-esempio.it">Scrivici</a></p>
+        <p><strong>Associazione Beato Agostino Novello ODV</strong><br>Via Beato Agostino Novello<br>90018 Termini Imerese (PA)</p>
+        <div class="pulsanti-contatto">
+          <a class="pulsante" href="tel:+393760461006">Chiamaci</a>
+          <a class="pulsante pulsante-azzurro" href="https://wa.me/393246909056">Scrivici su WhatsApp</a>
+          <a class="pulsante pulsante-contorno" href="mailto:ass.novello.termini@alice.it">Scrivici una email</a>
+        </div>
+        <p style="margin-top:12px">Seguici anche sulla <a href="https://facebook.com/profile.php?id=100057379152841">Pagina Facebook dell'associazione</a>: foto, video e avvisi delle attività, ogni settimana.</p>
         <p style="margin-top:10px">La sede è il cuore delle attività del quartiere: qui si organizzano i turni dei volontari, si preparano i pacchi del banco alimentare e si incontrano le famiglie. Alcune attività si svolgono anche nei locali della Parrocchia San Nicola di Bari, in piazza Duomo.</p>
       </div>
       <div class="scheda-info">
@@ -66,7 +76,7 @@
       </div>
       <div class="mappa" role="img" aria-label="Mappa stilizzata della posizione della sede">
         <span class="pin">📍</span>
-        <strong>Quartiere Beato Agostino Novello — Termini Imerese</strong>
+        <strong>Via Beato Agostino Novello — Termini Imerese</strong>
         <p>La sede dell'associazione, nel cuore del quartiere.<br>Nel sito definitivo qui compare la mappa interattiva di Google Maps.</p>
       </div>
     </div>
@@ -85,6 +95,7 @@
           <option>Sport sociale — scuola calcio e lotta libera</option>
           <option>Banco alimentare e raccolte</option>
           <option>Territorio, eventi ed emergenze</option>
+          <option>Progetto CREAZIONI — rigenerazione del quartiere</option>
           <option>Dove serve di più</option>
           <option>Altro / chiedo solo informazioni</option>
         </select>
@@ -123,9 +134,9 @@
       <div>
         <h4>Contatti</h4>
         <ul>
-          <li>Quartiere Beato Agostino Novello<br>90018 Termini Imerese (PA)</li>
-          <li>Telefono: su richiesta</li>
-          <li><a href="mailto:info@beatoagostinonovello-esempio.it">Scrivici</a></li>
+          <li>Via Beato Agostino Novello<br>90018 Termini Imerese (PA)</li>
+          <li><a href="tel:+393760461006">Chiamaci</a> · <a href="https://wa.me/393246909056">WhatsApp</a></li>
+          <li><a href="mailto:ass.novello.termini@alice.it">Scrivici</a> · <a href="https://facebook.com/profile.php?id=100057379152841">Pagina Facebook</a></li>
         </ul>
       </div>
       <div>
@@ -148,11 +159,22 @@
       </div>
     </div>
     <div class="piede-base">
-      © <span id="anno"></span> Associazione Beato Agostino Novello ODV — Sito dimostrativo di esempio: nomi, foto e contenuti sono puramente illustrativi. Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
+      © <span id="anno"></span> Associazione Beato Agostino Novello ODV — Prototipo personalizzato con i dati pubblici e le foto reali dell'associazione (Pagina Facebook e progetto CREAZIONI). Prototipo realizzato da <a href="https://gianlucabisesisocialmediamanager.space/prototipi.html">Siti Web &amp; Social Media Manager di Bisesi Gianluca</a>
     </div>
   </div>
 </footer>
 
 <script src="script.js"></script>
+<script id="protezione-copia-js">
+/* Protezione contenuti dalla copia (deterrente): tasto destro, selezione, trascinamento, scorciatoie */
+document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+document.addEventListener('dragstart', function(e){ e.preventDefault(); });
+document.addEventListener('copy', function(e){ e.preventDefault(); });
+document.addEventListener('cut', function(e){ e.preventDefault(); });
+document.addEventListener('keydown', function(e){
+  if((e.ctrlKey || e.metaKey) && ['c','x','u','s','p','a'].includes(e.key.toLowerCase())){ e.preventDefault(); }
+  if(e.key === 'F12'){ e.preventDefault(); }
+});
+</script>
 </body>
 </html>
