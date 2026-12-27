@@ -23,7 +23,7 @@ const HOST = "127.0.0.1";
 const PROGETTO_FIREBASE = "vetrina-occasioni";
 const FILE_CONFIG = path.join(__dirname, "config.json");
 const FILE_DATI = path.join(__dirname, "dati.json");
-const MAX_BODY = 3 * 1024 * 1024; // 3 MB
+const MAX_BODY = 6 * 1024 * 1024; // 6 MB (i file in chat arrivano in base64)
 const SCADENZA_SESSIONE_MS = 30 * 24 * 60 * 60 * 1000; // 30 giorni
 const SOGLIA_PUSH_MS = 45 * 1000; // oltre 45 s senza presenza: push
 
@@ -53,7 +53,7 @@ webPush.setVapidDetails("https://vetrinaoccasioni.site/messaggi/", config.vapidP
 
 // ---------- Dati (dati.json, salvataggio atomico tmp+rename) ----------
 function datiVuoti() {
-  return { utenti: {}, nomi: {}, richieste: {}, conversazioni: {}, messaggi: {} };
+  return { utenti: {}, nomi: {}, richieste: {}, conversazioni: {}, messaggi: {}, stati: {} };
 }
 let dati = datiVuoti();
 try {
@@ -89,6 +89,7 @@ function anteprimaMessaggio(msg) {
   if (!msg) return "";
   if (msg.tipo === "foto") return "📷 Foto";
   if (msg.tipo === "audio") return "🎤 Messaggio vocale";
+  if (msg.tipo === "file") return "📎 " + (msg.nomeFile || "File");
   return (msg.testo || "").slice(0, 80);
 }
 // Scadenza effimeri: modi «mai» | «lettura» | «24ore» (come nel client).
@@ -254,17 +255,13 @@ function trasmettiProfilo(uid) {
 }
 
 // ---------- Web Push ----------
-async function inviaPushADestinatario(destinatarioUid, mittenteProfilo, conv, msg) {
+// Invia una notifica push a tutte le subscription registrate di un utente,
+// rimuovendo quelle scadute (404/410). Non controlla la presenza: chi
+// chiama decide se l'utente è «attivo in app» e la push va saltata.
+async function mandaPush(destinatarioUid, payloadObj) {
   const dest = mioProfilo(destinatarioUid);
   if (!dest || !(dest.pushSubs || []).length) return;
-  const inLinea = dest.online && (Date.now() - (dest.ultimoAccesso || 0) < SOGLIA_PUSH_MS);
-  if (inLinea) return;
-  const payload = JSON.stringify({
-    titolo: (mittenteProfilo ? mittenteProfilo.nome : "Nuovo messaggio") + " — Messaggi",
-    testo: anteprimaMessaggio(msg),
-    convId: conv.id,
-    url: "https://vetrinaoccasioni.site/messaggi/"
-  });
+  const payload = JSON.stringify(payloadObj);
   const rimasti = [];
   let cambiato = false;
   for (const sub of dest.pushSubs) {
@@ -283,6 +280,40 @@ async function inviaPushADestinatario(destinatarioUid, mittenteProfilo, conv, ms
     dest.pushSubs = rimasti;
     salva();
   }
+}
+// «Attivo in app»: presenza fresca (heartbeat) E WebSocket aperto.
+// Solo in quel caso la notifica in pagina basta e la push si salta
+// (anti-spam); in tutti gli altri casi la push parte, così a ogni
+// messaggio e a ogni richiesta accettata arriva una notifica.
+function utenteAttivoInApp(uid) {
+  const dest = mioProfilo(uid);
+  if (!dest) return false;
+  const recente = !!dest.online && (Date.now() - (dest.ultimoAccesso || 0) < SOGLIA_PUSH_MS);
+  const connesso = connessioni.has(uid) && connessioni.get(uid).size > 0;
+  return recente && connesso;
+}
+async function inviaPushADestinatario(destinatarioUid, mittenteProfilo, conv, msg) {
+  if (utenteAttivoInApp(destinatarioUid)) return;
+  await mandaPush(destinatarioUid, {
+    titolo: (mittenteProfilo ? mittenteProfilo.nome : "Nuovo messaggio") + " — Messaggi",
+    testo: anteprimaMessaggio(msg),
+    tipo: "messaggio",
+    convId: conv.id,
+    url: "https://vetrinaoccasioni.site/messaggi/"
+  });
+}
+
+// ---------- Stati: pulizia degli scaduti (24 ore) ----------
+function pulisciStati() {
+  const adesso = Date.now();
+  let cambiato = false;
+  for (const uid of Object.keys(dati.stati || {})) {
+    const tenuti = (dati.stati[uid] || []).filter((s) => s.scadeIl > adesso);
+    if (tenuti.length !== (dati.stati[uid] || []).length) cambiato = true;
+    if (tenuti.length) dati.stati[uid] = tenuti;
+    else delete dati.stati[uid];
+  }
+  return cambiato;
 }
 
 // ---------- Effimeri: pulizia a ogni lettura della conversazione ----------
@@ -525,8 +556,22 @@ const server = http.createServer(async (req, res) => {
       if (dati.richieste[inversaId]) delete dati.richieste[inversaId];
       salva();
       inviaWs(r.daUid, { tipo: "richiesta" });
+      inviaWs(r.daUid, { tipo: "richiesta-accettata", daUid: mioUid, nome: io.nome || "", convId: convId });
       inviaWs(r.daUid, { tipo: "conversazione", conversazione: conv });
       inviaWs(mioUid, { tipo: "conversazione", conversazione: conv });
+      // Notifica push a chi aveva inviato la richiesta (richiesta di
+      // Gianluca 27/12/2026): se non è attivo in app in questo momento,
+      // gli suona il telefono con l'avviso dell'accettazione.
+      if (!utenteAttivoInApp(r.daUid)) {
+        mandaPush(r.daUid, {
+          titolo: (io.nome || "Un contatto") + " — Messaggi",
+          testo: "Ha accettato la tua richiesta di connessione: ora potete scrivervi!",
+          tipo: "richiesta-accettata",
+          tag: "richiesta-accettata",
+          convId: convId,
+          url: "https://vetrinaoccasioni.site/messaggi/"
+        }).catch(() => {});
+      }
       return rispondi(res, 200, { richiesta: r, conversazione: conv });
     }
     if (parti.length === 2 && parti[0] === "richieste" && req.method === "DELETE") {
@@ -570,7 +615,12 @@ const server = http.createServer(async (req, res) => {
           return rispondi(res, 403, { errore: "hai-bloccato", messaggio: "Hai bloccato questo contatto: sbloccalo per scrivere." });
         }
         const body = await leggiBody(req);
-        const tipo = ["testo", "foto", "audio"].includes(body.tipo) ? body.tipo : "testo";
+        const tipo = ["testo", "foto", "audio", "file"].includes(body.tipo) ? body.tipo : "testo";
+        // File e foto viaggiano in base64 nel campo «dati»: tetto di
+        // circa 2 MB di file vero (il base64 lo gonfia di un terzo).
+        if ((tipo === "file" || tipo === "foto") && typeof body.dati === "string" && body.dati.length > 4 * 1024 * 1024) {
+          return rispondi(res, 413, { errore: "file-troppo-grande", messaggio: "Il file è troppo pesante: il limite è di circa 2 MB." });
+        }
         const adesso = Date.now();
         const modo = conv.effimeriModo || "mai";
         const msg = {
@@ -579,6 +629,8 @@ const server = http.createServer(async (req, res) => {
           tipo: tipo,
           testo: typeof body.testo === "string" ? body.testo : "",
           dati: typeof body.dati === "string" ? body.dati : "",
+          nomeFile: tipo === "file" ? String(body.nomeFile || "file").slice(0, 120) : "",
+          dimensione: tipo === "file" && typeof body.dimensione === "number" ? body.dimensione : 0,
           durataSec: typeof body.durataSec === "number" ? body.durataSec : 0,
           tsMs: adesso,
           lettoDa: [mioUid],
@@ -653,6 +705,106 @@ const server = http.createServer(async (req, res) => {
         inviaWs(mioUid, { tipo: "conversazione", conversazione: conv });
         return rispondi(res, 200, { conversazione: conv });
       }
+    }
+
+    // ----- Stati (stile WhatsApp: testo o foto, visibili ai contatti per 24 ore) -----
+    if (req.method === "POST" && percorso === "/stati") {
+      const body = await leggiBody(req);
+      const tipo = body.tipo === "foto" ? "foto" : "testo";
+      const adesso = Date.now();
+      const stato = {
+        id: nuovoId(),
+        tipo: tipo,
+        testo: "",
+        dati: "",
+        tsMs: adesso,
+        scadeIl: adesso + 24 * 60 * 60 * 1000,
+        vistiDa: []
+      };
+      if (tipo === "foto") {
+        if (typeof body.dati !== "string" || !body.dati.startsWith("data:image/")) {
+          return rispondi(res, 400, { errore: "foto-mancante", messaggio: "Per lo stato con foto serve un'immagine." });
+        }
+        if (body.dati.length > 4 * 1024 * 1024) {
+          return rispondi(res, 413, { errore: "file-troppo-grande", messaggio: "La foto è troppo pesante per uno stato." });
+        }
+        stato.dati = body.dati;
+        stato.testo = typeof body.testo === "string" ? body.testo.trim().slice(0, 200) : "";
+      } else {
+        stato.testo = typeof body.testo === "string" ? body.testo.trim().slice(0, 700) : "";
+        if (!stato.testo) {
+          return rispondi(res, 400, { errore: "testo-mancante", messaggio: "Scrivi qualcosa per il tuo stato." });
+        }
+      }
+      if (!dati.stati[mioUid]) dati.stati[mioUid] = [];
+      dati.stati[mioUid].push(stato);
+      if (dati.stati[mioUid].length > 20) dati.stati[mioUid] = dati.stati[mioUid].slice(-20);
+      salva();
+      for (const altro of partnerConversazioni(mioUid)) inviaWs(altro, { tipo: "stato", uid: mioUid });
+      return rispondi(res, 201, { stato: stato });
+    }
+    if (req.method === "GET" && percorso === "/stati") {
+      if (pulisciStati()) salva();
+      // Visibili: i miei stati e quelli dei miei contatti (le persone
+      // con cui ho una conversazione). Nessun elenco pubblico.
+      const visibili = new Set([mioUid]);
+      for (const altro of partnerConversazioni(mioUid)) visibili.add(altro);
+      const out = [];
+      for (const uid of visibili) {
+        const p = mioProfilo(uid);
+        if (!p) continue;
+        const lista = (dati.stati[uid] || []).slice().sort((a, b) => a.tsMs - b.tsMs);
+        if (!lista.length && uid !== mioUid) continue;
+        out.push({
+          uid: uid,
+          profilo: profiloPubblico(p),
+          stati: lista.map((s) => ({
+            id: s.id,
+            tipo: s.tipo,
+            testo: s.testo,
+            dati: s.dati,
+            tsMs: s.tsMs,
+            scadeIl: s.scadeIl,
+            giaVisto: (s.vistiDa || []).includes(mioUid),
+            // Solo l'autore vede chi ha guardato i suoi stati.
+            vistiDa: uid === mioUid ? (s.vistiDa || []).slice() : undefined
+          }))
+        });
+      }
+      // Prima io, poi i contatti con lo stato più recente.
+      out.sort((a, b) => {
+        if (a.uid === mioUid) return -1;
+        if (b.uid === mioUid) return 1;
+        const ta = a.stati.length ? a.stati[a.stati.length - 1].tsMs : 0;
+        const tb = b.stati.length ? b.stati[b.stati.length - 1].tsMs : 0;
+        return tb - ta;
+      });
+      return rispondi(res, 200, { stati: out });
+    }
+    if (req.method === "POST" && percorso === "/stati/visto") {
+      const body = await leggiBody(req);
+      const lista = dati.stati[body.autoreUid] || [];
+      const s = lista.find((x) => x.id === body.statoId);
+      if (!s) return rispondi(res, 404, { errore: "stato-inesistente" });
+      if (!s.vistiDa) s.vistiDa = [];
+      if (!s.vistiDa.includes(mioUid)) {
+        s.vistiDa.push(mioUid);
+        salva();
+        inviaWs(body.autoreUid, { tipo: "stato", uid: mioUid });
+      }
+      return rispondi(res, 200, { ok: true });
+    }
+    if (req.method === "DELETE" && parti.length === 2 && parti[0] === "stati") {
+      const lista = dati.stati[mioUid] || [];
+      const prima = lista.length;
+      dati.stati[mioUid] = lista.filter((x) => x.id !== parti[1]);
+      if (dati.stati[mioUid].length === prima) {
+        return rispondi(res, 404, { errore: "stato-inesistente" });
+      }
+      if (!dati.stati[mioUid].length) delete dati.stati[mioUid];
+      salva();
+      for (const altro of partnerConversazioni(mioUid)) inviaWs(altro, { tipo: "stato", uid: mioUid });
+      return rispondi(res, 200, { ok: true });
     }
 
     // ----- Presenza -----
@@ -738,6 +890,34 @@ server.on("upgrade", (req, socket, head) => {
     wss.emit("connection", ws, req);
   });
 });
+
+// ---------- Segnalazione chiamate vocali/video (WebRTC) ----------
+// Il server NON tocca audio e video: inoltra solo i messaggi di
+// segnalazione (offerta, risposta, candidati ICE, rifiuto, chiusura)
+// tra i due partecipanti della conversazione, come un centralino.
+const TIPI_SEGNALAZIONE = ["chiamata-offerta", "chiamata-risposta", "chiamata-candidato", "chiamata-rifiuta", "chiamata-chiudi"];
+wss.on("connection", (ws) => {
+  ws.on("message", (grezzo) => {
+    let ev;
+    try { ev = JSON.parse(String(grezzo)); } catch (e) { return; }
+    if (!ev || !TIPI_SEGNALAZIONE.includes(ev.tipo) || !ev.convId) return;
+    const conv = dati.conversazioni[ev.convId];
+    if (!conv || !(conv.partecipanti || []).includes(ws._uid)) return;
+    const altroUid = conv.partecipanti.find((x) => x !== ws._uid);
+    if (!altroUid) return;
+    inviaWs(altroUid, {
+      tipo: ev.tipo,
+      convId: ev.convId,
+      daUid: ws._uid,
+      sdp: ev.sdp || null,
+      candidato: ev.candidato || null,
+      video: !!ev.video
+    });
+  });
+});
+
+// Pulizia automatica degli stati scaduti (ogni 15 minuti).
+setInterval(() => { if (pulisciStati()) salva(); }, 15 * 60 * 1000);
 
 server.listen(PORTA, HOST, () => {
   console.log("Messaggi-server in ascolto su " + HOST + ":" + PORTA);
