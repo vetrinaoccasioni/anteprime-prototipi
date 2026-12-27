@@ -1,0 +1,14 @@
+[Unit]
+Description=App Telefono Bisesi Gianluca — backend chiamate VoIP e registrazioni (server di Gianluca)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/telefono-server
+ExecStart=/usr/bin/node /opt/telefono-server/server.js
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Backend App Telefono di Bisesi Gianluca: chiamate VoIP app-app con registrazione archiviata sul server di Gianluca (Hetzner).","main":"server.js","name":"telefono-server","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
