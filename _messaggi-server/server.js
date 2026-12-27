@@ -280,7 +280,7 @@ async function mandaPush(destinatarioUid, payloadObj) {
   let cambiato = false;
   for (const sub of dest.pushSubs) {
     try {
-      await webPush.sendNotification(sub, payload, { TTL: 3600 });
+      await webPush.sendNotification(sub, payload, { TTL: 3600, urgency: "high" });
       console.log("[push] inviata a", destinatarioUid.slice(0, 8));
       rimasti.push(sub);
     } catch (e) {
