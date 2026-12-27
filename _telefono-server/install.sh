@@ -25,9 +25,29 @@ sleep 2
 systemctl is-active telefono-server
 
 # Ingresso pubblico tramite nginx, nel sito anteprime gia' attivo.
-CONF=$(grep -rl 'anteprime.gianlucabisesisocialmediamanager.space' /etc/nginx/sites-enabled/ /etc/nginx/conf.d/ 2>/dev/null | head -1)
+# NB: i file in sites-enabled sono SYMLINK a sites-available: serve grep -R
+# (segue i symlink). Con -r la ricerca non trova nulla e il passo nginx
+# veniva saltato in silenzio (successo alla prima installazione, con i
+# blocchi poi inseriti a mano sulle porte sbagliate 8095/8096).
+CONF=$(grep -Rl 'anteprime.gianlucabisesisocialmediamanager.space' /etc/nginx/sites-enabled/ /etc/nginx/sites-available/ /etc/nginx/conf.d/ 2>/dev/null | head -1)
+# Si modifica il file reale (sites-available), non il symlink.
+[ -n "$CONF" ] && CONF=$(readlink -f "$CONF")
 echo "File nginx: $CONF"
-if [ -n "$CONF" ] && ! grep -q 'api-telefono' "$CONF"; then
+if [ -n "$CONF" ] && grep -q 'api-telefono' "$CONF" && grep -Eq '127\.0\.0\.1:(8095|8096)' "$CONF"; then
+  # Blocchi gia' presenti ma con porte SBAGLIATE (8095/8096): il server
+  # ascolta SOLO sulla 8094, HTTP e WebSocket insieme (WS in /ws).
+  python3 - "$CONF" <<'PY'
+import sys
+p = sys.argv[1]
+s = open(p).read()
+s = s.replace("127.0.0.1:8095/", "127.0.0.1:8094/")
+s = s.replace("127.0.0.1:8096/ws", "127.0.0.1:8094/ws")
+open(p, "w").write(s)
+print("porte /api-telefono corrette: ora puntano alla 8094")
+PY
+  nginx -t
+  systemctl reload nginx
+elif [ -n "$CONF" ] && ! grep -q 'api-telefono' "$CONF"; then
   python3 - "$CONF" <<'PY'
 import sys
 p = sys.argv[1]
@@ -58,10 +78,12 @@ PY
   nginx -t
   systemctl reload nginx
 else
-  echo "nginx: blocchi gia' presenti o configurazione non trovata"
+  echo "nginx: blocchi gia' presenti e corretti, o configurazione non trovata"
 fi
 
 echo "--- Prove ---"
+# Verifica esplicita del socket: deve esistere un listener sulla 8094.
+ss -tlnp 2>/dev/null | grep ':8094 ' || echo "ATTENZIONE: nessun processo in ascolto sulla 8094"
 curl -s http://127.0.0.1:8094/salute || true
 echo
 curl -s https://anteprime.gianlucabisesisocialmediamanager.space/api-telefono/salute || true

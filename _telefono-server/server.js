@@ -410,6 +410,14 @@ setInterval(() => {
   });
 }, 30 * 1000);
 
+server.on("error", (err) => {
+  // Errori di ascolto (es. porta gia' occupata): vanno nel journal in
+  // chiaro, cosi' la diagnosi non dipende da letture a video incerte.
+  console.error("telefono-server ERRORE server HTTP:", err && err.code, err && err.message);
+});
 server.listen(PORTA, HOST, () => {
-  console.log("telefono-server in ascolto su " + HOST + ":" + PORTA);
+  // Logga l'indirizzo REALMENTE legato (da server.address()), non solo
+  // quello richiesto: il journal dice sempre la porta vera.
+  const a = server.address();
+  console.log("telefono-server in ascolto su " + a.address + ":" + a.port);
 });
