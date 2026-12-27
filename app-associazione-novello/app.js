@@ -3,7 +3,7 @@
    Dati in localStorage (struttura pronta per futura sync server)
    ============================================================ */
 'use strict';
-const CHIAVE = 'novello_app_v1';
+const CHIAVE = 'novello_app_v2';
 
 /* ---------- Sezioni e permessi ---------- */
 const SEZIONI = [
@@ -34,7 +34,7 @@ function permessiDefault(){
   };
 }
 
-/* ---------- Dati di esempio (nomi di fantasia) ---------- */
+/* ---------- Stato iniziale: app vuota, si parte dai dati reali (azzeramento chiesto da Gianluca 27/12/2026) ---------- */
 function seed(){
   const utenti = [
     { id:'u1', nome:'Presidente Demo', email:'presidente@novello-esempio.it', password:'novello2026', ruolo:'presidente', consenso:true, verificato:true },
@@ -43,68 +43,25 @@ function seed(){
     { id:'u4', nome:'Volontario Demo', email:'volontario@novello-esempio.it', password:'novello2026', ruolo:'volontario', consenso:true, verificato:true },
     { id:'u5', nome:'Socio Demo', email:'socio@novello-esempio.it', password:'novello2026', ruolo:'socio', consenso:true, verificato:true }
   ];
-  const iscritti = [
-    { id:'i1', nome:'Salvatore Greco', telefono:'333 000 1111', email:'s.greco@esempio.it', attivita:'Non più soli', tessera:'2026-001', quota:'Pagata', stato:'Attivo' },
-    { id:'i2', nome:'Maria Concetta Rizzo', telefono:'333 000 2222', email:'mc.rizzo@esempio.it', attivita:'Non più soli', tessera:'2026-002', quota:'Pagata', stato:'Attivo' },
-    { id:'i3', nome:'Giuseppe Marino', telefono:'333 000 3333', email:'g.marino@esempio.it', attivita:'Scuola calcio', tessera:'2026-003', quota:'Pagata', stato:'Attivo' },
-    { id:'i4', nome:'Anna Vitale', telefono:'333 000 4444', email:'a.vitale@esempio.it', attivita:'Ragazzi insieme', tessera:'2026-004', quota:'Da saldare', stato:'Attivo' },
-    { id:'i5', nome:'Francesco Serra', telefono:'333 000 5555', email:'f.serra@esempio.it', attivita:'Sport sociale', tessera:'2026-005', quota:'Pagata', stato:'Attivo' },
-    { id:'i6', nome:'Rosalia Campo', telefono:'333 000 6666', email:'r.campo@esempio.it', attivita:'Banco alimentare', tessera:'2026-006', quota:'Esente', stato:'Attivo' }
-  ];
-  const volontari = [
-    { id:'v1', nome:'Volontario Demo', email:'volontario@novello-esempio.it', telefono:'333 100 0001', ore:42 },
-    { id:'v2', nome:'Lucia Ferraro', email:'l.ferraro@esempio.it', telefono:'333 100 0002', ore:67 },
-    { id:'v3', nome:'Paolo Santoro', email:'p.santoro@esempio.it', telefono:'333 100 0003', ore:25 },
-    { id:'v4', nome:'Elena Grasso', email:'e.grasso@esempio.it', telefono:'333 100 0004', ore:51 }
-  ];
-  const turni = [
-    { id:'t1', attivita:'Banco alimentare', data:'2026-12-29', ora:'09:00 – 12:00', volontarioId:'v2', presente:true },
-    { id:'t2', attivita:'Non più soli', data:'2026-12-30', ora:'15:30 – 18:30', volontarioId:'v1', presente:false },
-    { id:'t3', attivita:'Ragazzi insieme', data:'2027-01-02', ora:'15:00 – 18:00', volontarioId:'v4', presente:false },
-    { id:'t4', attivita:'Scuola calcio', data:'2027-01-03', ora:'16:00 – 18:00', volontarioId:'v3', presente:false }
-  ];
-  const eventi = [
-    { id:'e1', titolo:'Pranzo di comunità di inizio anno', data:'2027-01-06', ora:'12:30', luogo:'Sede dell\u2019associazione', attivita:'Non più soli', posti:60, adesioni:['u5','u4'] },
-    { id:'e2', titolo:'Torneo di beneficenza al campo Francesco Bartolone', data:'2027-01-10', ora:'10:00', luogo:'Campo da calcetto F. Bartolone', attivita:'Scuola calcio', posti:40, adesioni:['u3'] },
-    { id:'e3', titolo:'Raccolta alimentare straordinaria', data:'2027-01-16', ora:'09:00', luogo:'Sede e punti raccolta del quartiere', attivita:'Banco alimentare', posti:30, adesioni:[] }
-  ];
-  const tornei = [
-    { id:'to1', nome:'Torneo di Scopone di Natale', gioco:'Scopone', stato:'In corso',
-      partecipanti:['Salvatore Greco','Maria Concetta Rizzo','Giuseppe Marino','Francesco Serra'],
-      partite:[ {a:'Salvatore Greco', b:'Maria Concetta Rizzo', pa:2, pb:1}, {a:'Giuseppe Marino', b:'Francesco Serra', pa:1, pb:2} ] },
-    { id:'to2', nome:'Coppa Bartolone — Calcetto', gioco:'Calcetto', stato:'Iscrizioni aperte',
-      partecipanti:['Squadra Aquile','Squadra Leoni','Squadra Falchi'], partite:[] },
-    { id:'to3', nome:'Torneo di Bocce del Quartiere', gioco:'Bocce', stato:'Iscrizioni aperte',
-      partecipanti:['Paolo Santoro','Elena Grasso'], partite:[] }
-  ];
+  const iscritti = [];
+  const volontari = [];
+  const turni = [];
+  const eventi = [];
+  const tornei = [];
   const attivita = [
-    { id:'a1', nome:'Non più soli', area:'Anziani', desc:'Socializzazione e compagnia per gli anziani del quartiere: tornei di bocce, scopone, dame e scacchi, ballo, film, gite e laboratori creativi.', incontri:'Martedì e giovedì, 15:30 – 19:00', partecipanti:['Salvatore Greco','Maria Concetta Rizzo'] },
-    { id:'a2', nome:'Ragazzi insieme', area:'Giovani', desc:'Doposcuola e aiuto compiti, computer, laboratori di musica, canto, teatro, cucina e ballo, sport: un pomeriggio pieno per i ragazzi del quartiere.', incontri:'Lunedì, mercoledì e venerdì, 15:00 – 18:30', partecipanti:['Anna Vitale'] },
-    { id:'a3', nome:'Scuola calcio', area:'Sport', desc:'La scuola calcio del quartiere Beato Agostino Novello: sport, regole e amicizia per bambini e ragazzi.', incontri:'Mercoledì e sabato, 16:00 – 18:00', partecipanti:['Giuseppe Marino'] },
-    { id:'a4', nome:'Banco alimentare', area:'Solidarietà', desc:'Raccolta e distribuzione di pacchi alimentari alle famiglie del quartiere che ne hanno bisogno.', incontri:'Distribuzione: sabato 9:00 – 12:30', partecipanti:['Rosalia Campo','Lucia Ferraro'] },
-    { id:'a5', nome:'Sport sociale', area:'Sport', desc:'Lezioni di lotta libera e autodifesa per ragazzi e ragazze, e attività sportive aperte a tutti al campo da calcetto intitolato a Francesco Bartolone.', incontri:'Martedì e venerdì, 17:00 – 19:00', partecipanti:['Francesco Serra'] },
+    { id:'a1', nome:'Non più soli', area:'Anziani', desc:'Socializzazione e compagnia per gli anziani del quartiere: tornei di bocce, scopone, dame e scacchi, ballo, film, gite e laboratori creativi.', incontri:'Martedì e giovedì, 15:30 – 19:00', partecipanti:[] },
+    { id:'a2', nome:'Ragazzi insieme', area:'Giovani', desc:'Doposcuola e aiuto compiti, computer, laboratori di musica, canto, teatro, cucina e ballo, sport: un pomeriggio pieno per i ragazzi del quartiere.', incontri:'Lunedì, mercoledì e venerdì, 15:00 – 18:30', partecipanti:[] },
+    { id:'a3', nome:'Scuola calcio', area:'Sport', desc:'La scuola calcio del quartiere Beato Agostino Novello: sport, regole e amicizia per bambini e ragazzi.', incontri:'Mercoledì e sabato, 16:00 – 18:00', partecipanti:[] },
+    { id:'a4', nome:'Banco alimentare', area:'Solidarietà', desc:'Raccolta e distribuzione di pacchi alimentari alle famiglie del quartiere che ne hanno bisogno.', incontri:'Distribuzione: sabato 9:00 – 12:30', partecipanti:[] },
+    { id:'a5', nome:'Sport sociale', area:'Sport', desc:'Lezioni di lotta libera e autodifesa per ragazzi e ragazze, e attività sportive aperte a tutti al campo da calcetto intitolato a Francesco Bartolone.', incontri:'Martedì e venerdì, 17:00 – 19:00', partecipanti:[] },
     { id:'a6', nome:'Memoria civile', area:'Territorio', desc:'La commemorazione del 12 novembre dei caduti di Nassirya e delle Missioni di Pace, con il monumento realizzato dai volontari nel 2009.', incontri:'Appuntamento annuale: 12 novembre', partecipanti:[] }
   ];
-  const magazzino = [
-    { id:'m1', prodotto:'Pasta (kg)', quantita:85 }, { id:'m2', prodotto:'Riso (kg)', quantita:40 },
-    { id:'m3', prodotto:'Passata di pomodoro (bottiglie)', quantita:64 }, { id:'m4', prodotto:'Olio (litri)', quantita:22 },
-    { id:'m5', prodotto:'Latte UHT (litri)', quantita:48 }, { id:'m6', prodotto:'Biscotti (confezioni)', quantita:37 }
-  ];
-  const consegne = [
-    { id:'c1', data:'2026-12-19', famiglia:'Famiglia A (esempio)', pacchi:1, note:'Consegna mensile' },
-    { id:'c2', data:'2026-12-19', famiglia:'Famiglia B (esempio)', pacchi:2, note:'Famiglia numerosa' },
-    { id:'c3', data:'2026-12-22', famiglia:'Famiglia C (esempio)', pacchi:1, note:'Consegna natalizia' }
-  ];
-  const avvisi = [
-    { id:'b1', data:'2026-12-23', autore:'Segreteria', titolo:'Buone feste dal quartiere', testo:'L\u2019associazione augura a tutti un sereno periodo di festa. La sede riapre con gli orari consueti: passate a trovarci per un saluto e un caffè.' },
-    { id:'b2', data:'2026-12-20', autore:'Presidente', titolo:'Grazie ai volontari della raccolta alimentare', testo:'Un grazie di cuore a chi ha dato una mano nella raccolta alimentare: insieme abbiamo preparato i pacchi natalizi per le famiglie del quartiere.' }
-  ];
-  const donazioni = [
-    { id:'d1', data:'2026-12-15', donatore:'Donatore esempio 1', importo:50, causale:'Donazione libera' },
-    { id:'d2', data:'2026-12-21', donatore:'Azienda amica (esempio)', importo:200, causale:'Sostegno banco alimentare' }
-  ];
+  const magazzino = [];
+  const consegne = [];
+  const avvisi = [];
+  const donazioni = [];
   return { utenti, iscritti, volontari, turni, eventi, tornei, attivita, magazzino, consegne, avvisi, donazioni,
-           permessi: permessiDefault(), sessione: null, contatorePacchi: 4 };
+           permessi: permessiDefault(), sessione: null, contatorePacchi: 0 };
 }
 
 /* ---------- Stato ---------- */
@@ -714,8 +671,8 @@ function vistaImpostazioni(c){
     + '<div class="pannello"><h3>👥 Account registrati</h3><div class="tabella-wrap"><table><thead><tr><th>Nome</th><th>Email</th><th>Ruolo</th><th>Verificato</th><th>Consenso</th></tr></thead><tbody>'
     + DB.utenti.map(x=>'<tr><td>'+esc(x.nome)+'</td><td>'+esc(x.email)+'</td><td>'+(NOME_RUOLO[x.ruolo]||x.ruolo)+'</td><td>'+(x.verificato?'Sì':'No')+'</td><td>'+(x.consenso?'Sì':'No')+'</td></tr>').join('')
     + '</tbody></table></div></div>'
-    + '<div class="pannello"><h3>🧹 Dati dell\u2019app</h3><p class="meta" style="margin-bottom:10px">I dati sono salvati solo in questo browser (localStorage). Il pulsante qui sotto ripristina i dati di esempio iniziali.</p>'
-    + '<button class="btn btn-pericolo" type="button" id="btn-reset">Ripristina dati di esempio</button></div>';
+    + '<div class="pannello"><h3>🧹 Dati dell\u2019app</h3><p class="meta" style="margin-bottom:10px">I dati sono salvati solo in questo browser (localStorage). Il pulsante qui sotto azzera tutti i dati inseriti e riporta l\u2019app allo stato iniziale vuoto.</p>'
+    + '<button class="btn btn-pericolo" type="button" id="btn-reset">Azzera tutti i dati</button></div>';
   c.innerHTML = html;
   c.querySelectorAll('[data-perm]').forEach(ch=>ch.addEventListener('change', ()=>{
     const parti = ch.dataset.perm.split(':'); const ruolo = parti[0], sez = parti[1];
@@ -726,7 +683,7 @@ function vistaImpostazioni(c){
   }));
   document.getElementById('btn-csv-reg').addEventListener('click', esportaRegistrazioni);
   document.getElementById('btn-reset').addEventListener('click', ()=>{
-    localStorage.removeItem(CHIAVE); DB = seed(); salva(); toast('Dati di esempio ripristinati'); vaiA('impostazioni');
+    localStorage.removeItem(CHIAVE); DB = seed(); salva(); toast('Dati azzerati: l\u2019app è vuota'); vaiA('impostazioni');
   });
 }
 
