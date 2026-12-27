@@ -47,6 +47,12 @@ function caricaConfig() {
     cfg.vapidPrivate = chiavi.privateKey;
     cambiata = true;
   }
+  if (!cfg.turnSecret) {
+    // Segreto condiviso col server TURN (coturn, use-auth-secret):
+    // firma le credenziali temporanee delle chiamate (rotta /turn-cred).
+    cfg.turnSecret = crypto.randomBytes(24).toString("hex");
+    cambiata = true;
+  }
   if (cambiata) {
     fs.writeFileSync(FILE_CONFIG, JSON.stringify(cfg, null, 2), { mode: 0o600 });
     try { fs.chmodSync(FILE_CONFIG, 0o600); } catch (e) {}
@@ -265,15 +271,20 @@ function trasmettiProfilo(uid) {
 // chiama decide se l'utente è «attivo in app» e la push va saltata.
 async function mandaPush(destinatarioUid, payloadObj) {
   const dest = mioProfilo(destinatarioUid);
-  if (!dest || !(dest.pushSubs || []).length) return;
+  if (!dest || !(dest.pushSubs || []).length) {
+    console.log("[push] nessuna sottoscrizione registrata per", destinatarioUid.slice(0, 8));
+    return;
+  }
   const payload = JSON.stringify(payloadObj);
   const rimasti = [];
   let cambiato = false;
   for (const sub of dest.pushSubs) {
     try {
       await webPush.sendNotification(sub, payload, { TTL: 3600 });
+      console.log("[push] inviata a", destinatarioUid.slice(0, 8));
       rimasti.push(sub);
     } catch (e) {
+      console.log("[push] errore per", destinatarioUid.slice(0, 8), "status", e && e.statusCode, String((e && e.message) || "").slice(0, 120));
       if (e && (e.statusCode === 404 || e.statusCode === 410)) {
         cambiato = true; // subscription scaduta: si rimuove
       } else {
@@ -298,7 +309,10 @@ function utenteAttivoInApp(uid) {
   return recente && connesso;
 }
 async function inviaPushADestinatario(destinatarioUid, mittenteProfilo, conv, msg) {
-  if (utenteAttivoInApp(destinatarioUid)) return;
+  if (utenteAttivoInApp(destinatarioUid)) {
+    console.log("[push] saltata per", destinatarioUid.slice(0, 8), ": risulta attivo in app");
+    return;
+  }
   await mandaPush(destinatarioUid, {
     titolo: (mittenteProfilo ? mittenteProfilo.nome : "Nuovo messaggio") + " — Messaggi",
     testo: anteprimaMessaggio(msg),
@@ -448,6 +462,25 @@ const server = http.createServer(async (req, res) => {
     if (req.method === "GET" && percorso === "/profilo") {
       if (!io) return rispondi(res, 404, { errore: "profilo-inesistente" });
       return rispondi(res, 200, profiloProprio(io));
+    }
+
+    // ----- Ponte chiamate (TURN): credenziali temporanee -----
+    // Tra due telefoni sulle reti mobili il collegamento diretto
+    // quasi mai si apre: il server TURN (coturn, sullo stesso server)
+    // fa da ponte. Credenziali valide 1 ora firmate col segreto
+    // condiviso (use-auth-secret): username = «scadenza:uid».
+    if (req.method === "GET" && percorso === "/turn-cred") {
+      const scadenza = Math.floor(Date.now() / 1000) + 3600;
+      const username = scadenza + ":" + mioUid;
+      const credential = crypto.createHmac("sha1", config.turnSecret).update(username).digest("base64");
+      return rispondi(res, 200, {
+        username: username,
+        credential: credential,
+        urls: [
+          "turn:anteprime.gianlucabisesisocialmediamanager.space:3478?transport=udp",
+          "turn:anteprime.gianlucabisesisocialmediamanager.space:3478?transport=tcp"
+        ]
+      });
     }
     if (req.method === "POST" && percorso === "/profilo") {
       const body = await leggiBody(req);
