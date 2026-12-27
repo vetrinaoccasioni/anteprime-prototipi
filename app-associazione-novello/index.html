@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Associazione Beato Agostino Novello ODV — Termini Imerese</title>
+<meta name="description" content="App gestionale dell'Associazione Beato Agostino Novello ODV di Termini Imerese: iscritti, volontari, eventi, tornei, banco alimentare e comunicazioni. Accanto ai più deboli, nel cuore del quartiere.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="firma-gb-medaglione.png">
+</head>
+<body>
+
+<!-- ============ VISTA PUBBLICA / ACCESSO ============ -->
+<div id="vista-accesso">
+  <div class="barra-demo">App dimostrativa dell'associazione — i dati di esempio sono inventati e restano salvati solo su questo dispositivo.</div>
+  <header class="testata-pub">
+    <div class="logo">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      <span class="logo-testo">Beato Agostino Novello<small>Associazione ODV · Termini Imerese</small></span>
+    </div>
+    <p class="claim">«Accanto ai più deboli, nel cuore del quartiere»</p>
+  </header>
+
+  <main class="contenitore accesso-wrap">
+    <section class="card accesso-card">
+      <div class="tab-accesso" role="tablist">
+        <button id="tab-login" class="tab attiva" type="button">Accedi</button>
+        <button id="tab-registrati" class="tab" type="button">Registrati</button>
+      </div>
+
+      <!-- LOGIN -->
+      <form id="form-login" class="form" autocomplete="off">
+        <label>Email
+          <input type="email" id="login-email" required placeholder="la-tua-email@esempio.it">
+        </label>
+        <label>Password
+          <input type="password" id="login-password" required placeholder="••••••••">
+        </label>
+        <p class="errore" id="login-errore" hidden></p>
+        <button class="pulsante pulsante-pieno" type="submit">Entra nell'app</button>
+        <button class="pulsante-google" type="button" id="btn-google-login"><span class="g">G</span> Accedi con Google</button>
+      </form>
+
+      <!-- REGISTRAZIONE -->
+      <form id="form-registrazione" class="form" autocomplete="off" hidden>
+        <label>Nome e cognome
+          <input type="text" id="reg-nome" required placeholder="Es. Maria Rossi">
+        </label>
+        <label>Email
+          <input type="email" id="reg-email" required placeholder="la-tua-email@esempio.it">
+        </label>
+        <label>Password
+          <input type="password" id="reg-password" required minlength="6" placeholder="Almeno 6 caratteri">
+        </label>
+        <label>Ruolo richiesto
+          <select id="reg-ruolo">
+            <option value="socio">Socio</option>
+            <option value="volontario">Volontario</option>
+            <option value="collaboratore">Collaboratore</option>
+            <option value="segreteria">Segreteria</option>
+            <option value="presidente">Presidente</option>
+          </select>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="reg-consenso" required>
+          <span>Autorizzo l'associazione a ricontattarmi via email per attività, eventi e offerte collegate. <strong>(obbligatorio)</strong></span>
+        </label>
+        <p class="errore" id="reg-errore" hidden></p>
+        <button class="pulsante pulsante-pieno" type="submit">Crea il mio account</button>
+        <button class="pulsante-google" type="button" id="btn-google-reg"><span class="g">G</span> Registrati con Google</button>
+        <div id="otp-box" class="otp-box" hidden>
+          <p><strong>Verifica email (demo):</strong> il tuo codice di verifica è <span id="otp-codice" class="otp-codice"></span></p>
+          <label>Inserisci il codice
+            <input type="text" id="otp-input" inputmode="numeric" maxlength="6" placeholder="000000">
+          </label>
+          <button class="pulsante pulsante-pieno" type="button" id="btn-otp">Conferma codice e attiva l'account</button>
+          <p class="errore" id="otp-errore" hidden></p>
+        </div>
+      </form>
+
+      <div class="accessi-prova">
+        <h3>🔑 Accessi di prova (uno per ruolo)</h3>
+        <p>Password per tutti: <strong>novello2026</strong> — tocca un ruolo per compilare l'email.</p>
+        <div class="prova-grid">
+          <button type="button" data-email="presidente@novello-esempio.it">👑 Presidente</button>
+          <button type="button" data-email="segreteria@novello-esempio.it">🗂️ Segreteria</button>
+          <button type="button" data-email="collaboratore@novello-esempio.it">🧩 Collaboratore</button>
+          <button type="button" data-email="volontario@novello-esempio.it">🙋 Volontario</button>
+          <button type="button" data-email="socio@novello-esempio.it">🎫 Socio</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card info-card">
+      <h2>Cosa puoi fare con l'app</h2>
+      <ul class="lista-cose">
+        <li>📋 Gestire <strong>iscritti</strong> e tessere dell'associazione</li>
+        <li>🙋 Organizzare <strong>volontari, turni e presenze</strong></li>
+        <li>📅 Creare <strong>eventi</strong> e raccogliere le adesioni</li>
+        <li>🏆 Gestire i <strong>tornei</strong> di bocce, scopone, dame, scacchi e calcetto con classifiche automatiche</li>
+        <li>🥫 Tenere il magazzino del <strong>banco alimentare</strong> e registrare le consegne alle famiglie</li>
+        <li>📌 Leggere gli avvisi in <strong>bacheca</strong> e seguire i progetti «Non più soli» e «Ragazzi insieme»</li>
+      </ul>
+      <div class="box-5x1000-mini">
+        <strong>Sostienici con il 5x1000:</strong> nella dichiarazione dei redditi indica il codice fiscale dell'associazione <strong>96014640823</strong>. Non ti costa nulla e per il quartiere vale tantissimo.
+      </div>
+    </section>
+  </main>
+
+  <!-- Blocco giallo standard -->
+  <section class="facciamo-noi contenitore">
+    <h3>Vuoi che lo facciamo noi?</h3>
+    <p>Questa app è realizzata da <strong>Siti Web &amp; Social Media Manager di Bisesi Gianluca</strong>: siti web, app e gestione social per associazioni, attività e professionisti.</p>
+    <p class="facciamo-bottoni">
+      <a class="pulsante" href="mailto:contatti@vetrina2027.it?subject=Richiesta%20informazioni%20app%20associazione">📧 Scrivici</a>
+      <a class="pulsante pulsante-contorno" href="https://wa.me/393755640668?text=Buongiorno%2C%20vorrei%20informazioni%20su%20un%27app%20per%20la%20mia%20associazione" target="_blank" rel="noopener">💬 Contattaci su WhatsApp</a>
+    </p>
+  </section>
+  <footer class="mini-footer">Associazione Beato Agostino Novello ODV — via Beato Agostino Novello, 90018 Termini Imerese (PA) · Iscritta RUNTS rep. 26376</footer>
+  <img class="firma-gb" src="firma-gb-medaglione.png" alt="Firma GB — di Bisesi Gianluca">
+</div>
+
+<!-- ============ APP (dopo login) ============ -->
+<div id="vista-app" hidden>
+  <aside class="sidebar">
+    <div class="logo logo-side">
+      <span class="logo-marchio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      <span class="logo-testo">Beato Agostino Novello<small>Associazione ODV</small></span>
+    </div>
+    <div class="utente-box">
+      <div class="avatar" id="utente-avatar">?</div>
+      <div>
+        <strong id="utente-nome">—</strong>
+        <span class="badge-ruolo" id="utente-ruolo">—</span>
+      </div>
+    </div>
+    <nav class="menu-laterale" id="menu-laterale"></nav>
+    <button class="pulsante-esci" id="btn-esci" type="button">🚪 Esci</button>
+    <p class="side-firma">App di Bisesi Gianluca</p>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <h2 id="titolo-vista">Dashboard</h2>
+      <span class="topbar-claim">Accanto ai più deboli, nel cuore del quartiere</span>
+    </header>
+    <main id="contenuto" class="contenuto"></main>
+    <footer class="mini-footer">Associazione Beato Agostino Novello ODV — Termini Imerese · App gestionale dimostrativa, dati salvati sul dispositivo</footer>
+  </div>
+
+  <nav class="barra-bassa" id="barra-bassa"></nav>
+  <img class="firma-gb" src="firma-gb-medaglione.png" alt="Firma GB — di Bisesi Gianluca">
+</div>
+
+<!-- Modale generica -->
+<div id="modale" class="modale" hidden>
+  <div class="modale-box">
+    <button class="modale-x" id="modale-x" type="button" aria-label="Chiudi">×</button>
+    <div id="modale-corpo"></div>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

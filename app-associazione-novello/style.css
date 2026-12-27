@@ -1,0 +1,152 @@
+/* ============================================================
+   App Associazione Beato Agostino Novello ODV — Gestionale
+   Palette del prototipo: crema caldo, rosso mattone, terracotta, oro
+   ============================================================ */
+:root{
+  --mattone:#8f3a2b; --mattone-scuro:#5d2318; --crema:#fffaf4; --crema-alt:#f8f0e4;
+  --chiaro:#fbeee6; --terracotta:#d97b4f; --oro:#c07f1f; --oro-chiaro:#f6ddab;
+  --testo:#37291f; --soft:#77644f; --bordo:#e8d7c0;
+  --ombra:0 10px 30px rgba(93,35,24,.14); --ombra-l:0 4px 14px rgba(93,35,24,.10);
+  --raggio:16px; --verde:#2e7d32; --rosso:#b3261e;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--testo);background:var(--sfondo,#fffaf4);background:var(--crema);line-height:1.55;font-size:16px}
+h1,h2,h3,h4{font-family:'Fraunces','Inter',Arial,sans-serif;color:#2e1a12;line-height:1.2}
+a{color:var(--mattone)}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:1rem;padding:10px 12px;border:1px solid var(--bordo);border-radius:10px;background:#fff;width:100%;color:var(--testo)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--oro-chiaro);border-color:var(--oro)}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:12px}
+label input,label select,label textarea{margin-top:5px;font-weight:400}
+.contenitore{width:min(1180px,92%);margin:0 auto}
+.barra-demo{background:linear-gradient(90deg,#3d130c,#8f3a2b);color:#f9e9d8;font-size:.83rem;text-align:center;padding:8px 12px}
+
+/* ---------- Testata pubblica ---------- */
+.testata-pub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:16px 4%;border-bottom:1px solid var(--bordo);background:rgba(255,250,244,.97);position:sticky;top:0;z-index:40}
+.logo{display:flex;align-items:center;gap:12px;color:#2e1a12}
+.logo-marchio{width:46px;height:46px;border-radius:14px;flex:0 0 auto;background:linear-gradient(135deg,var(--mattone-scuro),var(--mattone));display:flex;align-items:center;justify-content:center;box-shadow:var(--ombra-l)}
+.logo-marchio svg{width:26px;height:26px}
+.logo-testo{font-family:'Fraunces',serif;font-size:1.25rem;font-weight:700;line-height:1.1;display:block}
+.logo-testo small{display:block;font-family:'Inter',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oro);font-weight:700}
+.claim{font-family:'Fraunces',serif;font-style:italic;color:var(--mattone);font-size:1.02rem}
+
+/* ---------- Accesso ---------- */
+.accesso-wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:38px 0 10px;align-items:start}
+.card{background:#fff;border:1px solid var(--bordo);border-radius:var(--raggio);padding:26px;box-shadow:var(--ombra-l)}
+.tab-accesso{display:flex;gap:8px;margin-bottom:20px}
+.tab{flex:1;padding:11px;border-radius:999px;border:1px solid var(--bordo);background:var(--crema-alt);font-weight:700;color:var(--soft)}
+.tab.attiva{background:var(--mattone);color:#fff;border-color:var(--mattone)}
+.form .errore{color:var(--rosso);font-weight:600;font-size:.9rem;margin:4px 0 10px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.check input{width:auto;margin-top:4px}
+.pulsante{display:inline-block;background:linear-gradient(135deg,var(--oro),#d99a35);color:#2a1c09;font-weight:700;padding:12px 24px;border-radius:999px;border:none;font-size:1rem;box-shadow:0 6px 18px rgba(192,127,31,.35);text-align:center}
+.pulsante:hover{filter:brightness(1.05);text-decoration:none}
+.pulsante-pieno{width:100%;margin-top:4px}
+.pulsante-contorno{background:#fff;color:var(--mattone);border:2px solid var(--mattone);box-shadow:none}
+.pulsante-piccolo{padding:7px 14px;font-size:.88rem}
+.pulsante-pericolo{background:#fff;color:var(--rosso);border:2px solid var(--rosso);box-shadow:none}
+.pulsante-google{width:100%;margin-top:10px;background:#fff;border:1px solid var(--bordo);border-radius:999px;padding:11px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+.pulsante-google .g{font-weight:800;color:#4285f4;font-size:1.1rem}
+.otp-box{margin-top:16px;background:var(--chiaro);border:1px dashed var(--oro);border-radius:12px;padding:16px}
+.otp-codice{font-size:1.3rem;font-weight:800;letter-spacing:.3em;color:var(--mattone)}
+.accessi-prova{margin-top:22px;border-top:1px dashed var(--bordo);padding-top:16px}
+.accessi-prova h3{font-size:1rem;margin-bottom:4px}
+.accessi-prova p{font-size:.88rem;color:var(--soft)}
+.prova-grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.prova-grid button{border:1px solid var(--bordo);background:var(--crema);border-radius:999px;padding:8px 13px;font-weight:600;font-size:.88rem}
+.prova-grid button:hover{border-color:var(--oro);background:var(--oro-chiaro)}
+.lista-cose{list-style:none;display:grid;gap:10px;margin-top:12px}
+.box-5x1000-mini{margin-top:18px;background:linear-gradient(135deg,#fff6df,#fbeec9);border:1.5px solid var(--oro);border-radius:12px;padding:14px;font-size:.93rem}
+
+/* ---------- Blocco giallo ---------- */
+.facciamo-noi{box-sizing:border-box;border:3px dashed #f39c12;border-radius:18px;padding:22px;margin:28px auto;background:#fff8ec;text-align:center}
+.facciamo-noi h3{color:#e67e00;font-size:1.4rem;margin-bottom:8px}
+.facciamo-bottoni{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.mini-footer{text-align:center;color:var(--soft);font-size:.85rem;padding:18px 10px 30px}
+.firma-gb{position:fixed;right:10px;bottom:64px;width:64px;height:64px;z-index:80;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+#vista-accesso .firma-gb{bottom:12px}
+
+/* ---------- Struttura app ---------- */
+#vista-app{display:flex;min-height:100vh}
+#vista-app[hidden],#vista-accesso[hidden]{display:none}
+.sidebar{width:262px;flex:0 0 auto;background:linear-gradient(180deg,#3d130c,#5d2318);color:#f3e3d3;padding:20px 16px;display:flex;flex-direction:column;gap:16px;position:sticky;top:0;height:100vh}
+.logo-side .logo-testo{color:#fff}
+.utente-box{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--oro);color:#2a1c09;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex:0 0 auto}
+.utente-box strong{color:#fff;display:block;font-size:.95rem}
+.badge-ruolo{display:inline-block;background:var(--oro-chiaro);color:#6b4a08;font-size:.72rem;font-weight:800;border-radius:999px;padding:2px 9px;text-transform:uppercase;letter-spacing:.05em}
+.menu-laterale{display:flex;flex-direction:column;gap:4px;flex:1;overflow-y:auto}
+.menu-laterale button{display:flex;gap:10px;align-items:center;background:transparent;border:none;color:#f3e3d3;text-align:left;padding:10px 12px;border-radius:10px;font-size:.97rem;font-weight:600}
+.menu-laterale button:hover{background:rgba(255,255,255,.1)}
+.menu-laterale button.attiva{background:var(--mattone);color:#fff}
+.pulsante-esci{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;padding:10px;font-weight:700}
+.side-firma{font-size:.75rem;color:#bb9f83;text-align:center}
+.app-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;justify-content:space-between;padding:18px 26px 6px}
+.topbar h2{font-size:1.7rem}
+.topbar-claim{font-family:'Fraunces',serif;font-style:italic;color:var(--mattone);font-size:.95rem}
+.contenuto{padding:16px 26px 90px;display:flex;flex-direction:column;gap:20px}
+
+/* ---------- Componenti ---------- */
+.griglia-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.kpi{background:#fff;border:1px solid var(--bordo);border-radius:var(--raggio);padding:18px;box-shadow:var(--ombra-l)}
+.kpi .num{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--mattone)}
+.kpi .etichetta{color:var(--soft);font-size:.88rem;font-weight:600}
+.pannello{background:#fff;border:1px solid var(--bordo);border-radius:var(--raggio);padding:20px;box-shadow:var(--ombra-l)}
+.pannello h3{margin-bottom:12px}
+.pannello-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.pannello-head h3{margin:0}
+.azioni{display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:var(--mattone);color:#fff;border:none;border-radius:999px;padding:9px 16px;font-weight:700;font-size:.9rem}
+.btn:hover{background:var(--mattone-scuro)}
+.btn-secondario{background:#fff;color:var(--mattone);border:2px solid var(--mattone)}
+.btn-piccolo{padding:5px 11px;font-size:.82rem}
+.btn-pericolo{background:#fff;color:var(--rosso);border:2px solid var(--rosso)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--bordo);vertical-align:top}
+th{color:var(--soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+.tabella-wrap{overflow-x:auto}
+.tag{display:inline-block;background:var(--chiaro);border:1px solid var(--bordo);color:var(--mattone);border-radius:999px;padding:1px 9px;font-size:.78rem;font-weight:700}
+.tag.verde{background:#e6f4e6;color:var(--verde);border-color:#bfe0bf}
+.tag.rosso{background:#fdecea;color:var(--rosso);border-color:#f3c1bd}
+.barra-ricerca{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.barra-ricerca input,.barra-ricerca select{flex:1;min-width:150px;width:auto}
+.griglia-carte{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.carta-evento,.carta-progetto{border:1px solid var(--bordo);border-radius:var(--raggio);padding:16px;background:var(--crema)}
+.carta-evento h4,.carta-progetto h4{margin-bottom:6px}
+.meta{color:var(--soft);font-size:.87rem}
+.vuoto{color:var(--soft);font-style:italic;padding:10px 0}
+.avviso{border-left:4px solid var(--oro);background:#fffdf4;border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.avviso strong{color:var(--mattone-scuro)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.check-presenza{display:flex;align-items:center;gap:8px;font-weight:600}
+.check-presenza input{width:auto}
+.box-5x1000{background:linear-gradient(135deg,#fff6df,#fbeec9);border:2px solid var(--oro);border-radius:var(--raggio);padding:22px;text-align:center}
+.box-5x1000 .cf{font-size:1.6rem;font-weight:800;letter-spacing:.12em;color:var(--mattone-scuro)}
+.matrice td,.matrice th{text-align:center}
+.matrice td:first-child,.matrice th:first-child{text-align:left}
+.matrice input{width:auto}
+
+/* ---------- Modale e toast ---------- */
+.modale{position:fixed;inset:0;background:rgba(46,26,18,.55);display:flex;align-items:flex-start;justify-content:center;padding:26px 12px;z-index:200;overflow-y:auto}
+.modale[hidden]{display:none}
+.modale-box{background:#fff;border-radius:var(--raggio);max-width:560px;width:100%;padding:24px;position:relative;box-shadow:var(--ombra)}
+.modale-x{position:absolute;top:8px;right:12px;background:none;border:none;font-size:1.7rem;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#2e1a12;color:#ffe9c9;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;box-shadow:var(--ombra);max-width:92%;text-align:center}
+
+/* ---------- Barra bassa (mobile) ---------- */
+.barra-bassa{display:none}
+@media (max-width:900px){
+  .accesso-wrap{grid-template-columns:1fr}
+  #vista-app{flex-direction:column}
+  .sidebar{display:none}
+  .contenuto{padding:14px 14px 110px}
+  .topbar{padding:14px 14px 2px}
+  .barra-bassa{display:flex;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--bordo);z-index:90;overflow-x:auto;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .barra-bassa button{flex:1 0 auto;min-width:64px;background:none;border:none;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:.66rem;font-weight:700;color:var(--soft);padding:4px 2px;border-radius:10px}
+  .barra-bassa button .ico{font-size:1.25rem}
+  .barra-bassa button.attiva{color:var(--mattone);background:var(--chiaro)}
+  .firma-gb{bottom:78px;width:54px;height:54px}
+  .form-grid{grid-template-columns:1fr}
+  .claim{display:none}
+}
