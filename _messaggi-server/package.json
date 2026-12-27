@@ -1,0 +1,1 @@
+{"dependencies":{"web-push":"^3.6.7","ws":"^8.18.0"},"description":"Backend Messaggi Bisesi Gianluca: dati della chat sul server di Gianluca (Hetzner), login via Firebase Auth.","main":"server.js","name":"messaggi-server","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}

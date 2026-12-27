@@ -1,0 +1,14 @@
+[Unit]
+Description=Messaggi Bisesi Gianluca — backend dati chat (server di Gianluca)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/messaggi-server
+ExecStart=/usr/bin/node /opt/messaggi-server/server.js
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
