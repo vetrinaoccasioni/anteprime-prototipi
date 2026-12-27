@@ -358,3 +358,54 @@ h3{font-size:1.3rem}
   .menu a.attivo{background:var(--azzurro-chiaro);border-color:var(--oro)}
   .menu a.pulsante{padding:8px 16px;border:none}
 }
+
+/* ---------- Menu: voci colorate a tema, luminose (stile menu principale) ---------- */
+.menu{gap:16px}
+.menu a{font-size:.93rem;font-weight:700;transition:text-shadow .25s ease,transform .25s ease}
+.menu li:nth-child(1) a{color:#8f3a2b;text-shadow:0 0 10px rgba(143,58,43,.35)}
+.menu li:nth-child(2) a{color:#b3541e;text-shadow:0 0 10px rgba(179,84,30,.35)}
+.menu li:nth-child(3) a{color:#a8740f;text-shadow:0 0 10px rgba(192,127,31,.4)}
+.menu li:nth-child(4) a{color:#7a4a8f;text-shadow:0 0 10px rgba(122,74,143,.35)}
+.menu li:nth-child(5) a{color:#c1440e;text-shadow:0 0 10px rgba(217,90,30,.45)}
+.menu li:nth-child(6) a{color:#2f6f6a;text-shadow:0 0 10px rgba(47,111,106,.35)}
+.menu li:nth-child(7) a{color:#4a7c2f;text-shadow:0 0 10px rgba(74,124,47,.35)}
+.menu li:nth-child(8) a{color:#31597f;text-shadow:0 0 10px rgba(49,89,127,.35)}
+.menu a:hover{transform:translateY(-1px)}
+.menu li:nth-child(1) a:hover{text-shadow:0 0 16px rgba(143,58,43,.75)}
+.menu li:nth-child(2) a:hover{text-shadow:0 0 16px rgba(179,84,30,.75)}
+.menu li:nth-child(3) a:hover{text-shadow:0 0 16px rgba(192,127,31,.8)}
+.menu li:nth-child(4) a:hover{text-shadow:0 0 16px rgba(122,74,143,.75)}
+.menu li:nth-child(5) a:hover{text-shadow:0 0 16px rgba(217,90,30,.85)}
+.menu li:nth-child(6) a:hover{text-shadow:0 0 16px rgba(47,111,106,.75)}
+.menu li:nth-child(7) a:hover{text-shadow:0 0 16px rgba(74,124,47,.75)}
+.menu li:nth-child(8) a:hover{text-shadow:0 0 16px rgba(49,89,127,.75)}
+.menu a.pulsante{color:#2a1c09;text-shadow:none}
+
+/* ---------- Card progetto cliccabili con titoli a tema luminosi ---------- */
+a.scheda-link{display:flex;flex-direction:column;color:inherit}
+a.scheda-link:hover{text-decoration:none}
+a.scheda-link .vai{font-weight:700;font-size:.98rem}
+.tt-banco{color:#c1440e!important;text-shadow:0 0 14px rgba(217,123,79,.55)}
+.tt-spesa{color:#a52a21!important;text-shadow:0 0 14px rgba(230,110,80,.5)}
+.tt-creazioni{color:#7a3b8f!important;text-shadow:0 0 14px rgba(160,100,190,.5)}
+.tt-murale{color:#1f4e79!important;text-shadow:0 0 14px rgba(216,178,60,.8)}
+.tt-anziani{color:#a85751!important;text-shadow:0 0 14px rgba(230,160,150,.65)}
+.tt-giovani{color:#2e7d32!important;text-shadow:0 0 14px rgba(110,200,110,.5)}
+
+/* ---------- Valori (chips) ---------- */
+.valori{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.valore{background:#fff;border:1px solid var(--bordo);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem;color:var(--azzurro-scuro);box-shadow:var(--ombra-leggera)}
+
+/* ---------- Passi (come funziona) ---------- */
+.passi{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.passo{background:#fff;border:1px solid var(--bordo);border-top:4px solid var(--oro);border-radius:var(--raggio);padding:26px;box-shadow:var(--ombra-leggera)}
+.passo .n{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--azzurro);color:#fff;font-weight:700;align-items:center;justify-content:center;font-family:'Fraunces',serif;margin-bottom:12px}
+.passo h3{margin-bottom:4px}
+.passo p{color:var(--testo-soft);font-size:.96rem}
+@media (max-width:960px){.passi{grid-template-columns:1fr}}
+
+/* ---------- Citazione grande ---------- */
+.citazione-grande{max-width:820px;margin:48px auto 0;text-align:center}
+.citazione-grande .segno{font-family:'Fraunces',serif;font-size:3.6rem;color:var(--oro);line-height:.35;display:block;margin-bottom:20px}
+.citazione-grande p{font-family:'Fraunces',serif;font-size:clamp(1.25rem,2.6vw,1.6rem);font-style:italic;color:#5d2318;line-height:1.45}
+.citazione-grande footer{margin-top:14px;font-weight:700;color:var(--azzurro)}
