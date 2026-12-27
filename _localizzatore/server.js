@@ -5,6 +5,9 @@
 //     GET /posizione?key=<chiave-dispositivo>&id=<id>&lat=..&lon=..&timestamp=..
 // - La mappa privata (accesso con utente e password) sta a /
 // - I dati del giorno per la mappa: /dati?id=..&giorno=YYYY-MM-DD
+// - Per l'app Diario Tratte (chiave dispositivo, CORS aperto):
+//     GET /diario?key=<chiave-dispositivo>&id=..&giorno=YYYY-MM-DD
+//   restituisce le posizioni del giorno già segmentate in tratte e visite.
 // Le posizioni sono salvate in data/posizioni-<id>.jsonl (una riga per punto).
 "use strict";
 
@@ -50,6 +53,116 @@ function leggiPosizioni(id, giorno) {
     } catch (e) { /* riga rotta: si salta */ }
   }
   return out;
+}
+
+function distanzaMetri(lat1, lon1, lat2, lon2) {
+  const R = 6371000, rad = Math.PI / 180;
+  const dLat = (lat2 - lat1) * rad, dLon = (lon2 - lon1) * rad;
+  const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+            Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+// Segmenta le posizioni di una giornata (già ordinate per ts) in visite e tratte.
+// - Visita: gruppo di punti entro 75 m dal centroide per almeno 10 minuti.
+// - Tratta: movimento tra la fine di una visita e l'inizio della successiva
+//   (oppure tra inizio/fine giornata e la visita più vicina).
+function segmentaGiornata(punti) {
+  const tratte = [], visite = [];
+  if (!punti.length) return { tratte, visite };
+
+  // Raggruppa i punti: un punto entra nel gruppo se resta entro 75 m dal centroide.
+  const gruppi = [];
+  let corrente = null;
+  for (const p of punti) {
+    if (!corrente) {
+      corrente = { punti: [p], sommaLat: p.lat, sommaLon: p.lon };
+      gruppi.push(corrente);
+      continue;
+    }
+    const cLat = corrente.sommaLat / corrente.punti.length;
+    const cLon = corrente.sommaLon / corrente.punti.length;
+    if (distanzaMetri(p.lat, p.lon, cLat, cLon) <= 75) {
+      corrente.punti.push(p);
+      corrente.sommaLat += p.lat;
+      corrente.sommaLon += p.lon;
+    } else {
+      corrente = { punti: [p], sommaLat: p.lat, sommaLon: p.lon };
+      gruppi.push(corrente);
+    }
+  }
+  for (const g of gruppi) {
+    g.lat = g.sommaLat / g.punti.length;
+    g.lon = g.sommaLon / g.punti.length;
+    g.inizio = g.punti[0].ts;
+    g.fine = g.punti[g.punti.length - 1].ts;
+    g.visita = (g.fine - g.inizio) >= 10 * 60 * 1000;
+  }
+
+  function faiTratta(percorso, gruppoDa, gruppoA) {
+    if (percorso.length < 2) return;
+    let metri = 0;
+    for (let i = 1; i < percorso.length; i++)
+      metri += distanzaMetri(percorso[i - 1].lat, percorso[i - 1].lon, percorso[i].lat, percorso[i].lon);
+    const km = metri / 1000;
+    const inizio = percorso[0].ts, fine = percorso[percorso.length - 1].ts;
+    const ore = (fine - inizio) / 3600000;
+    const velMedia = ore > 0 ? km / ore : 0;
+    const primo = percorso[0], ultimo = percorso[percorso.length - 1];
+    tratte.push({
+      inizio, fine,
+      daLat: gruppoDa ? gruppoDa.lat : primo.lat,
+      daLng: gruppoDa ? gruppoDa.lon : primo.lon,
+      aLat: gruppoA ? gruppoA.lat : ultimo.lat,
+      aLng: gruppoA ? gruppoA.lon : ultimo.lon,
+      km: Math.round(km * 1000) / 1000,
+      mezzo: velMedia < 7 ? "piedi" : "auto",
+    });
+  }
+
+  const idxVisite = [];
+  gruppi.forEach((g, i) => { if (g.visita) idxVisite.push(i); });
+
+  if (!idxVisite.length) {
+    // Giornata di solo movimento: un'unica tratta con tutti i punti.
+    let tutti = [];
+    for (const g of gruppi) tutti = tutti.concat(g.punti);
+    faiTratta(tutti, null, null);
+    return { tratte, visite };
+  }
+
+  for (const i of idxVisite) {
+    const g = gruppi[i];
+    visite.push({ inizio: g.inizio, fine: g.fine, lat: g.lat, lng: g.lon });
+  }
+
+  // Tratta prima della prima visita (dall'inizio della giornata).
+  const prima = idxVisite[0];
+  if (prima > 0) {
+    let percorso = [];
+    for (let i = 0; i < prima; i++) percorso = percorso.concat(gruppi[i].punti);
+    percorso.push(gruppi[prima].punti[0]);
+    faiTratta(percorso, null, gruppi[prima]);
+  }
+  // Tratte tra una visita e la successiva.
+  for (let k = 0; k + 1 < idxVisite.length; k++) {
+    const i = idxVisite[k], j = idxVisite[k + 1];
+    let percorso = [gruppi[i].punti[gruppi[i].punti.length - 1]];
+    for (let m = i + 1; m < j; m++) percorso = percorso.concat(gruppi[m].punti);
+    percorso.push(gruppi[j].punti[0]);
+    faiTratta(percorso, gruppi[i], gruppi[j]);
+  }
+  // Tratta dopo l'ultima visita (fino a fine giornata).
+  const ultima = idxVisite[idxVisite.length - 1];
+  if (ultima < gruppi.length - 1) {
+    let percorso = [gruppi[ultima].punti[gruppi[ultima].punti.length - 1]];
+    for (let i = ultima + 1; i < gruppi.length; i++) percorso = percorso.concat(gruppi[i].punti);
+    faiTratta(percorso, gruppi[ultima], null);
+  }
+
+  tratte.sort((a, b) => a.inizio - b.inizio);
+  visite.sort((a, b) => a.inizio - b.inizio);
+  return { tratte, visite };
 }
 
 function autorizzato(req) {
@@ -143,6 +256,27 @@ const server = http.createServer((req, res) => {
     });
     res.writeHead(200, { "Content-Type": "text/plain" });
     return res.end("ok");
+  }
+
+  // Dati giornalieri per l'app Diario Tratte: si autentica con la chiave
+  // dispositivo (come /posizione), non con la password della mappa.
+  // CORS aperto: l'app Diario sta su un altro sottodominio.
+  if (u.pathname === "/diario") {
+    res.setHeader("Access-Control-Allow-Origin", "*");
+    if (!config.deviceKey || q.key !== config.deviceKey) {
+      res.writeHead(403, { "Content-Type": "text/plain" });
+      return res.end("chiave non valida");
+    }
+    if (!q.giorno || !/^\d{4}-\d{2}-\d{2}$/.test(q.giorno)) {
+      res.writeHead(400, { "Content-Type": "text/plain" });
+      return res.end("giorno mancante o non valido (YYYY-MM-DD)");
+    }
+    const punti = leggiPosizioni(q.id || "a57-gianluca", q.giorno)
+      .slice()
+      .sort((a, b) => a.ts - b.ts);
+    const seg = segmentaGiornata(punti);
+    res.writeHead(200, { "Content-Type": "application/json" });
+    return res.end(JSON.stringify({ giorno: q.giorno, tratte: seg.tratte, visite: seg.visite }));
   }
 
   if (!autorizzato(req)) {
