@@ -570,6 +570,19 @@ const server = http.createServer(async (req, res) => {
       dati.richieste[id] = richiesta;
       salva();
       inviaWs(aUid, { tipo: "richiesta" });
+      // Notifica push al destinatario (segnalazione di Gianluca 27/12/2026):
+      // la richiesta di connessione deve suonare sul telefono anche ad app
+      // chiusa, come i messaggi e le accettazioni. Se il destinatario è
+      // attivo in app in questo momento basta l'avviso in pagina.
+      if (!utenteAttivoInApp(aUid)) {
+        mandaPush(aUid, {
+          titolo: (io.nome || "Un contatto") + " — Messaggi",
+          testo: "Ti ha inviato una richiesta di connessione: apri l'app per rispondere!",
+          tipo: "richiesta",
+          tag: "richiesta-connessione",
+          url: "https://vetrinaoccasioni.site/messaggi/"
+        }).catch(() => {});
+      }
       return rispondi(res, 201, { richiesta: richiesta });
     }
     if (parti.length === 3 && parti[0] === "richieste" && req.method === "POST" && (parti[2] === "accetta" || parti[2] === "rifiuta")) {
@@ -1040,6 +1053,23 @@ server.on("upgrade", (req, socket, head) => {
     ws._uid = sess.uid;
     if (!connessioni.has(sess.uid)) connessioni.set(sess.uid, new Set());
     connessioni.get(sess.uid).add(ws);
+    // Chiamata in attesa per questo utente (arrivata mentre era fuori
+    // dall'app): gliela consegniamo appena si collega, così vede la
+    // schermata di chiamata in arrivo.
+    const pend = chiamateInAttesa.get(sess.uid);
+    if (pend) {
+      if (Date.now() - pend.tsMs < DURATA_CHIAMATA_MS) {
+        setTimeout(() => {
+          inviaWs(sess.uid, {
+            tipo: "chiamata-offerta", convId: pend.convId, daUid: pend.daUid,
+            sdp: pend.sdp, candidato: null, video: pend.video,
+            regId: "", recTipo: "voce"
+          });
+        }, 600);
+      } else {
+        chiamateInAttesa.delete(sess.uid);
+      }
+    }
     ws.on("close", () => {
       const set = connessioni.get(sess.uid);
       if (set) {
@@ -1056,6 +1086,12 @@ server.on("upgrade", (req, socket, head) => {
 // Il server NON tocca audio e video: inoltra solo i messaggi di
 // segnalazione (offerta, risposta, candidati ICE, rifiuto, chiusura)
 // tra i due partecipanti della conversazione, come un centralino.
+// Chiamate in attesa (segnalazione di Gianluca 27/12/2026): se chi riceve
+// non è in app, l'offerta NON va persa: resta in attesa 90 secondi e una
+// notifica push fa suonare il suo telefono; quando apre l'app, l'offerta
+// gli viene consegnata e vede la chiamata in arrivo.
+const DURATA_CHIAMATA_MS = 90 * 1000;
+const chiamateInAttesa = new Map(); // uid destinatario -> { convId, daUid, sdp, video, tsMs }
 const TIPI_SEGNALAZIONE = ["chiamata-offerta", "chiamata-risposta", "chiamata-candidato", "chiamata-rifiuta", "chiamata-chiudi", "registrazione-avviata", "registrazione-fermata"];
 wss.on("connection", (ws) => {
   ws.on("message", (grezzo) => {
@@ -1066,6 +1102,31 @@ wss.on("connection", (ws) => {
     if (!conv || !(conv.partecipanti || []).includes(ws._uid)) return;
     const altroUid = conv.partecipanti.find((x) => x !== ws._uid);
     if (!altroUid) return;
+    if (ev.tipo === "chiamata-offerta") {
+      chiamateInAttesa.set(altroUid, {
+        convId: ev.convId, daUid: ws._uid,
+        sdp: ev.sdp || null, video: !!ev.video, tsMs: Date.now()
+      });
+      // Notifica push di chiamata in arrivo: se il destinatario non è
+      // attivo in app, il telefono deve suonare come per una chiamata.
+      if (!utenteAttivoInApp(altroUid)) {
+        const chiamante = mioProfilo(ws._uid);
+        mandaPush(altroUid, {
+          titolo: "📞 " + ((chiamante && chiamante.nome) || "Un contatto") + " ti sta chiamando",
+          testo: ev.video
+            ? "Videochiamata in arrivo: tocca per aprire l'app e rispondere!"
+            : "Chiamata vocale in arrivo: tocca per aprire l'app e rispondere!",
+          tipo: "chiamata",
+          tag: "chiamata-" + ev.convId,
+          convId: ev.convId,
+          url: "https://vetrinaoccasioni.site/messaggi/"
+        }).catch(() => {});
+      }
+    }
+    if (ev.tipo === "chiamata-risposta" || ev.tipo === "chiamata-rifiuta" || ev.tipo === "chiamata-chiudi") {
+      chiamateInAttesa.delete(altroUid);
+      chiamateInAttesa.delete(ws._uid);
+    }
     inviaWs(altroUid, {
       tipo: ev.tipo,
       convId: ev.convId,
