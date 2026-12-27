@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Telefono di Bisesi Gianluca — chiamate con registrazione</title>
+<meta name="description" content="App Telefono di Bisesi Gianluca: chiamate vocali gratuite tra utenti dell'app, con registrazione salvata sul nostro server.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="App Telefono di Bisesi Gianluca">
+<meta property="og:description" content="Chiamate tra utenti dell'app con registrazione salvata sul nostro server.">
+<meta property="og:url" content="https://telefono.gianlucabisesisocialmediamanager.space/">
+<meta property="og:image" content="https://telefono.gianlucabisesisocialmediamanager.space/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://telefono.gianlucabisesisocialmediamanager.space/og-image.png">
+<meta name="theme-color" content="#0a2547">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="testata">
+  <img class="testata-logo" src="logo.png" alt="Logo App Telefono">
+  <div class="testata-testi">
+    <h1>App Telefono</h1>
+    <p>di Bisesi Gianluca — chiamate con registrazione sul nostro server</p>
+  </div>
+  <button id="btn-esci" class="btn-piccolo nascosto" type="button">Esci</button>
+</header>
+
+<!-- DIVENTA TESTER — schermata standard di apertura di tutte le app (regola ferrea 27/12/2026) -->
+<style>
+.tst-box{background:#fff8e1;border:2px solid #e0a800;border-radius:14px;padding:14px 16px;margin:12px auto;max-width:900px;text-align:center;box-shadow:0 1px 5px rgba(13,35,66,.08);font-family:inherit}
+.tst-box a.tst-btn{display:inline-block;background:#1f4e79;color:#fff;font-weight:700;font-size:1rem;padding:12px 18px;border-radius:10px;text-decoration:none}
+.tst-box .tst-strong{font-weight:800;margin:8px 0 2px;color:#0d2342}
+.tst-box .tst-small{font-size:.82rem;color:#5d7186;margin:2px 0 0}
+body.tel-dentro .tst-box{display:none !important}
+</style>
+<div class="tst-box">
+  <a class="tst-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfJTS2Oi8ita6qamXRVQevJ0YNheMk2NVEzEkaOAszwXXUfFA/viewform" target="_blank" rel="noopener">🧪 Diventa tester — provala gratis in anteprima</a>
+  <p class="tst-strong">Per te l'app sarà gratuita per sempre, in maniera illimitata.</p>
+  <p class="tst-small">Lascia la tua email Gmail: ti invitiamo alla prova ufficiale su Google Play.</p>
+</div>
+
+<main>
+  <!-- ===== ACCESSO / REGISTRAZIONE ===== -->
+  <section id="sezione-auth" class="scheda">
+    <h2>Accedi o registrati</h2>
+    <p class="nota">Le chiamate avvengono <strong>solo tra utenti registrati</strong> in questa app e vengono <strong>registrate</strong>: la registrazione è salvata sul nostro server e la possono riascoltare solo i due partecipanti alla chiamata.</p>
+    <div class="tab-auth">
+      <button id="tab-accedi" class="tab attiva" type="button">Accedi</button>
+      <button id="tab-registrati" class="tab" type="button">Registrati</button>
+    </div>
+
+    <form id="form-accesso" autocomplete="on">
+      <label>Nome utente o email
+        <input type="text" id="acc-utente" required autocomplete="username">
+      </label>
+      <label>Password
+        <input type="password" id="acc-password" required autocomplete="current-password">
+      </label>
+      <button class="btn-oro" type="submit">Accedi</button>
+      <p class="errore" id="err-accesso"></p>
+    </form>
+
+    <form id="form-registrazione" class="nascosto" autocomplete="on">
+      <label>Nome e cognome
+        <input type="text" id="reg-nome" required autocomplete="name">
+      </label>
+      <label>Nome utente (unico, ti identifica in rubrica)
+        <input type="text" id="reg-username" required autocomplete="username" pattern="[a-zA-Z0-9._-]{3,24}" title="3-24 caratteri: lettere, numeri, punto, trattino">
+      </label>
+      <label>Email
+        <input type="email" id="reg-email" required autocomplete="email">
+      </label>
+      <label>Password (almeno 8 caratteri)
+        <input type="password" id="reg-password" required minlength="8" autocomplete="new-password">
+      </label>
+      <label class="consenso">
+        <input type="checkbox" id="reg-consenso" required>
+        <span>Autorizzo a ricontattarmi via email per offerte e novità sui servizi di Siti Web &amp; Social Media Manager e accetto che le chiamate effettuate con questa app vengano registrate e conservate sul server del gestore, accessibili solo ai partecipanti.</span>
+      </label>
+      <button class="btn-oro" type="submit">Crea il mio account</button>
+      <button class="btn-google" id="btn-google" type="button">Registrati con Google</button>
+      <p class="errore" id="err-registrazione"></p>
+    </form>
+  </section>
+
+  <!-- ===== APP ===== -->
+  <section id="sezione-app" class="nascosto">
+    <div class="scheda">
+      <h2>📇 Rubrica</h2>
+      <p class="nota">Tocca <strong>📞 Chiama</strong> per telefonare. A inizio chiamata entrambi sentirete l'avviso: <em>«Questa chiamata viene registrata»</em>.</p>
+      <ul id="rubrica" class="rubrica"></ul>
+      <p class="nota nascosto" id="rubrica-vuota">Nessun altro utente registrato per ora: invita i tuoi contatti a installare l'app e registrarsi.</p>
+    </div>
+
+    <div class="scheda">
+      <h2>🎙️ Le mie registrazioni</h2>
+      <ul id="registrazioni" class="registrazioni"></ul>
+      <p class="nota nascosto" id="registrazioni-vuote">Ancora nessuna registrazione: compariranno qui dopo la prima chiamata.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ===== CHIAMATA IN ARRIVO ===== -->
+<div id="chiamata-arrivo" class="schermo-chiamata nascosto">
+  <img src="logo.png" alt="" class="chiamata-logo">
+  <p class="chiamata-da" id="arrivo-nome">Chiamata in arrivo</p>
+  <p class="chiamata-avviso">⚠️ La chiamata verrà registrata</p>
+  <div class="chiamata-bottoni">
+    <button id="btn-rifiuta" class="btn-tondo rifiuta" type="button" aria-label="Rifiuta">✖</button>
+    <button id="btn-accetta" class="btn-tondo accetta" type="button" aria-label="Accetta">📞</button>
+  </div>
+</div>
+
+<!-- ===== CHIAMATA IN CORSO ===== -->
+<div id="chiamata-corso" class="schermo-chiamata nascosto">
+  <img src="logo.png" alt="" class="chiamata-logo">
+  <p class="chiamata-da" id="corso-nome">In chiamata</p>
+  <p class="chiamata-stato" id="corso-stato">Connessione…</p>
+  <p class="chiamata-durata" id="corso-durata">00:00</p>
+  <p class="registrazione-on" id="corso-rec">🔴 Registrazione in corso — questa chiamata viene registrata</p>
+  <div class="chiamata-bottoni">
+    <button id="btn-muto" class="btn-tondo muto" type="button" aria-label="Muto">🎙️</button>
+    <button id="btn-chiudi" class="btn-tondo rifiuta" type="button" aria-label="Chiudi">📵</button>
+  </div>
+</div>
+
+<audio id="audio-remoto" autoplay playsinline></audio>
+
+<footer class="piede">
+  <p>App Telefono di <strong>Bisesi Gianluca</strong> — Siti Web &amp; Social Media Manager.<br>
+  Chiamate solo tra utenti dell'app; per i numeri telefonici veri serve un collegamento VoIP esterno.</p>
+</footer>
+
+<a class="firma-gb" href="https://gianlucabisesisocialmediamanager.space/" target="_blank" rel="noopener" title="Sito principale di Gianluca Bisesi">
+  <img src="firma-gb-medaglione.png" alt="Firma GB — Gianluca Bisesi">
+</a>
+
+<script src="app.js"></script>
+<style>
+.gbv-box{max-width:900px;margin:26px auto;padding:26px 22px;background:#fff7dd;border:2px solid #f5a300;border-radius:18px;text-align:center;font-family:Arial,Helvetica,sans-serif;color:#1c2b39}
+.gbv-box *{box-sizing:border-box}
+.gbv-riga{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+.gbv-foto{flex:0 1 240px;text-align:center}
+.gbv-foto img.pr{width:170px;height:170px;object-fit:cover;border-radius:50%;border:3px solid #f5a623}
+.gbv-nome{font-weight:800;font-size:1.12rem;margin-top:8px}
+.gbv-ruolo{color:#7a5b12;font-size:.95rem;margin-bottom:10px}
+/* Galleria locandine nel biglietto (sostituisce la locandina statica email marketing, 25/12/2026):
+   stesse 29 locandine della home, caricate dal sito principale con indirizzo assoluto.
+   Per aggiornarla: allineare l'elenco immagini qui sotto a locandine.js del sito principale. */
+.gbv-gal{overflow:hidden;margin-top:20px}
+.gbv-gal-in{display:flex;gap:12px;width:max-content;animation:gbvGal 116s linear infinite}
+.gbv-gal:hover .gbv-gal-in{animation-play-state:paused}
+.gbv-gal img{height:230px;width:auto;border-radius:12px;cursor:pointer;flex:0 0 auto;box-shadow:0 4px 12px rgba(10,37,71,.18)}
+@media (max-width:560px){.gbv-gal img{height:160px}}
+@keyframes gbvGal{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.gbv-gal-in{animation:none}}
+.gbv-lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99999;cursor:pointer}
+.gbv-lb.open{display:flex}
+.gbv-lb img{max-width:94vw;max-height:92vh;border-radius:10px}
+.gbv-corpo{flex:1 1 320px;min-width:280px}
+.gbv-corpo h3{color:#e67e00;font-size:1.55rem;margin:2px 0 10px}
+.gbv-scorri{overflow:hidden;white-space:nowrap;border-top:2px solid #f5a300;border-bottom:2px solid #f5a300;padding:6px 0;margin-bottom:12px}
+.gbv-scorri .in{display:inline-block;font-weight:800;animation:gbvScorri 16s linear infinite}
+.gbv-testo{font-size:1.06rem;line-height:1.55;margin:0 0 16px}
+.gbv-serv{background:#fffdf4;border:1.5px solid #f5a300;border-radius:14px;padding:16px 20px;margin:0 auto 16px;max-width:640px}
+.gbv-serv-t{color:#e67e00;font-weight:800;font-size:1.12rem;margin-bottom:8px}
+.gbv-serv ul{list-style:none;margin:0;padding:0;text-align:left}
+.gbv-serv li{padding:4px 0 4px 28px;position:relative;line-height:1.45}
+.gbv-serv li::before{content:"\2714";color:#1e8449;font-weight:900;position:absolute;left:2px}
+.gbv-offerta{display:block;color:#b8860b;font-weight:800;font-size:1.1rem;margin:6px 0;animation:gbvLamp 1.2s ease-in-out infinite}
+.gbv-promo{display:block;color:#1e8449;font-weight:800;font-size:1.1rem;margin:6px 0 16px}
+.gbv-bottoni{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.gbv-wa{display:inline-block;background:#25d366;color:#fff;font-weight:800;font-size:1.12rem;padding:14px 30px;border-radius:999px;text-decoration:none}
+.gbv-prev{display:inline-block;background:#1f4e79;color:#fff;font-weight:800;font-size:1.05rem;padding:14px 26px;border-radius:999px;text-decoration:none}
+@keyframes gbvScorri{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes gbvLamp{0%,100%{opacity:1}50%{opacity:.45}}
+.bp-chip{overflow:hidden}.bp-chip-wide{width:96px!important}.bp-chip img.bp-logo{max-width:100%;max-height:26px;object-fit:contain;display:block}.bp-chip-wide img.bp-logo{width:88px;height:auto;max-height:28px}.bp-pop{position:fixed;inset:0;background:rgba(6,20,40,.72);display:none;align-items:center;justify-content:center;z-index:99999;padding:18px}.bp-pop.open{display:flex}.bp-pop-in{background:#fff;border:3px solid #c9a227;border-radius:18px;max-width:430px;width:100%;padding:24px 20px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45);max-height:92vh;overflow:auto}.bp-pop-ico{font-size:2.3rem}.bp-pop-in p{font-size:1.02rem;line-height:1.5;color:#20303f;margin:8px 0 14px}.bp-btn{background:linear-gradient(180deg,#123c6e,#0a2547);color:#fff;border:2px solid #c9a227;border-radius:999px;padding:10px 22px;font-weight:800;font-size:.98rem;cursor:pointer;margin:4px}.bp-btn-oro{background:linear-gradient(180deg,#f5c542,#d9a41c);color:#20303f;border:2px solid #c9a227}.bp-form{display:none;text-align:left;margin-top:10px}.bp-form.open{display:block}.bp-form label{display:block;font-size:.85rem;font-weight:700;color:#20303f;margin:8px 0 3px}.bp-form input[type=text],.bp-form input[type=email]{width:100%;padding:9px 10px;border:1.5px solid #b9c6d2;border-radius:9px;font-size:.95rem;box-sizing:border-box}.bp-form .bp-cons{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;font-weight:400;margin-top:10px}.bp-ok{display:none;background:#e7f7e7;border:1.5px solid #3d9e4d;border-radius:10px;padding:10px;margin-top:12px;font-size:.92rem}.bp-pill{display:flex;align-items:center;justify-content:center;gap:14px;width:92%;max-width:900px;margin:0 auto 12px;padding:13px 26px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:1.06rem;line-height:1.25;text-align:center;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}
+.bp-pill .bp-cta{font-weight:900;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.bp-chip{flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;box-sizing:border-box}
+.bp-chip small{font-size:.85rem}
+.bp-satispay{background:linear-gradient(135deg,#ff3d2e,#e01e14);color:#ffffff}
+.bp-satispay .bp-chip{background:#ffffff;color:#e01e14}
+.bp-revolut{background:#0b0b0d;color:#ffffff}
+.bp-revolut .bp-chip{background:#ffffff;color:#0b0b0d}
+.bp-revbiz{background:linear-gradient(135deg,#123a63,#0a1e38);color:#ffffff}
+.bp-revbiz .bp-chip{background:#ffffff;color:#0a2a52}
+.bp-duo{background:linear-gradient(135deg,#d9ab2d,#a87f14);color:#2e2100}
+.bp-duo .bp-chip{background:#3a2c05;color:#f2c94c}
+.bp-edison{background:linear-gradient(135deg,#8dc63f,#4c9a2a);color:#ffffff}
+.bp-edison .bp-chip{background:#ffffff;color:#4c9a2a}
+
+
+@media (max-width:560px){.bp-pill{font-size:.95rem;padding:12px 16px;gap:10px}.bp-chip{width:32px;height:32px;font-size:1rem}}
+</style>
+<div class="gbv-box">
+  <div class="gbv-riga">
+    <div class="gbv-foto">
+      <img class="pr" src="https://gianlucabisesisocialmediamanager.space/foto-ufficio-gianluca.jpg" alt="Gianluca Bisesi alla scrivania, con i siti realizzati sulla bacheca">
+      <div class="gbv-nome">Gianluca Bisesi</div>
+      <div class="gbv-ruolo">Webmaster &amp; Social Media Manager</div>
+    </div>
+    <div class="gbv-corpo">
+      <h3>Vuoi che lo facciamo noi?</h3>
+      <div class="gbv-scorri"><span class="in"><span style="color:#e67e00">SITO VETRINA 99&euro;</span> <span>&bull;</span> <span style="color:#2471a3">GESTIONE SOCIAL 99&euro;/MESE</span> <span>&bull;</span> <span style="color:#7d3c98">PACCHETTO COMPLETO 150&euro;/MESE</span> <span>&bull;</span> <span style="color:#1e8449">APP VETRINA 249&euro;</span> <span>&bull;</span> <span style="color:#b03a2e">APP SU MISURA DA 499&euro;</span> <span>&bull;</span> <span style="color:#e67e00">PREVENTIVO GRATUITO</span> <span>&bull;</span> <span style="color:#e67e00">SITO VETRINA 99&euro;</span> <span>&bull;</span> <span style="color:#2471a3">GESTIONE SOCIAL 99&euro;/MESE</span> <span>&bull;</span> <span style="color:#7d3c98">PACCHETTO COMPLETO 150&euro;/MESE</span> <span>&bull;</span> <span style="color:#1e8449">APP VETRINA 249&euro;</span> <span>&bull;</span> <span style="color:#b03a2e">APP SU MISURA DA 499&euro;</span> <span>&bull;</span> <span style="color:#e67e00">PREVENTIVO GRATUITO</span> <span>&bull;</span> </span></div>
+      <p class="gbv-testo">Creiamo il tuo sito vetrina a <b>99&euro; per sempre</b> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99&euro;/mese, pacchetto completo a 150&euro;/mese.</p>
+      <div class="gbv-serv"><div class="gbv-serv-t">COSA FACCIAMO PER TE</div><ul>
+        <li>Sito vetrina professionale con i tuoi servizi e i tuoi contatti</li>
+        <li>Gestione di Facebook e Instagram: post, locandine e sponsorizzate</li>
+        <li>La tua app vetrina e app su misura per la tua attivit&agrave;</li>
+        <li>Email marketing e newsletter ai tuoi clienti</li>
+        <li>Scheda Google e presenza sui motori di ricerca</li>
+      </ul></div>
+      <span class="gbv-offerta">OFFERTA EMAIL MARKETING: 5.000 invii al mese + gestione newsletter a 30&euro;/mese &mdash; valida fino al 31/12/2026</span>
+      <span class="gbv-promo">PROMO APP: la tua app vetrina a 249&euro; una tantum</span>
+      <div class="gbv-bottoni"><a class="gbv-wa" href="https://wa.me/393791607767" target="_blank" rel="noopener">Scrivimi su WhatsApp</a><a class="gbv-prev" href="https://gianlucabisesisocialmediamanager.space/#contatti">Chiedi un preventivo gratuito</a></div>
+    </div>
+  </div>
+  <div class="gbv-gal" aria-label="Galleria locandine">
+    <div class="gbv-gal-in">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-vetrina-99-codice.jpg" alt="Dietro ogni sito: ore e ore di codice — il tuo sito vetrina a 99 euro" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/buon-natale-2026.jpg" alt="Locandina di auguri: Buon Natale 2026" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-vetrina.jpg" alt="Locandina Sito Vetrina: la tua attività online in una pagina" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/e-commerce.jpg" alt="Locandina E-commerce: vendi online i tuoi prodotti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/gestione-social.jpg" alt="Locandina Gestione Social: pagine Facebook e Instagram curate per te" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/email-marketing.jpg" alt="Locandina Email Marketing: newsletter e invii ai tuoi clienti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/landing-page.jpg" alt="Locandina Landing Page: una pagina che trasforma le visite in contatti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/portfolio.jpg" alt="Locandina Portfolio: mostra i tuoi lavori al meglio" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-hotel-bb.jpg" alt="Locandina Sito per Hotel e B&B: più prenotazioni dirette" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-professionisti.jpg" alt="Locandina Sito per Professionisti: studi e consulenti online" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-ristorante.jpg" alt="Locandina Sito per Ristoranti: menu e prenotazioni online" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/blog.jpg" alt="Locandina Blog: articoli che ti fanno trovare su Google" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro per sempre" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-social.jpg" alt="Offerta Gestione Social a 99 euro al mese" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-completo.jpg" alt="Offerta Pacchetto Completo sito e social a 150 euro al mese" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-vetrina.jpg" alt="Offerta App Vetrina per la tua attività" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-misura.jpg" alt="Offerta App su Misura per la tua attività" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-fatture.jpg" alt="Locandina App Fatture di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-su-misura.jpg" alt="Locandina App su Misura di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-buste-paga.jpg" alt="Locandina App Buste Paga di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-centri-sportivi.jpg" alt="Locandina App Centri Sportivi di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-cv.jpg" alt="Locandina App Genera CV di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-deliveroo.jpg" alt="Locandina App Deliveroo di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-diario-tratte.jpg" alt="Locandina App Diario Tratte di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-dieta.jpg" alt="Locandina App Dieta di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-risolvi.jpg" alt="Locandina App Risolvi Algebra e Geometria di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/satispay.jpg" alt="Locandina Satispay: 5 euro di benvenuto per te" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/revolut.jpg" alt="Locandina Revolut: unisciti a milioni di utenti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/revolut-business.jpg" alt="Locandina Revolut Business: il conto business semplice e veloce" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-vetrina-99-codice.jpg" alt="Dietro ogni sito: ore e ore di codice — il tuo sito vetrina a 99 euro" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/buon-natale-2026.jpg" alt="Locandina di auguri: Buon Natale 2026" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-vetrina.jpg" alt="Locandina Sito Vetrina: la tua attività online in una pagina" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/e-commerce.jpg" alt="Locandina E-commerce: vendi online i tuoi prodotti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/gestione-social.jpg" alt="Locandina Gestione Social: pagine Facebook e Instagram curate per te" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/email-marketing.jpg" alt="Locandina Email Marketing: newsletter e invii ai tuoi clienti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/landing-page.jpg" alt="Locandina Landing Page: una pagina che trasforma le visite in contatti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/portfolio.jpg" alt="Locandina Portfolio: mostra i tuoi lavori al meglio" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-hotel-bb.jpg" alt="Locandina Sito per Hotel e B&B: più prenotazioni dirette" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-professionisti.jpg" alt="Locandina Sito per Professionisti: studi e consulenti online" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-ristorante.jpg" alt="Locandina Sito per Ristoranti: menu e prenotazioni online" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/blog.jpg" alt="Locandina Blog: articoli che ti fanno trovare su Google" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro per sempre" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-social.jpg" alt="Offerta Gestione Social a 99 euro al mese" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-completo.jpg" alt="Offerta Pacchetto Completo sito e social a 150 euro al mese" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-vetrina.jpg" alt="Offerta App Vetrina per la tua attività" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-misura.jpg" alt="Offerta App su Misura per la tua attività" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-fatture.jpg" alt="Locandina App Fatture di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-su-misura.jpg" alt="Locandina App su Misura di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-buste-paga.jpg" alt="Locandina App Buste Paga di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-centri-sportivi.jpg" alt="Locandina App Centri Sportivi di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-cv.jpg" alt="Locandina App Genera CV di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-deliveroo.jpg" alt="Locandina App Deliveroo di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-diario-tratte.jpg" alt="Locandina App Diario Tratte di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-dieta.jpg" alt="Locandina App Dieta di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/app-risolvi.jpg" alt="Locandina App Risolvi Algebra e Geometria di Bisesi Gianluca" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/satispay.jpg" alt="Locandina Satispay: 5 euro di benvenuto per te" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/revolut.jpg" alt="Locandina Revolut: unisciti a milioni di utenti" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/revolut-business.jpg" alt="Locandina Revolut Business: il conto business semplice e veloce" loading="lazy">
+    </div>
+  </div>
+</div>
+<!-- BANNER BANCHE COMPATTI A PILLOLA (formato approvato da Gianluca il 25/12/2026: sostituiscono i vecchi banner grandi) -->
+<a class="bp-pill bp-satispay" href="https://web.satispay.com/promocode/289ca38e-bb15-440d-ae0c-bcb210de883a" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/satispay.svg" alt="Satispay"></span><span>Non hai ancora Satispay? Per te <b>5€ di benvenuto</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
+<a class="bp-pill bp-revolut" href="https://revolut.com/referral/?referral-code=bisesig!DEC1-26-AR&geo-redirect" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/revolut.svg" alt="Revolut"></span><span>Non hai ancora Revolut? Unisciti a <b>oltre 80 milioni di utenti</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
+<a class="bp-pill bp-revbiz" href="https://business.revolut.com/signup?promo=C2B-DEC2-26-AR-H1&ext=bisesig&context=C2B_REFERRAL" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/revolut.svg" alt="Revolut"></span><span>Hai un'azienda? <b>Revolut Business</b>, il conto business semplice e veloce &nbsp;<span class="bp-cta">Apri il conto</span></span></a>
+<a class="bp-pill bp-paypal" href="#" onclick="document.getElementById('bpPop').classList.add('open');return false;"><span class="bp-chip"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/paypal.svg" alt="PayPal"></span><span>Paghi a rate con <b>PayPal</b> &nbsp;<span class="bp-cta">In attivazione</span></span></a>
+<a class="bp-pill bp-stripe" href="#" onclick="document.getElementById('bpPop').classList.add('open');return false;"><span class="bp-chip"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/stripe.svg" alt="Stripe"></span><span>Paghi a rate con <b>Stripe</b> &nbsp;<span class="bp-cta">In attivazione</span></span></a>
+<a class="bp-pill bp-edison" href="https://aklam.io/yv1GC9uJ" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/edison.svg" alt="Edison"></span><span>Passi a <b>Edison</b>? Luce e gas con <b>bonus di benvenuto</b> &nbsp;<span class="bp-cta">Scopri l'offerta</span></span></a>
+<a class="bp-pill bp-duo" href="https://gianlucabisesisocialmediamanager.space/vetrina-duo.html" target="_blank" rel="noopener"><span class="bp-chip"><small>VD</small></span><span><b>Vetrina Duo</b>: card sconti <b>-50% e 2x1</b> a <b>4,99€/anno</b> &nbsp;<span class="bp-cta">Scopri di più</span></span></a>
+
+<script>
+/* Galleria biglietto SEMPRE AGGIORNATA (regola di Gianluca 25/12/2026): l'elenco locandine
+   viene letto dal manifest del sito principale (locandine.js): quando si aggiunge una
+   locandina alla galleria della home, TUTTI i biglietti su tutti i siti la mostrano da soli.
+   Se il manifest non si carica, resta visibile l'elenco statico di riserva qui sopra. */
+(function(){
+  function build(){
+    if(!window.LOCANDINE||!window.LOCANDINE.length) return false;
+    var base='https://gianlucabisesisocialmediamanager.space/';
+    var strips=document.querySelectorAll('.gbv-gal-in');
+    for(var k=0;k<strips.length;k++){
+      var html='';
+      for(var r=0;r<2;r++){ for(var i=0;i<window.LOCANDINE.length;i++){ var l=window.LOCANDINE[i];
+        html+='<img src="'+base+l.src+'" alt="'+String(l.alt||'').replace(/"/g,'&quot;')+'" loading="lazy">'; } }
+      strips[k].innerHTML=html;
+    }
+    return true;
+  }
+  if(build()) return;
+  var sc=document.createElement('script');
+  sc.src='https://gianlucabisesisocialmediamanager.space/locandine.js';
+  sc.onload=build;
+  document.head.appendChild(sc);
+})();
+</script>
+<div class="bp-pop" id="bpPop" role="dialog" aria-label="Pagamenti a rate in attivazione"><div class="bp-pop-in"><div class="bp-pop-ico">💳</div><p>I pagamenti a rate con <b>PayPal</b> e <b>Stripe</b> sono <b>in attivazione</b>: saranno disponibili su questo sito da <b>febbraio 2027</b>.</p><button type="button" onclick="document.getElementById('bpPop').classList.remove('open')">Ho capito</button><br><button type="button" class="bp-btn bp-btn-oro" onclick="bpMostraForm()">Aggiornami quando saranno disponibili</button><div class="bp-form" id="bpForm"><label>Nome</label><input type="text" id="bpNome" autocomplete="given-name"><label>Cognome</label><input type="text" id="bpCognome" autocomplete="family-name"><label>Email</label><input type="email" id="bpEmail" autocomplete="email"><label class="bp-cons"><input type="checkbox" id="bpConsenso"> <span>Autorizzo a ricontattarmi via email per avvisarmi quando i pagamenti a rate saranno disponibili e per offerte sui servizi di Siti Web &amp; Social Media Manager.</span></label><div style="text-align:center;margin-top:10px"><button type="button" class="bp-btn" onclick="bpSalvaAttesa(this)">Avvisami</button></div><div class="bp-ok" id="bpOk">Perfetto! Ti avviseremo appena i pagamenti a rate con PayPal e Stripe saranno attivi.</div></div></div></div><div class="gbv-lb" id="gbvLb" role="dialog" aria-label="Locandina ingrandita"><img id="gbvLbImg" src="" alt="Locandina ingrandita"></div>
+<script>
+(function(){if(window.__gbvLb)return;window.__gbvLb=1;
+var lb=document.getElementById('gbvLb'),li=document.getElementById('gbvLbImg');
+document.addEventListener('click',function(e){
+  if(e.target.closest&&e.target.closest('.gbv-gal img')){li.src=e.target.src;lb.classList.add('open');}
+  else if(e.target===lb||e.target===li){lb.classList.remove('open');li.src='';}
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classList.remove('open');li.src='';}});
+})();
+</script>
+<!-- FINE BIGLIETTO COMPLETO -->
+<script>function bpMostraForm(){document.getElementById("bpForm").classList.add("open");}function bpSalvaAttesa(btn){var n=document.getElementById("bpNome").value.trim(),c=document.getElementById("bpCognome").value.trim(),e=document.getElementById("bpEmail").value.trim(),ok=document.getElementById("bpConsenso").checked;if(!n||!c||e.indexOf("@")<1||e.indexOf(".")<3){alert("Inserisci nome, cognome e un indirizzo email valido.");return;}if(!ok){alert("Per poterti avvisare serve la tua autorizzazione: spunta la casella.");return;}btn.disabled=true;btn.textContent="Invio in corso…";var body={fields:{nome:{stringValue:n},cognome:{stringValue:c},email:{stringValue:e.toLowerCase()},consenso:{booleanValue:true},servizio:{stringValue:"pagamenti-rate-paypal-stripe"},sito:{stringValue:location.hostname},data:{timestampValue:new Date().toISOString()}}};fetch("https://firestore.googleapis.com/v1/projects/vetrina-occasioni/databases/(default)/documents/attese-pagamenti",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw 0;document.getElementById("bpOk").style.display="block";btn.textContent="Fatto ✓";}).catch(function(){btn.disabled=false;btn.textContent="Avvisami";alert("Invio non riuscito: riprova tra poco.");});}</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* App Telefono di Bisesi Gianluca — palette navy/oro */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#0a2547 0%,#0d2f57 60%,#0a2547 100%);color:#eaf1f8;min-height:100vh}
+.nascosto{display:none !important}
+
+/* Testata */
+.testata{display:flex;align-items:center;gap:14px;max-width:900px;margin:0 auto;padding:16px 16px 4px}
+.testata-logo{width:64px;height:64px;border-radius:14px;border:2px solid #f5a623;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.testata-testi{flex:1}
+.testata-testi h1{margin:0;font-size:1.55rem;color:#f5a623;letter-spacing:.3px}
+.testata-testi p{margin:2px 0 0;font-size:.9rem;color:#bcd0e6}
+.btn-piccolo{background:transparent;border:1.5px solid #f5a623;color:#f5a623;border-radius:999px;padding:7px 16px;font-weight:700;cursor:pointer;font-family:inherit}
+.btn-piccolo:hover{background:#f5a623;color:#0a2547}
+
+main{max-width:900px;margin:0 auto;padding:6px 14px 10px}
+
+/* Schede */
+.scheda{background:rgba(255,255,255,.97);color:#0d2342;border-radius:16px;padding:20px 20px 14px;margin:14px 0;box-shadow:0 6px 22px rgba(0,0,0,.30);border-top:4px solid #f5a623}
+.scheda h2{margin:0 0 8px;font-size:1.25rem;color:#0d2342}
+.nota{font-size:.92rem;color:#48607c;line-height:1.5;margin:6px 0 12px}
+.errore{color:#b00020;font-weight:700;min-height:1.2em;margin:8px 0 0}
+
+/* Form */
+.tab-auth{display:flex;gap:8px;margin-bottom:14px}
+.tab{flex:1;padding:11px;border-radius:10px;border:2px solid #1f4e79;background:#fff;color:#1f4e79;font-weight:800;cursor:pointer;font-family:inherit;font-size:1rem}
+.tab.attiva{background:#1f4e79;color:#fff}
+form label{display:block;font-weight:700;font-size:.9rem;color:#24405e;margin:0 0 12px}
+form input[type=text],form input[type=email],form input[type=password]{width:100%;margin-top:5px;padding:12px;border:1.5px solid #b9c6d2;border-radius:10px;font-size:1rem;font-family:inherit}
+form input:focus{outline:2px solid #f5a623;border-color:#f5a623}
+.consenso{display:flex;gap:9px;align-items:flex-start;font-weight:400 !important;font-size:.83rem !important;line-height:1.45;color:#40536b}
+.consenso input{margin-top:3px;width:19px;height:19px;flex:0 0 auto}
+.btn-oro{display:block;width:100%;background:linear-gradient(120deg,#f5a623,#ffc94d);color:#14243e;border:0;border-radius:999px;padding:14px;font-size:1.05rem;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 5px 16px rgba(245,166,35,.4)}
+.btn-oro:hover{filter:brightness(1.06)}
+.btn-google{display:block;width:100%;margin-top:10px;background:#fff;color:#1f4e79;border:2px solid #1f4e79;border-radius:999px;padding:12px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit}
+
+/* Rubrica */
+.rubrica{list-style:none;margin:0;padding:0}
+.rubrica li{display:flex;align-items:center;gap:12px;padding:11px 6px;border-bottom:1px solid #e3ebf3}
+.rubrica li:last-child{border-bottom:0}
+.pallino{width:13px;height:13px;border-radius:50%;background:#b6c3d0;flex:0 0 auto}
+.pallino.on{background:#2fae4e;box-shadow:0 0 0 3px rgba(47,174,78,.2)}
+.rubrica .chi{flex:1;min-width:0}
+.rubrica .nome{font-weight:800;color:#0d2342}
+.rubrica .user{font-size:.83rem;color:#7186a0}
+.btn-chiama{background:#1f9d4d;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn-chiama:disabled{background:#a9bccd;cursor:not-allowed}
+
+/* Registrazioni */
+.registrazioni{list-style:none;margin:0;padding:0}
+.registrazioni li{padding:11px 6px;border-bottom:1px solid #e3ebf3}
+.registrazioni li:last-child{border-bottom:0}
+.registrazioni .meta{font-size:.9rem;color:#40536b;margin-bottom:6px}
+.registrazioni .meta b{color:#0d2342}
+.registrazioni audio{width:100%;height:38px}
+.registrazioni .scarica{display:inline-block;margin-top:4px;font-weight:700;color:#1f4e79}
+
+/* Schermi chiamata */
+.schermo-chiamata{position:fixed;inset:0;z-index:500;background:linear-gradient(180deg,#0a2547,#123c6e);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center}
+.chiamata-logo{width:110px;height:110px;border-radius:24px;border:3px solid #f5a623}
+.chiamata-da{font-size:1.5rem;font-weight:800;color:#fff;margin:8px 0 0}
+.chiamata-avviso{color:#ffc94d;font-weight:700;margin:0}
+.chiamata-stato{color:#bcd0e6;margin:0}
+.chiamata-durata{font-size:2rem;font-weight:800;color:#fff;margin:2px 0;font-variant-numeric:tabular-nums}
+.registrazione-on{background:rgba(200,0,0,.18);border:1.5px solid #ff5252;color:#ffb3b3;font-weight:800;border-radius:999px;padding:8px 18px;animation:recPulse 1.6s ease-in-out infinite}
+@keyframes recPulse{0%,100%{opacity:1}50%{opacity:.55}}
+.chiamata-bottoni{display:flex;gap:34px;margin-top:22px}
+.btn-tondo{width:72px;height:72px;border-radius:50%;border:0;font-size:1.7rem;cursor:pointer;color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.btn-tondo.accetta{background:#1f9d4d;animation:recPulse 1.2s ease-in-out infinite}
+.btn-tondo.rifiuta{background:#d32f2f}
+.btn-tondo.muto{background:#33567e}
+.btn-tondo.muto.attivo{background:#f5a623;color:#14243e}
+
+/* Piede e firma */
+.piede{max-width:900px;margin:8px auto 0;padding:10px 18px 90px;text-align:center;font-size:.85rem;color:#8fa8c4;line-height:1.55}
+.firma-gb{position:fixed;right:10px;bottom:10px;z-index:400;width:64px;height:64px}
+.firma-gb img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.45))}
+@media (max-width:560px){.testata-testi h1{font-size:1.3rem}.scheda{padding:16px 14px 10px}}
+
+/* Dentro l'app installata: solo materiale dell'app (regola ferrea Gianluca 27/12/2026) */
+@media (display-mode: standalone) {
+  .bp-pill, .bp-pop, .gbv-box, .rete-strip, .tst-box { display: none !important; }
+}
