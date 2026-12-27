@@ -4,7 +4,8 @@
 // Firebase Auth: il client presenta qui il suo token Firebase e riceve
 // una sessione nostra (JWT HS256, 30 giorni). TUTTI i dati della chat
 // (profili, nomi utente, richieste, conversazioni, messaggi, presenze,
-// blocchi, registrazioni push) vivono in dati.json su QUESTO server.
+// blocchi, registrazioni push, registrazioni delle chiamate) vivono
+// in dati.json e nella cartella registrazioni/ su QUESTO server.
 //
 // Solo Node puro + pacchetti «ws» e «web-push» (niente moduli nativi).
 // Ascolta su 127.0.0.1:8093; nginx espone il servizio come /api-messaggi/.
@@ -24,6 +25,10 @@ const PROGETTO_FIREBASE = "vetrina-occasioni";
 const FILE_CONFIG = path.join(__dirname, "config.json");
 const FILE_DATI = path.join(__dirname, "dati.json");
 const MAX_BODY = 6 * 1024 * 1024; // 6 MB (i file in chat arrivano in base64)
+const DIR_REGISTRAZIONI = path.join(__dirname, "registrazioni"); // file audio/video delle chiamate registrate
+const MAX_CHUNK_REG = 16 * 1024 * 1024; // 16 MB per singolo pezzo di registrazione
+const MAX_FILE_REG = 400 * 1024 * 1024; // 400 MB per intera registrazione
+try { fs.mkdirSync(DIR_REGISTRAZIONI, { recursive: true }); } catch (e) {}
 const SCADENZA_SESSIONE_MS = 30 * 24 * 60 * 60 * 1000; // 30 giorni
 const SOGLIA_PUSH_MS = 45 * 1000; // oltre 45 s senza presenza: push
 
@@ -53,7 +58,7 @@ webPush.setVapidDetails("https://vetrinaoccasioni.site/messaggi/", config.vapidP
 
 // ---------- Dati (dati.json, salvataggio atomico tmp+rename) ----------
 function datiVuoti() {
-  return { utenti: {}, nomi: {}, richieste: {}, conversazioni: {}, messaggi: {}, stati: {} };
+  return { utenti: {}, nomi: {}, richieste: {}, conversazioni: {}, messaggi: {}, stati: {}, registrazioni: {} };
 }
 let dati = datiVuoti();
 try {
@@ -362,6 +367,48 @@ function sessioneDa(req) {
   const h = req.headers["authorization"] || "";
   if (!h.startsWith("Bearer ")) return null;
   return verificaSessione(h.slice(7));
+}
+
+// ---------- Registrazioni chiamate: corpo grezzo e file ----------
+// I pezzi di registrazione arrivano come corpo binario (octet-stream),
+// non JSON: si leggono così come sono e si accodano al file.
+function leggiBodyGrezzo(req) {
+  return new Promise((resolve, reject) => {
+    const pezzi = [];
+    let totale = 0;
+    req.on("data", (c) => {
+      totale += c.length;
+      if (totale > MAX_CHUNK_REG) {
+        reject(new Error("body-troppo-grande"));
+        req.destroy();
+        return;
+      }
+      pezzi.push(c);
+    });
+    req.on("end", () => resolve(Buffer.concat(pezzi)));
+    req.on("error", reject);
+  });
+}
+// L'id registrazione lo genera il client: solo caratteri sicuri,
+// così il nome del file non può mai uscire dalla cartella.
+function idRegistrazioneValido(id) {
+  return typeof id === "string" && /^[a-zA-Z0-9_-]{8,64}$/.test(id);
+}
+function fileRegistrazione(id) {
+  return path.join(DIR_REGISTRAZIONI, id + ".webm");
+}
+function registrazionePubblica(rec, mioUid) {
+  return {
+    id: rec.id,
+    convId: rec.convId,
+    altroUid: (rec.partecipanti || []).find((x) => x !== mioUid) || "",
+    tipo: rec.tipo || "voce",
+    registrataDa: rec.registrataDa,
+    registrataDaMe: rec.registrataDa === mioUid,
+    inizio: rec.inizio || 0,
+    durataSec: rec.durataSec || 0,
+    byte: rec.byte || 0
+  };
 }
 
 const server = http.createServer(async (req, res) => {
@@ -807,6 +854,120 @@ const server = http.createServer(async (req, res) => {
       return rispondi(res, 200, { ok: true });
     }
 
+    // ----- Registrazioni delle chiamate (audio/video) -----
+    // Il client registra sul telefono (mix audio, o video composto su
+    // canvas) e carica il file a pezzi; qui i pezzi si accodano al
+    // file della registrazione e i metadati stanno in dati.json.
+    // Solo i due partecipanti della conversazione possono caricare,
+    // elencare e scaricare le registrazioni di quella conversazione.
+    if (req.method === "POST" && percorso === "/registrazioni/chunk") {
+      const regId = u.searchParams.get("id") || "";
+      const convId = u.searchParams.get("convId") || "";
+      if (!idRegistrazioneValido(regId)) return rispondi(res, 400, { errore: "id-non-valido" });
+      const conv = dati.conversazioni[convId];
+      if (!conv || !(conv.partecipanti || []).includes(mioUid)) {
+        return rispondi(res, 404, { errore: "conversazione-inesistente" });
+      }
+      let rec = dati.registrazioni[regId];
+      if (rec) {
+        if (rec.convId !== convId) return rispondi(res, 400, { errore: "registrazione-altra-conversazione" });
+        if (!(rec.partecipanti || []).includes(mioUid)) return rispondi(res, 403, { errore: "non-partecipante" });
+        if (rec.stato !== "in-corso") return rispondi(res, 409, { errore: "registrazione-gia-chiusa" });
+      }
+      const buf = await leggiBodyGrezzo(req);
+      if (!rec) {
+        rec = {
+          id: regId,
+          convId: convId,
+          partecipanti: (conv.partecipanti || []).slice(),
+          registrataDa: mioUid,
+          tipo: u.searchParams.get("tipo") === "video" ? "video" : "voce",
+          inizio: Date.now(),
+          fine: 0,
+          durataSec: 0,
+          byte: 0,
+          stato: "in-corso"
+        };
+        dati.registrazioni[regId] = rec;
+      }
+      if ((rec.byte || 0) + buf.length > MAX_FILE_REG) {
+        // Oltre il tetto: la registrazione si scarta del tutto.
+        delete dati.registrazioni[regId];
+        salva();
+        try { fs.unlinkSync(fileRegistrazione(regId)); } catch (e) {}
+        return rispondi(res, 413, { errore: "registrazione-troppo-grande", messaggio: "La registrazione ha superato la dimensione massima." });
+      }
+      fs.appendFileSync(fileRegistrazione(regId), buf);
+      rec.byte = (rec.byte || 0) + buf.length;
+      salva();
+      return rispondi(res, 200, { ok: true, byte: rec.byte });
+    }
+    if (req.method === "POST" && percorso === "/registrazioni/fine") {
+      const body = await leggiBody(req);
+      const regId = body.id || "";
+      if (!idRegistrazioneValido(regId)) return rispondi(res, 400, { errore: "id-non-valido" });
+      const rec = dati.registrazioni[regId];
+      if (!rec) return rispondi(res, 404, { errore: "registrazione-inesistente" });
+      if (!(rec.partecipanti || []).includes(mioUid)) return rispondi(res, 403, { errore: "non-partecipante" });
+      if (body.convId && body.convId !== rec.convId) return rispondi(res, 400, { errore: "registrazione-altra-conversazione" });
+      if (body.tipo === "video" || body.tipo === "voce") rec.tipo = body.tipo;
+      if (typeof body.inizio === "number" && body.inizio > 0) rec.inizio = body.inizio;
+      if (typeof body.durataSec === "number" && body.durataSec >= 0) rec.durataSec = Math.round(body.durataSec);
+      rec.fine = Date.now();
+      rec.stato = "pronta";
+      salva();
+      const altroUid = (rec.partecipanti || []).find((x) => x !== mioUid);
+      if (altroUid) inviaWs(altroUid, { tipo: "registrazione-pronta", convId: rec.convId, regId: rec.id });
+      return rispondi(res, 200, { registrazione: registrazionePubblica(rec, mioUid) });
+    }
+    if (req.method === "GET" && percorso === "/registrazioni") {
+      const mie = Object.values(dati.registrazioni || {})
+        .filter((r) => r.stato === "pronta" && (r.partecipanti || []).includes(mioUid))
+        .sort((a, b) => (b.inizio || 0) - (a.inizio || 0))
+        .map((r) => registrazionePubblica(r, mioUid));
+      return rispondi(res, 200, { registrazioni: mie });
+    }
+    if (req.method === "GET" && parti.length === 3 && parti[0] === "registrazioni" && parti[2] === "file") {
+      const rec = (dati.registrazioni || {})[parti[1]];
+      if (!rec) return rispondi(res, 404, { errore: "registrazione-inesistente" });
+      if (!(rec.partecipanti || []).includes(mioUid)) return rispondi(res, 403, { errore: "non-partecipante" });
+      const percorsoFile = fileRegistrazione(rec.id);
+      let grandezza = 0;
+      try { grandezza = fs.statSync(percorsoFile).size; } catch (e) {
+        return rispondi(res, 404, { errore: "file-inesistente" });
+      }
+      const nomeFile = "registrazione-" + (rec.tipo === "video" ? "videochiamata" : "chiamata") + "-" +
+        new Date(rec.inizio || Date.now()).toISOString().slice(0, 19).replace(/[:T]/g, "-") + ".webm";
+      const intestazioni = {
+        "Content-Type": rec.tipo === "video" ? "video/webm" : "audio/webm",
+        "Access-Control-Allow-Origin": "*",
+        "Accept-Ranges": "bytes"
+      };
+      // Supporto Range: serve al player del browser per riprodurre e
+      // saltare avanti/indietro nel file.
+      let inizio = 0;
+      let fine = grandezza - 1;
+      let statoHttp = 200;
+      const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || "");
+      if (range) {
+        if (range[1]) inizio = parseInt(range[1], 10);
+        if (range[2]) fine = Math.min(parseInt(range[2], 10), grandezza - 1);
+        if (!isFinite(inizio) || !isFinite(fine) || inizio > fine || inizio >= grandezza) {
+          res.writeHead(416, { "Content-Range": "bytes */" + grandezza, "Access-Control-Allow-Origin": "*" });
+          return res.end();
+        }
+        statoHttp = 206;
+        intestazioni["Content-Range"] = "bytes " + inizio + "-" + fine + "/" + grandezza;
+      } else {
+        intestazioni["Content-Disposition"] = "attachment; filename=\"" + nomeFile + "\"";
+      }
+      intestazioni["Content-Length"] = fine - inizio + 1;
+      res.writeHead(statoHttp, intestazioni);
+      const flusso = fs.createReadStream(percorsoFile, { start: inizio, end: fine });
+      flusso.on("error", () => { try { res.end(); } catch (e) {} });
+      return flusso.pipe(res);
+    }
+
     // ----- Presenza -----
     if (req.method === "POST" && percorso === "/presenza") {
       const body = await leggiBody(req);
@@ -895,7 +1056,7 @@ server.on("upgrade", (req, socket, head) => {
 // Il server NON tocca audio e video: inoltra solo i messaggi di
 // segnalazione (offerta, risposta, candidati ICE, rifiuto, chiusura)
 // tra i due partecipanti della conversazione, come un centralino.
-const TIPI_SEGNALAZIONE = ["chiamata-offerta", "chiamata-risposta", "chiamata-candidato", "chiamata-rifiuta", "chiamata-chiudi"];
+const TIPI_SEGNALAZIONE = ["chiamata-offerta", "chiamata-risposta", "chiamata-candidato", "chiamata-rifiuta", "chiamata-chiudi", "registrazione-avviata", "registrazione-fermata"];
 wss.on("connection", (ws) => {
   ws.on("message", (grezzo) => {
     let ev;
@@ -911,7 +1072,9 @@ wss.on("connection", (ws) => {
       daUid: ws._uid,
       sdp: ev.sdp || null,
       candidato: ev.candidato || null,
-      video: !!ev.video
+      video: !!ev.video,
+      regId: typeof ev.regId === "string" ? ev.regId : "",
+      recTipo: ev.recTipo === "video" ? "video" : "voce"
     });
   });
 });
